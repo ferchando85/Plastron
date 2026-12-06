@@ -1,0 +1,175 @@
+"""Serveur Plastron : page web du téléphone (phase 0) et WebSocket /ws (téléphone et broche).
+
+  python -m plastron.app --hote 0.0.0.0 --port 8443 --certificat cert.pem --cle cle.pem
+
+Le micro du téléphone exige une page sécurisée (HTTPS) : voir docs/reproduire.md. Le serveur
+n'est pas exposé à Internet ; il est prévu pour le réseau local ou un tunnel.
+"""
+from __future__ import annotations
+
+import argparse
+import asyncio
+import base64
+import json
+import logging
+import time
+
+import numpy as np
+from fastapi import FastAPI, WebSocket, WebSocketDisconnect
+from fastapi.responses import FileResponse, JSONResponse
+from fastapi.staticfiles import StaticFiles
+
+from plastron import protocole as P
+from plastron.config import RACINE, Config
+from plastron.pipeline import Chrono, Pipeline
+from plastron.voix.audio import pcm16_vers_float
+
+journal = logging.getLogger("plastron")
+CLIENT_WEB = RACINE / "clients" / "web"
+
+
+class Moteurs:
+    """Modèles chargés une seule fois pour tout le serveur."""
+
+    def __init__(self, config: Config, stt=None, tts=None, llm=None, fabrique_session=None):
+        self.config = config
+        if stt is None:
+            from plastron.voix.stt import Reconnaisseur
+            stt = Reconnaisseur(config.modele_stt, str(config.dossier_modeles / "whisper"))
+        if tts is None:
+            from plastron.voix.tts import Synthetiseur
+            tts = Synthetiseur(config.dossier_modeles / "piper")
+        if llm is None:
+            from plastron.llm import ClientLLM
+            llm = ClientLLM(modele=config.modele_llm)
+        self.stt, self.tts, self.llm = stt, tts, llm
+        self.pipeline = Pipeline(stt, tts)
+        if fabrique_session is None:
+            from plastron.session_libre import SessionLibre
+            fabrique_session = lambda moteurs: SessionLibre(moteurs.llm)  # noqa: E731
+        self.fabrique_session = fabrique_session
+
+
+def creer_app(moteurs: Moteurs) -> FastAPI:
+    app = FastAPI(title="Plastron")
+
+    @app.get("/")
+    def accueil():
+        return FileResponse(CLIENT_WEB / "index.html")
+
+    @app.get("/sw.js")
+    def service_worker():
+        return FileResponse(CLIENT_WEB / "sw.js", media_type="application/javascript")
+
+    @app.get("/sante")
+    def sante():
+        return {"etat": "ok", "dorsal": moteurs.config.dorsal, "protocole": P.VERSION}
+
+    @app.post("/mesures-client")
+    async def mesures_client(mesure: dict):
+        # Latences mesurées par le téléphone (bouton relâché → premier son joué), pour E1.
+        dossier = moteurs.config.dossier_modeles.parent / "mesures"
+        dossier.mkdir(parents=True, exist_ok=True)
+        with (dossier / "latence_client.jsonl").open("a", encoding="utf-8") as f:
+            f.write(json.dumps({**mesure, "recu": time.time()}, ensure_ascii=False) + "\n")
+        return JSONResponse({"ok": True})
+
+    @app.websocket("/ws")
+    async def ws(socket: WebSocket):
+        await socket.accept()
+        boucle = asyncio.get_running_loop()
+        file: asyncio.Queue = asyncio.Queue()
+        session = moteurs.fabrique_session(moteurs)
+        audio = bytearray()
+        images: list[bytes] = []
+        travail: asyncio.Task | None = None
+
+        async def expediteur():
+            while True:
+                genre, objet = await file.get()
+                if genre == "texte":
+                    await socket.send_text(objet)
+                else:
+                    await socket.send_bytes(objet)
+
+        def emettre(genre, objet):
+            if genre == "transcription":
+                msg = ("texte", P.encoder_texte("transcription", texte=objet.texte, langue=objet.langue,
+                                                 confiance=round(objet.confiance, 3)))
+            elif genre == "sortie":
+                msg = ("texte", P.encoder_texte("sortie", texte=objet.texte, langue=objet.langue,
+                                                 origine=objet.origine, genre=objet.genre, dire=objet.dire,
+                                                 meta=objet.meta))
+            elif genre == "audio":
+                msg = ("binaire", P.encoder_audio_out(objet.pcm16, objet.taux))
+            else:
+                msg = ("texte", P.encoder_texte(genre, **objet))
+            boucle.call_soon_threadsafe(file.put_nowait, msg)
+
+        def tour(son: bytes, imgs: list[bytes], chrono: Chrono):
+            resultat = moteurs.pipeline.tour(session, pcm16_vers_float(son), imgs, emettre, chrono)
+            emettre("fin_tour", {"chrono_ms": resultat.chrono})
+
+        envoi = asyncio.create_task(expediteur())
+        try:
+            while True:
+                msg = await socket.receive()
+                if msg.get("type") == "websocket.disconnect":
+                    break
+                if msg.get("bytes") is not None:
+                    trame = P.decoder_binaire(msg["bytes"])
+                    if trame.type == P.AUDIO:
+                        audio.extend(trame.charge)
+                    elif trame.type == P.IMAGE:
+                        images.append(trame.charge)
+                        images[:] = images[-3:]
+                    continue
+                evt = P.decoder_texte(msg["text"])
+                if evt.get("type") != "evenement":
+                    continue
+                if evt["nom"] == "debut_parole":
+                    audio.clear()
+                elif evt["nom"] == "fin_parole":
+                    chrono = Chrono()
+                    son, imgs = bytes(audio), list(images)
+                    audio.clear()
+                    images.clear()
+                    if travail and not travail.done():
+                        await travail
+                    travail = asyncio.create_task(asyncio.to_thread(tour, son, imgs, chrono))
+                elif evt["nom"] == "bonjour":
+                    await file.put(("texte", P.encoder_texte("etat", etat="pret", protocole=P.VERSION)))
+        except WebSocketDisconnect:
+            pass
+        finally:
+            if travail:
+                await asyncio.gather(travail, return_exceptions=True)
+            envoi.cancel()
+
+    if CLIENT_WEB.is_dir():
+        app.mount("/client", StaticFiles(directory=CLIENT_WEB), name="client")
+    return app
+
+
+def images_en_base64(images: list[bytes]) -> list[str]:
+    return [base64.b64encode(i).decode() for i in images]
+
+
+def principal():
+    p = argparse.ArgumentParser(description="Serveur Plastron")
+    p.add_argument("--hote", default="127.0.0.1")
+    p.add_argument("--port", type=int, default=8765)
+    p.add_argument("--certificat")
+    p.add_argument("--cle")
+    a = p.parse_args()
+    import uvicorn
+
+    logging.basicConfig(level=logging.INFO)
+    moteurs = Moteurs(Config.depuis_environnement())
+    moteurs.stt.transcrire(np.zeros(16000, dtype=np.float32))  # préchauffage
+    uvicorn.run(creer_app(moteurs), host=a.hote, port=a.port, ssl_certfile=a.certificat, ssl_keyfile=a.cle,
+                ws_max_size=8 * 1024 * 1024)
+
+
+if __name__ == "__main__":
+    principal()

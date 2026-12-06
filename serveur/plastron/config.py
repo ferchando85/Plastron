@@ -18,7 +18,7 @@ DORSALS = ("cpu", "gpu", "nuage")
 @dataclass(frozen=True)
 class Config:
     dorsal: str = "cpu"
-    modele_llm: str = "qwen3:4b"
+    modele_llm: str = "qwen3-vl:2b-instruct"
     modele_stt: str = "small"
     voix_fr: str = "fr_FR-siwis-medium"
     dossier_modeles: Path = RACINE / "modeles"

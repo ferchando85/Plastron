@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<meta name="theme-color" content="#1d2a33">
+<link rel="manifest" href="/client/manifest.json">
+<title>Plastron</title>
+<style>
+  :root { --fond:#1d2a33; --texte:#eef2f4; --accent:#f2a93b; --alerte:#e5533d; --doux:#8fa3ad; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:system-ui,sans-serif; background:var(--fond); color:var(--texte); display:flex; flex-direction:column; height:100vh; }
+  header { padding:10px 14px; display:flex; justify-content:space-between; align-items:center; font-size:14px; color:var(--doux); }
+  header b { color:var(--texte); font-size:17px; letter-spacing:.5px; }
+  #etat.camera::before { content:"● "; color:var(--alerte); }
+  #video { width:100%; max-height:28vh; object-fit:cover; background:#000; display:none; }
+  #fil { flex:1; overflow-y:auto; padding:10px 14px; font-size:16px; line-height:1.4; }
+  .moi { color:var(--doux); margin:8px 0 2px; }
+  .plastron { margin:2px 0 8px; }
+  .fixe { color:var(--accent); }
+  .fiche { background:#fff; color:#111; border-left:6px solid var(--alerte); padding:10px; margin:8px 0; font-family:ui-monospace,monospace; font-size:13px; white-space:pre-wrap; }
+  .ligne-courante { background:#fde9c8; }
+  .simule { color:var(--accent); font-size:12px; }
+  footer { padding:12px; display:flex; gap:10px; }
+  #bouton { flex:1; height:22vh; min-height:110px; border-radius:18px; border:none; background:var(--accent); color:#1d2a33; font-size:22px; font-weight:700; touch-action:none; user-select:none; }
+  #bouton.actif { background:var(--alerte); color:#fff; }
+  #continu { width:30%; border-radius:18px; border:2px solid var(--doux); background:transparent; color:var(--texte); font-size:15px; }
+  #continu.actif { border-color:var(--accent); color:var(--accent); }
+</style>
+</head>
+<body>
+<header><b>PLASTRON</b><span id="etat">hors ligne</span></header>
+<video id="video" autoplay playsinline muted></video>
+<div id="fil"><div class="simule">Prototype de démonstration. Fiches pédagogiques non validées. Ne remplace ni le manuel du fabricant ni la procédure de l'employeur.</div></div>
+<footer>
+  <button id="bouton">Maintenir pour parler</button>
+  <button id="continu">Guidage continu</button>
+</footer>
+<script src="/client/plastron.js"></script>
+</body>
+</html>

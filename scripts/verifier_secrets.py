@@ -179,7 +179,11 @@ def examiner(texte, origine, prives, binaire=False, metadonnees=None):
     alertes = []
     bas, bas_meta = texte.lower(), (metadonnees or "").lower()
     for terme in prives:
-        position = bas.find(terme) if metadonnees is None or len(terme) >= TERME_LONG else -1
+        if len(terme) < TERME_LONG:      # terme court : mot entier seulement (« drawImage » n'est pas un sigle)
+            m = re.search(rf"(?<![a-z0-9]){re.escape(terme)}(?![a-z0-9])", bas) if metadonnees is None else None
+            position = m.start() if m else -1
+        else:
+            position = bas.find(terme)
         if position >= 0 or terme in bas_meta:
             alertes.append((origine, texte.count("\n", 0, max(position, 0)) + 1, "terme privé",
                             "(terme de la liste privée)"))
