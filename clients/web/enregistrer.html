@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plastron : phrases à lire</title>
+<style>
+ body{margin:0;font-family:system-ui,sans-serif;background:#1d2a33;color:#eef2f4;display:flex;flex-direction:column;height:100vh}
+ header{padding:10px;font-size:14px;color:#8fa3ad;display:flex;justify-content:space-between}
+ #p{flex:1;display:flex;align-items:center;justify-content:center;font-size:26px;text-align:center;padding:16px}
+ #b{height:22vh;font-size:22px;font-weight:700;border:none;border-radius:16px;margin:10px;background:#f2a93b}
+ #b.actif{background:#e5533d;color:#fff}
+ nav{display:flex;gap:8px;margin:0 10px}
+ nav button{flex:1;font-size:16px;padding:10px;border-radius:12px}
+ select{font-size:16px}
+</style></head><body>
+<header><span id="pos"></span><select id="cond"><option value="silence">silence</option><option value="bruit">bruit d'atelier</option></select></header>
+<div id="p">…</div>
+<nav><button id="prec">◀ précédente</button><button id="suiv">suivante ▶</button></nav>
+<button id="b">Maintenir et lire la phrase</button>
+<script>
+let phrases=[], i=0, ctx, noeud, morceaux=[], enreg=false;
+const $=id=>document.getElementById(id);
+fetch("/collecte/phrases").then(r=>r.json()).then(p=>{phrases=p;montrer();});
+function montrer(){ const p=phrases[i]; $("p").textContent=p.texte; $("pos").textContent=(i+1)+" / "+phrases.length+" ("+p.langue+")"; }
+$("prec").onclick=()=>{i=Math.max(0,i-1);montrer();}; $("suiv").onclick=()=>{i=Math.min(phrases.length-1,i+1);montrer();};
+async function preparer(){
+  if(ctx) return; const f=await navigator.mediaDevices.getUserMedia({audio:{channelCount:1,echoCancellation:false,noiseSuppression:false}});
+  ctx=new AudioContext({sampleRate:16000});
+  const code=`class C extends AudioWorkletProcessor{process(e){const c=e[0][0];if(c)this.port.postMessage(c.slice(0));return true}};registerProcessor("c",C)`;
+  await ctx.audioWorklet.addModule(URL.createObjectURL(new Blob([code],{type:"application/javascript"})));
+  noeud=new AudioWorkletNode(ctx,"c"); noeud.port.onmessage=e=>{if(enreg)morceaux.push(e.data)}; ctx.createMediaStreamSource(f).connect(noeud);
+}
+function wav(ech){ const n=ech.length, b=new ArrayBuffer(44+2*n), d=new DataView(b), s=(o,t)=>{for(let k=0;k<t.length;k++)d.setUint8(o+k,t.charCodeAt(k))};
+  s(0,"RIFF");d.setUint32(4,36+2*n,true);s(8,"WAVE");s(12,"fmt ");d.setUint32(16,16,true);d.setUint16(20,1,true);d.setUint16(22,1,true);
+  d.setUint32(24,16000,true);d.setUint32(28,32000,true);d.setUint16(32,2,true);d.setUint16(34,16,true);s(36,"data");d.setUint32(40,2*n,true);
+  for(let k=0;k<n;k++)d.setInt16(44+2*k,Math.max(-1,Math.min(1,ech[k]))*32767,true); return new Blob([b],{type:"audio/wav"}); }
+$("b").addEventListener("pointerdown",async e=>{e.preventDefault();await preparer();ctx.resume();morceaux=[];enreg=true;$("b").classList.add("actif");});
+const fin=async e=>{ e.preventDefault(); if(!enreg)return; enreg=false; $("b").classList.remove("actif");
+  const n=morceaux.reduce((a,m)=>a+m.length,0), tout=new Float32Array(n); let o=0; for(const m of morceaux){tout.set(m,o);o+=m.length;}
+  const r=await fetch(`/collecte/voix?phrase=${phrases[i].id}&condition=${$("cond").value}`,{method:"POST",body:wav(tout)});
+  if(r.ok){ i=Math.min(phrases.length-1,i+1); montrer(); } };
+$("b").addEventListener("pointerup",fin); $("b").addEventListener("pointercancel",fin);
+</script></body></html>

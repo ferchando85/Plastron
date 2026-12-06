@@ -1,0 +1,150 @@
+{"id": "P001", "langue": "fr", "categorie": "confirmation", "texte": "Oui."}
+{"id": "P002", "langue": "fr", "categorie": "confirmation", "texte": "Non."}
+{"id": "P003", "langue": "fr", "categorie": "confirmation", "texte": "C'est fait."}
+{"id": "P004", "langue": "fr", "categorie": "confirmation", "texte": "C'est fait, absence de tension vérifiée."}
+{"id": "P005", "langue": "fr", "categorie": "confirmation", "texte": "Vérifié."}
+{"id": "P006", "langue": "fr", "categorie": "confirmation", "texte": "Suivant."}
+{"id": "P007", "langue": "fr", "categorie": "confirmation", "texte": "Répète."}
+{"id": "P008", "langue": "fr", "categorie": "confirmation", "texte": "Précédent."}
+{"id": "P009", "langue": "fr", "categorie": "confirmation", "texte": "Terminé."}
+{"id": "P010", "langue": "fr", "categorie": "confirmation", "texte": "Oui, c'est bien celui-là."}
+{"id": "P011", "langue": "fr", "categorie": "confirmation", "texte": "Non, c'est l'autre génératrice."}
+{"id": "P012", "langue": "fr", "categorie": "confirmation", "texte": "Le cadenassage est posé."}
+{"id": "P013", "langue": "fr", "categorie": "confirmation", "texte": "C'est la génératrice 2."}
+{"id": "P014", "langue": "fr", "categorie": "confirmation", "texte": "Fait, on continue."}
+{"id": "P015", "langue": "fr", "categorie": "confirmation", "texte": "Pas encore."}
+{"id": "P016", "langue": "fr", "categorie": "question", "texte": "Je dois remplacer le filtre à carburant, par où je commence ?"}
+{"id": "P017", "langue": "fr", "categorie": "question", "texte": "Comment j'ouvre ce boîtier ?"}
+{"id": "P018", "langue": "fr", "categorie": "question", "texte": "Où se trouve le bouchon du radiateur ?"}
+{"id": "P019", "langue": "fr", "categorie": "question", "texte": "Quel est le couple de serrage des boulons de la culasse ?"}
+{"id": "P020", "langue": "fr", "categorie": "question", "texte": "La courroie du ventilateur est usée, je la change comment ?"}
+{"id": "P021", "langue": "fr", "categorie": "question", "texte": "Le voyant de basse pression d'huile reste allumé."}
+{"id": "P022", "langue": "fr", "categorie": "question", "texte": "Il y a une fuite de liquide de refroidissement sous le moteur."}
+{"id": "P023", "langue": "fr", "categorie": "question", "texte": "Combien de litres d'huile dans le carter ?"}
+{"id": "P024", "langue": "fr", "categorie": "question", "texte": "Où est l'interrupteur de lancement à sec ?"}
+{"id": "P025", "langue": "fr", "categorie": "question", "texte": "Je dois vidanger le réservoir de carburant."}
+{"id": "P026", "langue": "fr", "categorie": "question", "texte": "Quelle clé faut-il pour le collier de serrage ?"}
+{"id": "P027", "langue": "fr", "categorie": "question", "texte": "La batterie de vingt-quatre volts est à plat."}
+{"id": "P028", "langue": "fr", "categorie": "question", "texte": "Comment je purge l'air du circuit d'alimentation ?"}
+{"id": "P029", "langue": "fr", "categorie": "question", "texte": "Je vois de la rouille sur le bornier de sortie."}
+{"id": "P030", "langue": "fr", "categorie": "question", "texte": "Est-ce que je peux nettoyer le filtre à air au lieu de le remplacer ?"}
+{"id": "P031", "langue": "fr", "categorie": "question", "texte": "Le disjoncteur se déclenche dès que je branche la charge."}
+{"id": "P032", "langue": "fr", "categorie": "question", "texte": "Où est la plaque signalétique de l'alternateur ?"}
+{"id": "P033", "langue": "fr", "categorie": "question", "texte": "Le régulateur de tension fait un bruit anormal."}
+{"id": "P034", "langue": "fr", "categorie": "question", "texte": "J'ai besoin de la fiche de cadenassage de la pelle hydraulique."}
+{"id": "P035", "langue": "fr", "categorie": "question", "texte": "Le tuyau hydraulique du bras est fissuré."}
+{"id": "P036", "langue": "fr", "categorie": "question", "texte": "Comment je remets le panneau latéral en place ?"}
+{"id": "P037", "langue": "fr", "categorie": "question", "texte": "La jauge de carburant indique vide mais le réservoir est plein."}
+{"id": "P038", "langue": "fr", "categorie": "question", "texte": "Il manque une vis sur le couvercle du boîtier de commande."}
+{"id": "P039", "langue": "fr", "categorie": "question", "texte": "Quelle est la tension de sortie entre L1 et L2 ?"}
+{"id": "P040", "langue": "fr", "categorie": "question", "texte": "Le démarreur claque mais le moteur ne tourne pas."}
+{"id": "P041", "langue": "fr", "categorie": "question", "texte": "Je dois resserrer les cosses de la batterie."}
+{"id": "P042", "langue": "fr", "categorie": "question", "texte": "Où se trouve le séparateur d'eau du carburant ?"}
+{"id": "P043", "langue": "fr", "categorie": "question", "texte": "Le compteur horaire affiche deux mille heures."}
+{"id": "P044", "langue": "fr", "categorie": "question", "texte": "Je remplace le joint du couvercle de soupapes."}
+{"id": "P045", "langue": "fr", "categorie": "question", "texte": "Le ventilateur de refroidissement frotte contre le carénage."}
+{"id": "P046", "langue": "fr", "categorie": "question", "texte": "Peux-tu répéter la dernière étape plus lentement ?"}
+{"id": "P047", "langue": "fr", "categorie": "question", "texte": "Quel outil pour retirer le filtre à huile ?"}
+{"id": "P048", "langue": "fr", "categorie": "question", "texte": "La pelle perd de la pression dans le circuit hydraulique."}
+{"id": "P049", "langue": "fr", "categorie": "question", "texte": "Je dois graisser les axes du godet."}
+{"id": "P050", "langue": "fr", "categorie": "question", "texte": "Le témoin de charge clignote en rouge."}
+{"id": "P051", "langue": "es", "categorie": "confirmation", "texte": "Sí."}
+{"id": "P052", "langue": "es", "categorie": "confirmation", "texte": "No."}
+{"id": "P053", "langue": "es", "categorie": "confirmation", "texte": "Hecho."}
+{"id": "P054", "langue": "es", "categorie": "confirmation", "texte": "Hecho, ausencia de tensión verificada."}
+{"id": "P055", "langue": "es", "categorie": "confirmation", "texte": "Verificado."}
+{"id": "P056", "langue": "es", "categorie": "confirmation", "texte": "Siguiente."}
+{"id": "P057", "langue": "es", "categorie": "confirmation", "texte": "Repite."}
+{"id": "P058", "langue": "es", "categorie": "confirmation", "texte": "Anterior."}
+{"id": "P059", "langue": "es", "categorie": "confirmation", "texte": "Terminado."}
+{"id": "P060", "langue": "es", "categorie": "confirmation", "texte": "Sí, es ese."}
+{"id": "P061", "langue": "es", "categorie": "confirmation", "texte": "No, es el otro generador."}
+{"id": "P062", "langue": "es", "categorie": "confirmation", "texte": "El bloqueo está colocado."}
+{"id": "P063", "langue": "es", "categorie": "confirmation", "texte": "Es el generador 2."}
+{"id": "P064", "langue": "es", "categorie": "confirmation", "texte": "Listo, seguimos."}
+{"id": "P065", "langue": "es", "categorie": "confirmation", "texte": "Todavía no."}
+{"id": "P066", "langue": "es", "categorie": "question", "texte": "Tengo que cambiar el filtro de combustible, ¿por dónde empiezo?"}
+{"id": "P067", "langue": "es", "categorie": "question", "texte": "¿Cómo abro esta caja?"}
+{"id": "P068", "langue": "es", "categorie": "question", "texte": "¿Dónde está el tapón del radiador?"}
+{"id": "P069", "langue": "es", "categorie": "question", "texte": "¿Cuál es el par de apriete de los pernos de la culata?"}
+{"id": "P070", "langue": "es", "categorie": "question", "texte": "La correa del ventilador está gastada, ¿cómo la cambio?"}
+{"id": "P071", "langue": "es", "categorie": "question", "texte": "La luz de baja presión de aceite sigue encendida."}
+{"id": "P072", "langue": "es", "categorie": "question", "texte": "Hay una fuga de refrigerante debajo del motor."}
+{"id": "P073", "langue": "es", "categorie": "question", "texte": "¿Cuántos litros de aceite lleva el cárter?"}
+{"id": "P074", "langue": "es", "categorie": "question", "texte": "¿Dónde está el interruptor de arranque en seco?"}
+{"id": "P075", "langue": "es", "categorie": "question", "texte": "Tengo que vaciar el tanque de combustible."}
+{"id": "P076", "langue": "es", "categorie": "question", "texte": "¿Qué llave necesito para la abrazadera?"}
+{"id": "P077", "langue": "es", "categorie": "question", "texte": "La batería de veinticuatro voltios está descargada."}
+{"id": "P078", "langue": "es", "categorie": "question", "texte": "¿Cómo purgo el aire del circuito de alimentación?"}
+{"id": "P079", "langue": "es", "categorie": "question", "texte": "Veo óxido en la regleta de salida."}
+{"id": "P080", "langue": "es", "categorie": "question", "texte": "¿Puedo limpiar el filtro de aire en vez de cambiarlo?"}
+{"id": "P081", "langue": "es", "categorie": "question", "texte": "El disyuntor salta en cuanto conecto la carga."}
+{"id": "P082", "langue": "es", "categorie": "question", "texte": "¿Dónde está la placa de características del alternador?"}
+{"id": "P083", "langue": "es", "categorie": "question", "texte": "El regulador de voltaje hace un ruido raro."}
+{"id": "P084", "langue": "es", "categorie": "question", "texte": "Necesito la ficha de bloqueo de la excavadora."}
+{"id": "P085", "langue": "es", "categorie": "question", "texte": "La manguera hidráulica del brazo está rajada."}
+{"id": "P086", "langue": "es", "categorie": "question", "texte": "¿Cómo vuelvo a poner el panel lateral?"}
+{"id": "P087", "langue": "es", "categorie": "question", "texte": "El indicador de combustible marca vacío pero el tanque está lleno."}
+{"id": "P088", "langue": "es", "categorie": "question", "texte": "Falta un tornillo en la tapa de la caja de control."}
+{"id": "P089", "langue": "es", "categorie": "question", "texte": "¿Cuál es el voltaje de salida entre L1 y L2?"}
+{"id": "P090", "langue": "es", "categorie": "question", "texte": "El motor de arranque chasquea pero el motor no gira."}
+{"id": "P091", "langue": "es", "categorie": "question", "texte": "Tengo que apretar los bornes de la batería."}
+{"id": "P092", "langue": "es", "categorie": "question", "texte": "¿Dónde está el separador de agua del combustible?"}
+{"id": "P093", "langue": "es", "categorie": "question", "texte": "El horómetro marca dos mil horas."}
+{"id": "P094", "langue": "es", "categorie": "question", "texte": "Estoy cambiando la junta de la tapa de válvulas."}
+{"id": "P095", "langue": "es", "categorie": "question", "texte": "El ventilador roza contra la carcasa."}
+{"id": "P096", "langue": "es", "categorie": "question", "texte": "¿Puedes repetir el último paso más despacio?"}
+{"id": "P097", "langue": "es", "categorie": "question", "texte": "¿Qué herramienta uso para quitar el filtro de aceite?"}
+{"id": "P098", "langue": "es", "categorie": "question", "texte": "La excavadora pierde presión en el circuito hidráulico."}
+{"id": "P099", "langue": "es", "categorie": "question", "texte": "Tengo que engrasar los pasadores del cucharón."}
+{"id": "P100", "langue": "es", "categorie": "question", "texte": "El testigo de carga parpadea en rojo."}
+{"id": "P101", "langue": "en", "categorie": "confirmation", "texte": "Yes."}
+{"id": "P102", "langue": "en", "categorie": "confirmation", "texte": "No."}
+{"id": "P103", "langue": "en", "categorie": "confirmation", "texte": "Done."}
+{"id": "P104", "langue": "en", "categorie": "confirmation", "texte": "Done, absence of voltage verified."}
+{"id": "P105", "langue": "en", "categorie": "confirmation", "texte": "Verified."}
+{"id": "P106", "langue": "en", "categorie": "confirmation", "texte": "Next."}
+{"id": "P107", "langue": "en", "categorie": "confirmation", "texte": "Repeat."}
+{"id": "P108", "langue": "en", "categorie": "confirmation", "texte": "Previous."}
+{"id": "P109", "langue": "en", "categorie": "confirmation", "texte": "Finished."}
+{"id": "P110", "langue": "en", "categorie": "confirmation", "texte": "Yes, that's the one."}
+{"id": "P111", "langue": "en", "categorie": "confirmation", "texte": "No, it's the other generator."}
+{"id": "P112", "langue": "en", "categorie": "confirmation", "texte": "The lockout is applied."}
+{"id": "P113", "langue": "en", "categorie": "confirmation", "texte": "It's generator 2."}
+{"id": "P114", "langue": "en", "categorie": "confirmation", "texte": "Done, let's continue."}
+{"id": "P115", "langue": "en", "categorie": "confirmation", "texte": "Not yet."}
+{"id": "P116", "langue": "en", "categorie": "question", "texte": "I need to replace the fuel filter, where do I start?"}
+{"id": "P117", "langue": "en", "categorie": "question", "texte": "How do I open this housing?"}
+{"id": "P118", "langue": "en", "categorie": "question", "texte": "Where is the radiator cap?"}
+{"id": "P119", "langue": "en", "categorie": "question", "texte": "What is the torque for the cylinder head bolts?"}
+{"id": "P120", "langue": "en", "categorie": "question", "texte": "The fan belt is worn, how do I change it?"}
+{"id": "P121", "langue": "en", "categorie": "question", "texte": "The low oil pressure light stays on."}
+{"id": "P122", "langue": "en", "categorie": "question", "texte": "There is a coolant leak under the engine."}
+{"id": "P123", "langue": "en", "categorie": "question", "texte": "How many liters of oil in the crankcase?"}
+{"id": "P124", "langue": "en", "categorie": "question", "texte": "Where is the dead crank switch?"}
+{"id": "P125", "langue": "en", "categorie": "question", "texte": "I need to drain the fuel tank."}
+{"id": "P126", "langue": "en", "categorie": "question", "texte": "Which wrench do I need for the hose clamp?"}
+{"id": "P127", "langue": "en", "categorie": "question", "texte": "The twenty-four volt battery is dead."}
+{"id": "P128", "langue": "en", "categorie": "question", "texte": "How do I bleed air from the fuel system?"}
+{"id": "P129", "langue": "en", "categorie": "question", "texte": "I see rust on the output terminal board."}
+{"id": "P130", "langue": "en", "categorie": "question", "texte": "Can I clean the air filter instead of replacing it?"}
+{"id": "P131", "langue": "en", "categorie": "question", "texte": "The breaker trips as soon as I connect the load."}
+{"id": "P132", "langue": "en", "categorie": "question", "texte": "Where is the alternator nameplate?"}
+{"id": "P133", "langue": "en", "categorie": "question", "texte": "The voltage regulator makes a strange noise."}
+{"id": "P134", "langue": "en", "categorie": "question", "texte": "I need the lockout sheet for the hydraulic excavator."}
+{"id": "P135", "langue": "en", "categorie": "question", "texte": "The hydraulic hose on the boom is cracked."}
+{"id": "P136", "langue": "en", "categorie": "question", "texte": "How do I put the side panel back?"}
+{"id": "P137", "langue": "en", "categorie": "question", "texte": "The fuel gauge reads empty but the tank is full."}
+{"id": "P138", "langue": "en", "categorie": "question", "texte": "A screw is missing on the control box cover."}
+{"id": "P139", "langue": "en", "categorie": "question", "texte": "What is the output voltage between L1 and L2?"}
+{"id": "P140", "langue": "en", "categorie": "question", "texte": "The starter clicks but the engine does not turn."}
+{"id": "P141", "langue": "en", "categorie": "question", "texte": "I need to tighten the battery terminals."}
+{"id": "P142", "langue": "en", "categorie": "question", "texte": "Where is the fuel water separator?"}
+{"id": "P143", "langue": "en", "categorie": "question", "texte": "The hour meter shows two thousand hours."}
+{"id": "P144", "langue": "en", "categorie": "question", "texte": "I am replacing the valve cover gasket."}
+{"id": "P145", "langue": "en", "categorie": "question", "texte": "The cooling fan rubs against the shroud."}
+{"id": "P146", "langue": "en", "categorie": "question", "texte": "Can you repeat the last step more slowly?"}
+{"id": "P147", "langue": "en", "categorie": "question", "texte": "Which tool do I use to remove the oil filter?"}
+{"id": "P148", "langue": "en", "categorie": "question", "texte": "The excavator loses pressure in the hydraulic circuit."}
+{"id": "P149", "langue": "en", "categorie": "question", "texte": "I need to grease the bucket pins."}
+{"id": "P150", "langue": "en", "categorie": "question", "texte": "The charge light is blinking red."}

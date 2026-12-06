@@ -28,7 +28,7 @@ jobs:
           cache: pip
           cache-dependency-path: serveur/pyproject.toml
       - name: Dépendances
-        run: pip install -e tiers/maintelien -e "serveur[dev]"
+        run: pip install -e tiers/maintelien -e "serveur[dev,vision]"
       - name: Style (ruff)
         run: ruff check serveur scripts tests
       - name: Tests

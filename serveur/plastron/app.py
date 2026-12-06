@@ -13,6 +13,7 @@ import base64
 import json
 import logging
 import time
+from pathlib import Path
 
 import numpy as np
 from fastapi import FastAPI, WebSocket, WebSocketDisconnect
@@ -49,6 +50,23 @@ class Moteurs:
             fabrique_session = session_par_defaut
         self.fabrique_session = fabrique_session
         self.journal = Journal(config.journal) if config.journal else Journal()
+        self.identifieur = identifieur_par_defaut(config, llm)
+
+
+def identifieur_par_defaut(config: Config, llm):
+    """Cascade QR → plaque → visuel → parole. La voie visuelle exige un encodeur ONNX et un index construits
+    (modeles/vision/<encodeur>.onnx et modeles/vision/index_<encodeur>.npy|json) ; sinon elle est sautée."""
+    from plastron.outils.identification import IdentifieurCascade
+
+    encodeur = index = None
+    dossier = config.dossier_modeles / "vision"
+    nom = config.encodeur_visuel
+    if (dossier / f"{nom}.onnx").is_file() and (dossier / f"index_{nom}.npy").is_file():
+        from plastron.vision.embeddings import Encodeur, IndexVisuel
+
+        encodeur = Encodeur(dossier / f"{nom}.onnx", nom)
+        index = IndexVisuel.charger(dossier / f"index_{nom}")
+    return IdentifieurCascade(llm=llm, encodeur=encodeur, index=index)
 
 
 def session_par_defaut(moteurs: Moteurs):
@@ -157,6 +175,10 @@ def creer_app(moteurs: Moteurs) -> FastAPI:
                 await asyncio.gather(travail, return_exceptions=True)
             envoi.cancel()
 
+    if moteurs.config.collecte:
+        from plastron.collecte import routeur
+
+        app.include_router(routeur(Path(moteurs.config.collecte)))
     if CLIENT_WEB.is_dir():
         app.mount("/client", StaticFiles(directory=CLIENT_WEB), name="client")
     return app

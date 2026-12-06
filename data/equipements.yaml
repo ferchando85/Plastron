@@ -1,0 +1,20 @@
+# Registre propre à Plastron, fusionné avec celui de MainteLien (tiers/maintelien/data/machines.yaml).
+#
+# `modeles` et `machines` : mêmes champs que MainteLien. Les équipements photographiés pour l'évaluation E2
+# (données D3) y seront ajoutés au fur et à mesure.
+#
+# `plaques` : ce qu'on lit sur la plaque du fabricant ou l'étiquette d'actif de chaque machine.
+# Les machines de démonstration sont fictives : leurs numéros de série le sont aussi.
+modeles: {}
+machines: []
+
+plaques:
+  GEN-01:
+    modele_plaque: ["MEP-806A", "MEP 806A"]
+    numeros_serie: ["FX-60-000117"]
+  GEN-02:
+    modele_plaque: ["MEP-806A", "MEP 806A"]
+    numeros_serie: ["FX-60-000243"]
+  EXC-01:
+    modele_plaque: ["230LCR", "230 LCR"]
+    numeros_serie: ["FX-EX-004512"]

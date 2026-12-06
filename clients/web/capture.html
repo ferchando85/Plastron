@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plastron : photos d'équipements</title>
+<style>
+ body{margin:0;font-family:system-ui,sans-serif;background:#1d2a33;color:#eef2f4;display:flex;flex-direction:column;height:100vh}
+ header{padding:10px;font-size:14px}
+ input{width:100%;font-size:18px;padding:8px;box-sizing:border-box}
+ video{width:100%;flex:1;object-fit:cover;background:#000;min-height:0}
+ #b{height:20vh;font-size:22px;font-weight:700;border:none;border-radius:16px;margin:10px;background:#f2a93b}
+ #b.actif{background:#e5533d;color:#fff}
+ #n{font-size:14px;color:#8fa3ad}
+</style></head><body>
+<header>Nom court de l'équipement (ex. : compresseur, perceuse, inconnu_01) :<input id="nom" value="equipement_01">
+<div id="n">0 photo</div><div style="font-size:12px;color:#f2a93b">Aucune personne dans le cadre.</div></header>
+<video id="v" autoplay playsinline muted></video>
+<button id="b">Maintenir : 2 photos par seconde</button>
+<script>
+const v=document.getElementById("v"), b=document.getElementById("b"), n=document.getElementById("n"), nom=document.getElementById("nom");
+let minuterie=null;
+navigator.mediaDevices.getUserMedia({video:{facingMode:"environment",width:1280,height:960}}).then(f=>v.srcObject=f);
+function prendre(){
+  const c=document.createElement("canvas"); c.width=v.videoWidth; c.height=v.videoHeight; c.getContext("2d").drawImage(v,0,0);
+  c.toBlob(bl=>fetch("/collecte/photo?equipement="+encodeURIComponent(nom.value.trim()),{method:"POST",body:bl})
+    .then(r=>r.json()).then(j=>n.textContent=(j.n||0)+" photo(s) pour "+nom.value), "image/jpeg", 0.85);
+}
+b.addEventListener("pointerdown",e=>{e.preventDefault();b.classList.add("actif");prendre();minuterie=setInterval(prendre,500);});
+const fin=e=>{e.preventDefault();b.classList.remove("actif");clearInterval(minuterie);};
+b.addEventListener("pointerup",fin); b.addEventListener("pointercancel",fin);
+</script></body></html>

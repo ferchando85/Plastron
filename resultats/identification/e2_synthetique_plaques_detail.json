@@ -1,0 +1,994 @@
+[
+ {
+  "attendu": "EXC-01",
+  "variante": "serie",
+  "candidats": [
+   "EXC-01"
+  ],
+  "regle": "numero_serie",
+  "lu": {
+   "fabricant": "FAB-BRAVO",
+   "modele": "230L CR",
+   "numero_serie": "FX-EX-004512",
+   "autres": ""
+  },
+  "ms": 9725,
+  "fraction": 0.359,
+  "angle": -34.4,
+  "ecrase": 0.79,
+  "flou": 0,
+  "luminosite": 1.07,
+  "jpeg": 45
+ },
+ {
+  "attendu": "GEN-01",
+  "variante": "serie",
+  "candidats": [
+   "GEN-01"
+  ],
+  "regle": "numero_serie",
+  "lu": {
+   "fabricant": "FAB-ALPHA",
+   "modele": "MEP-806A",
+   "numero_serie": "FX-60-000117",
+   "autres": ""
+  },
+  "ms": 9987,
+  "fraction": 0.555,
+  "angle": 19.7,
+  "ecrase": 0.86,
+  "flou": 2.5,
+  "luminosite": 0.96,
+  "jpeg": 85
+ },
+ {
+  "attendu": "GEN-02",
+  "variante": "serie",
+  "candidats": [
+   "GEN-02"
+  ],
+  "regle": "numero_serie",
+  "lu": {
+   "fabricant": "FAB-Delta",
+   "modele": "MEP-806A",
+   "numero_serie": "FX-60-000243",
+   "autres": ""
+  },
+  "ms": 3128,
+  "fraction": 0.459,
+  "angle": 26.8,
+  "ecrase": 0.89,
+  "flou": 2.5,
+  "luminosite": 1.14,
+  "jpeg": 75
+ },
+ {
+  "attendu": null,
+  "variante": "inconnu",
+  "candidats": [],
+  "regle": "",
+  "lu": {
+   "fabricant": "FAB-ALPHA",
+   "modele": "XR-210",
+   "numero_serie": "QA-97-627095",
+   "autres": ""
+  },
+  "ms": 3139,
+  "fraction": 0.652,
+  "angle": 18.2,
+  "ecrase": 0.97,
+  "flou": 1.5,
+  "luminosite": 1.07,
+  "jpeg": 75
+ },
+ {
+  "attendu": "GEN-01",
+  "variante": "modele",
+  "candidats": [
+   "GEN-01",
+   "GEN-02"
+  ],
+  "regle": "modele",
+  "lu": {
+   "fabricant": "FAB-DELTA",
+   "modele": "MEP-806A",
+   "numero_serie": "",
+   "autres": ""
+  },
+  "ms": 8032,
+  "fraction": 0.477,
+  "angle": 10.2,
+  "ecrase": 0.95,
+  "flou": 2.5,
+  "luminosite": 1.17,
+  "jpeg": 75
+ },
+ {
+  "attendu": "GEN-02",
+  "variante": "modele",
+  "candidats": [
+   "GEN-01",
+   "GEN-02"
+  ],
+  "regle": "modele",
+  "lu": {
+   "fabricant": "FAB-ALPHA",
+   "modele": "MEP-806A",
+   "numero_serie": "",
+   "autres": ""
+  },
+  "ms": 6755,
+  "fraction": 0.382,
+  "angle": 20.9,
+  "ecrase": 0.82,
+  "flou": 0,
+  "luminosite": 1.09,
+  "jpeg": 75
+ },
+ {
+  "attendu": "EXC-01",
+  "variante": "actif",
+  "candidats": [
+   "EXC-01"
+  ],
+  "regle": "identifiant",
+  "lu": {
+   "fabricant": "FAB-CHARLIE",
+   "modele": "230LCR",
+   "numero_serie": "FX-EX-004512",
+   "autres": "EXC-01"
+  },
+  "ms": 14227,
+  "fraction": 0.705,
+  "angle": 18.6,
+  "ecrase": 0.77,
+  "flou": 0,
+  "luminosite": 0.85,
+  "jpeg": 75
+ },
+ {
+  "attendu": null,
+  "variante": "inconnu",
+  "candidats": [],
+  "regle": "",
+  "lu": {
+   "fabricant": "FAB-BRAVO",
+   "modele": "XR-564",
+   "numero_serie": "QA-80-540190",
+   "autres": ""
+  },
+  "ms": 4130,
+  "fraction": 0.74,
+  "angle": -16.0,
+  "ecrase": 0.69,
+  "flou": 1.5,
+  "luminosite": 0.86,
+  "jpeg": 85
+ },
+ {
+  "attendu": "GEN-02",
+  "variante": "actif",
+  "candidats": [
+   "GEN-02"
+  ],
+  "regle": "identifiant",
+  "lu": {
+   "fabricant": "FAB-DELTA",
+   "modele": "MEP-806A",
+   "numero_serie": "FX-60-000243",
+   "autres": "GEN-02"
+  },
+  "ms": 4651,
+  "fraction": 0.568,
+  "angle": -30.2,
+  "ecrase": 0.88,
+  "flou": 0.8,
+  "luminosite": 0.65,
+  "jpeg": 60
+ },
+ {
+  "attendu": "EXC-01",
+  "variante": "serie",
+  "candidats": [
+   "EXC-01"
+  ],
+  "regle": "numero_serie",
+  "lu": {
+   "fabricant": "FAB-BRAVO",
+   "modele": "230LCR",
+   "numero_serie": "FX-EX-004512",
+   "autres": ""
+  },
+  "ms": 11044,
+  "fraction": 0.619,
+  "angle": -25.1,
+  "ecrase": 0.69,
+  "flou": 2.5,
+  "luminosite": 0.48,
+  "jpeg": 45
+ },
+ {
+  "attendu": "GEN-01",
+  "variante": "serie",
+  "candidats": [
+   "GEN-01"
+  ],
+  "regle": "numero_serie",
+  "lu": {
+   "fabricant": "FAB-CHARLIE",
+   "modele": "MEP-806A",
+   "numero_serie": "FX-60-000117",
+   "autres": ""
+  },
+  "ms": 10738,
+  "fraction": 0.722,
+  "angle": 2.3,
+  "ecrase": 0.73,
+  "flou": 2.5,
+  "luminosite": 0.83,
+  "jpeg": 75
+ },
+ {
+  "attendu": null,
+  "variante": "inconnu",
+  "candidats": [],
+  "regle": "",
+  "lu": {
+   "fabricant": "FAB-ALPHA",
+   "modele": "XR-307",
+   "numero_serie": "QA-36-487510",
+   "autres": ""
+  },
+  "ms": 10142,
+  "fraction": 0.727,
+  "angle": -26.9,
+  "ecrase": 0.82,
+  "flou": 0,
+  "luminosite": 0.7,
+  "jpeg": 60
+ },
+ {
+  "attendu": "EXC-01",
+  "variante": "modele",
+  "candidats": [
+   "EXC-01"
+  ],
+  "regle": "modele",
+  "lu": {
+   "fabricant": "FAB-CHARLIE",
+   "modele": "230LCR",
+   "numero_serie": "",
+   "autres": ""
+  },
+  "ms": 2860,
+  "fraction": 0.486,
+  "angle": 27.3,
+  "ecrase": 0.94,
+  "flou": 0,
+  "luminosite": 1.22,
+  "jpeg": 75
+ },
+ {
+  "attendu": "GEN-01",
+  "variante": "modele",
+  "candidats": [
+   "GEN-01",
+   "GEN-02"
+  ],
+  "regle": "modele",
+  "lu": {
+   "fabricant": "FAB-BRAVO",
+   "modele": "MEP-806A",
+   "numero_serie": "",
+   "autres": ""
+  },
+  "ms": 3236,
+  "fraction": 0.727,
+  "angle": 25.3,
+  "ecrase": 0.9,
+  "flou": 1.5,
+  "luminosite": 1.29,
+  "jpeg": 60
+ },
+ {
+  "attendu": "GEN-02",
+  "variante": "modele",
+  "candidats": [
+   "GEN-01",
+   "GEN-02"
+  ],
+  "regle": "modele",
+  "lu": {
+   "fabricant": "FAB-DELTA",
+   "modele": "MEP-806A",
+   "numero_serie": "",
+   "autres": ""
+  },
+  "ms": 8647,
+  "fraction": 0.457,
+  "angle": -27.9,
+  "ecrase": 0.83,
+  "flou": 0,
+  "luminosite": 0.61,
+  "jpeg": 85
+ },
+ {
+  "attendu": null,
+  "variante": "inconnu",
+  "candidats": [],
+  "regle": "",
+  "lu": {
+   "fabricant": "FAB-DELTA",
+   "modele": "XR-561",
+   "numero_serie": "QA-97-407192",
+   "autres": ""
+  },
+  "ms": 10229,
+  "fraction": 0.643,
+  "angle": 30.9,
+  "ecrase": 0.81,
+  "flou": 1.5,
+  "luminosite": 1.29,
+  "jpeg": 45
+ },
+ {
+  "attendu": "GEN-01",
+  "variante": "actif",
+  "candidats": [
+   "GEN-01"
+  ],
+  "regle": "identifiant",
+  "lu": {
+   "fabricant": "FAB-ALPHA",
+   "modele": "MEP-806A",
+   "numero_serie": "FX-60-000117",
+   "autres": "GEN-01"
+  },
+  "ms": 12571,
+  "fraction": 0.742,
+  "angle": 18.3,
+  "ecrase": 0.74,
+  "flou": 0.8,
+  "luminosite": 0.87,
+  "jpeg": 60
+ },
+ {
+  "attendu": "GEN-02",
+  "variante": "actif",
+  "candidats": [
+   "GEN-02"
+  ],
+  "regle": "identifiant",
+  "lu": {
+   "fabricant": "FAB-DELTA",
+   "modele": "MEP-806A",
+   "numero_serie": "FX-60-000243",
+   "autres": "GEN-02"
+  },
+  "ms": 3236,
+  "fraction": 0.38,
+  "angle": -16.5,
+  "ecrase": 0.99,
+  "flou": 0,
+  "luminosite": 1.07,
+  "jpeg": 75
+ },
+ {
+  "attendu": "EXC-01",
+  "variante": "serie",
+  "candidats": [
+   "EXC-01"
+  ],
+  "regle": "numero_serie",
+  "lu": {
+   "fabricant": "FAB-BRAVO",
+   "modele": "230LCR",
+   "numero_serie": "FX-EX-004512",
+   "autres": ""
+  },
+  "ms": 3102,
+  "fraction": 0.542,
+  "angle": 10.1,
+  "ecrase": 0.96,
+  "flou": 0,
+  "luminosite": 0.99,
+  "jpeg": 85
+ },
+ {
+  "attendu": null,
+  "variante": "inconnu",
+  "candidats": [],
+  "regle": "",
+  "lu": {
+   "fabricant": "FAB-BRAVO",
+   "modele": "XR-956",
+   "numero_serie": "QA-31-182598",
+   "autres": ""
+  },
+  "ms": 3203,
+  "fraction": 0.715,
+  "angle": 2.8,
+  "ecrase": 0.94,
+  "flou": 1.5,
+  "luminosite": 0.46,
+  "jpeg": 45
+ },
+ {
+  "attendu": "GEN-02",
+  "variante": "serie",
+  "candidats": [
+   "GEN-02"
+  ],
+  "regle": "numero_serie",
+  "lu": {
+   "fabricant": "FAB-BRAVO",
+   "modele": "MEP-806A",
+   "numero_serie": "FX-60-000243",
+   "autres": ""
+  },
+  "ms": 10786,
+  "fraction": 0.431,
+  "angle": 15.6,
+  "ecrase": 0.8,
+  "flou": 0,
+  "luminosite": 1.0,
+  "jpeg": 75
+ },
+ {
+  "attendu": "EXC-01",
+  "variante": "modele",
+  "candidats": [
+   "EXC-01"
+  ],
+  "regle": "modele",
+  "lu": {
+   "fabricant": "FAB-BRAVO",
+   "modele": "230LCR",
+   "numero_serie": "",
+   "autres": ""
+  },
+  "ms": 6232,
+  "fraction": 0.623,
+  "angle": 21.0,
+  "ecrase": 0.88,
+  "flou": 0,
+  "luminosite": 1.1,
+  "jpeg": 60
+ },
+ {
+  "attendu": "GEN-01",
+  "variante": "modele",
+  "candidats": [
+   "GEN-01",
+   "GEN-02"
+  ],
+  "regle": "modele",
+  "lu": {
+   "fabricant": "FAB-BRAVO",
+   "modele": "MEP-806A",
+   "numero_serie": "",
+   "autres": ""
+  },
+  "ms": 10065,
+  "fraction": 0.692,
+  "angle": 8.8,
+  "ecrase": 0.8,
+  "flou": 2.5,
+  "luminosite": 0.82,
+  "jpeg": 60
+ },
+ {
+  "attendu": null,
+  "variante": "inconnu",
+  "candidats": [],
+  "regle": "",
+  "lu": {
+   "fabricant": "FAB-BRAVO",
+   "modele": "XR-274",
+   "numero_serie": "QA-84-271745",
+   "autres": ""
+  },
+  "ms": 11286,
+  "fraction": 0.425,
+  "angle": -34.9,
+  "ecrase": 0.77,
+  "flou": 2.5,
+  "luminosite": 0.45,
+  "jpeg": 60
+ },
+ {
+  "attendu": "EXC-01",
+  "variante": "actif",
+  "candidats": [
+   "EXC-01"
+  ],
+  "regle": "identifiant",
+  "lu": {
+   "fabricant": "FAB-ALPHA",
+   "modele": "230L-CR",
+   "numero_serie": "FX-EX-004512",
+   "autres": "EXC-01"
+  },
+  "ms": 2726,
+  "fraction": 0.382,
+  "angle": -32.4,
+  "ecrase": 0.78,
+  "flou": 2.5,
+  "luminosite": 0.75,
+  "jpeg": 85
+ },
+ {
+  "attendu": "GEN-01",
+  "variante": "actif",
+  "candidats": [
+   "GEN-01"
+  ],
+  "regle": "identifiant",
+  "lu": {
+   "fabricant": "FAB-BRAVO",
+   "modele": "MEP-806A",
+   "numero_serie": "FX-60-000117",
+   "autres": "GEN-01"
+  },
+  "ms": 9256,
+  "fraction": 0.692,
+  "angle": -14.0,
+  "ecrase": 0.91,
+  "flou": 0,
+  "luminosite": 0.9,
+  "jpeg": 75
+ },
+ {
+  "attendu": "GEN-02",
+  "variante": "actif",
+  "candidats": [
+   "GEN-02"
+  ],
+  "regle": "identifiant",
+  "lu": {
+   "fabricant": "FAB-ALPHA",
+   "modele": "MEP-806A",
+   "numero_serie": "FX-60-000243",
+   "autres": "GEN-02"
+  },
+  "ms": 9290,
+  "fraction": 0.433,
+  "angle": 8.2,
+  "ecrase": 0.73,
+  "flou": 0.8,
+  "luminosite": 0.59,
+  "jpeg": 45
+ },
+ {
+  "attendu": null,
+  "variante": "inconnu",
+  "candidats": [],
+  "regle": "",
+  "lu": {
+   "fabricant": "FAB-DELTA",
+   "modele": "XR-172",
+   "numero_serie": "QA-69-301150",
+   "autres": ""
+  },
+  "ms": 9180,
+  "fraction": 0.663,
+  "angle": -12.9,
+  "ecrase": 0.74,
+  "flou": 1.5,
+  "luminosite": 0.78,
+  "jpeg": 85
+ },
+ {
+  "attendu": "GEN-01",
+  "variante": "serie",
+  "candidats": [
+   "GEN-01"
+  ],
+  "regle": "numero_serie",
+  "lu": {
+   "fabricant": "FAB-BRAVO",
+   "modele": "MEP-806A",
+   "numero_serie": "FX-60-000117",
+   "autres": ""
+  },
+  "ms": 3104,
+  "fraction": 0.748,
+  "angle": 26.2,
+  "ecrase": 0.77,
+  "flou": 1.5,
+  "luminosite": 0.87,
+  "jpeg": 60
+ },
+ {
+  "attendu": "GEN-02",
+  "variante": "serie",
+  "candidats": [
+   "GEN-02"
+  ],
+  "regle": "numero_serie",
+  "lu": {
+   "fabricant": "FAB-BRAVO",
+   "modele": "MEP-806A",
+   "numero_serie": "FX-60-000243",
+   "autres": ""
+  },
+  "ms": 3206,
+  "fraction": 0.728,
+  "angle": -27.5,
+  "ecrase": 0.92,
+  "flou": 0,
+  "luminosite": 0.86,
+  "jpeg": 45
+ },
+ {
+  "attendu": "EXC-01",
+  "variante": "modele",
+  "candidats": [
+   "EXC-01"
+  ],
+  "regle": "modele",
+  "lu": {
+   "fabricant": "FAB-DELTA",
+   "modele": "230LCR",
+   "numero_serie": "",
+   "autres": ""
+  },
+  "ms": 2900,
+  "fraction": 0.63,
+  "angle": -13.5,
+  "ecrase": 0.78,
+  "flou": 0,
+  "luminosite": 1.15,
+  "jpeg": 85
+ },
+ {
+  "attendu": null,
+  "variante": "inconnu",
+  "candidats": [],
+  "regle": "",
+  "lu": {
+   "fabricant": "FAB-BRAVO",
+   "modele": "XR-626",
+   "numero_serie": "QA-69-740249",
+   "autres": ""
+  },
+  "ms": 3163,
+  "fraction": 0.42,
+  "angle": -6.0,
+  "ecrase": 0.87,
+  "flou": 0,
+  "luminosite": 1.15,
+  "jpeg": 45
+ },
+ {
+  "attendu": "GEN-02",
+  "variante": "modele",
+  "candidats": [
+   "GEN-01",
+   "GEN-02"
+  ],
+  "regle": "modele",
+  "lu": {
+   "fabricant": "FAB-DELTA",
+   "modele": "MEP-806A",
+   "numero_serie": "",
+   "autres": ""
+  },
+  "ms": 2986,
+  "fraction": 0.625,
+  "angle": -24.9,
+  "ecrase": 0.99,
+  "flou": 2.5,
+  "luminosite": 1.18,
+  "jpeg": 85
+ },
+ {
+  "attendu": "EXC-01",
+  "variante": "actif",
+  "candidats": [
+   "EXC-01"
+  ],
+  "regle": "identifiant",
+  "lu": {
+   "fabricant": "FAB-BRAVO",
+   "modele": "230LCR",
+   "numero_serie": "FX-EX-004512",
+   "autres": "EXC-01"
+  },
+  "ms": 3302,
+  "fraction": 0.434,
+  "angle": -17.0,
+  "ecrase": 0.75,
+  "flou": 0.8,
+  "luminosite": 0.73,
+  "jpeg": 85
+ },
+ {
+  "attendu": "GEN-01",
+  "variante": "actif",
+  "candidats": [
+   "GEN-01"
+  ],
+  "regle": "identifiant",
+  "lu": {
+   "fabricant": "FAB-BRAVO",
+   "modele": "MEP-806A",
+   "numero_serie": "FX-60-000117",
+   "autres": "GEN-01"
+  },
+  "ms": 3218,
+  "fraction": 0.397,
+  "angle": 3.7,
+  "ecrase": 0.95,
+  "flou": 2.5,
+  "luminosite": 0.93,
+  "jpeg": 60
+ },
+ {
+  "attendu": null,
+  "variante": "inconnu",
+  "candidats": [],
+  "regle": "",
+  "lu": {
+   "fabricant": "FAB-CHARLIE",
+   "modele": "XR-965",
+   "numero_serie": "QA-21-724213",
+   "autres": ""
+  },
+  "ms": 11917,
+  "fraction": 0.674,
+  "angle": -25.3,
+  "ecrase": 0.78,
+  "flou": 1.5,
+  "luminosite": 0.96,
+  "jpeg": 85
+ },
+ {
+  "attendu": "EXC-01",
+  "variante": "serie",
+  "candidats": [
+   "EXC-01"
+  ],
+  "regle": "numero_serie",
+  "lu": {
+   "fabricant": "FAB-BRAVO",
+   "modele": "230L CR",
+   "numero_serie": "FX-EX-004512",
+   "autres": ""
+  },
+  "ms": 5043,
+  "fraction": 0.509,
+  "angle": -27.7,
+  "ecrase": 0.72,
+  "flou": 2.5,
+  "luminosite": 1.0,
+  "jpeg": 45
+ },
+ {
+  "attendu": "GEN-01",
+  "variante": "serie",
+  "candidats": [
+   "GEN-01"
+  ],
+  "regle": "numero_serie",
+  "lu": {
+   "fabricant": "FAB-BRAVO",
+   "modele": "MEP-806A",
+   "numero_serie": "FX-60-000117",
+   "autres": ""
+  },
+  "ms": 10299,
+  "fraction": 0.404,
+  "angle": -2.6,
+  "ecrase": 0.82,
+  "flou": 0,
+  "luminosite": 0.57,
+  "jpeg": 45
+ },
+ {
+  "attendu": "GEN-02",
+  "variante": "serie",
+  "candidats": [
+   "GEN-02"
+  ],
+  "regle": "numero_serie",
+  "lu": {
+   "fabricant": "FAB-BRAVO",
+   "modele": "MEP-806A",
+   "numero_serie": "FX-60-000243",
+   "autres": ""
+  },
+  "ms": 11951,
+  "fraction": 0.577,
+  "angle": 16.5,
+  "ecrase": 0.98,
+  "flou": 1.5,
+  "luminosite": 0.9,
+  "jpeg": 60
+ },
+ {
+  "attendu": null,
+  "variante": "inconnu",
+  "candidats": [],
+  "regle": "",
+  "lu": {
+   "fabricant": "FAB-BRAVO",
+   "modele": "XR-989",
+   "numero_serie": "QA-44-302087",
+   "autres": ""
+  },
+  "ms": 4256,
+  "fraction": 0.699,
+  "angle": -14.3,
+  "ecrase": 0.83,
+  "flou": 1.5,
+  "luminosite": 1.23,
+  "jpeg": 75
+ },
+ {
+  "attendu": "GEN-01",
+  "variante": "modele",
+  "candidats": [
+   "GEN-01",
+   "GEN-02"
+  ],
+  "regle": "modele",
+  "lu": {
+   "fabricant": "FAB-BRAVO",
+   "modele": "MEP-806A",
+   "numero_serie": "",
+   "autres": ""
+  },
+  "ms": 2970,
+  "fraction": 0.351,
+  "angle": -17.1,
+  "ecrase": 0.76,
+  "flou": 0,
+  "luminosite": 0.99,
+  "jpeg": 45
+ },
+ {
+  "attendu": "GEN-02",
+  "variante": "modele",
+  "candidats": [
+   "GEN-01",
+   "GEN-02"
+  ],
+  "regle": "modele",
+  "lu": {
+   "fabricant": "FAB-BRAVO",
+   "modele": "MEP-806A",
+   "numero_serie": "",
+   "autres": ""
+  },
+  "ms": 2797,
+  "fraction": 0.458,
+  "angle": 7.3,
+  "ecrase": 0.69,
+  "flou": 0.8,
+  "luminosite": 1.11,
+  "jpeg": 85
+ },
+ {
+  "attendu": "EXC-01",
+  "variante": "actif",
+  "candidats": [
+   "EXC-01"
+  ],
+  "regle": "identifiant",
+  "lu": {
+   "fabricant": "FAB-ALPHA",
+   "modele": "230LCR",
+   "numero_serie": "FX-EX-004512",
+   "autres": "EXC-01"
+  },
+  "ms": 3093,
+  "fraction": 0.455,
+  "angle": 5.2,
+  "ecrase": 0.78,
+  "flou": 0,
+  "luminosite": 0.7,
+  "jpeg": 85
+ },
+ {
+  "attendu": null,
+  "variante": "inconnu",
+  "candidats": [],
+  "regle": "",
+  "lu": {
+   "fabricant": "FAB-CHARLIE",
+   "modele": "XR-694",
+   "numero_serie": "QA-20-607200",
+   "autres": ""
+  },
+  "ms": 11364,
+  "fraction": 0.355,
+  "angle": -10.5,
+  "ecrase": 0.95,
+  "flou": 0.8,
+  "luminosite": 0.53,
+  "jpeg": 45
+ },
+ {
+  "attendu": "GEN-02",
+  "variante": "actif",
+  "candidats": [
+   "GEN-02"
+  ],
+  "regle": "identifiant",
+  "lu": {
+   "fabricant": "FAB-BRAVO",
+   "modele": "MEP-806A",
+   "numero_serie": "FX-60-000243",
+   "autres": "GEN-02"
+  },
+  "ms": 11883,
+  "fraction": 0.631,
+  "angle": 30.0,
+  "ecrase": 0.96,
+  "flou": 2.5,
+  "luminosite": 1.03,
+  "jpeg": 75
+ },
+ {
+  "attendu": "EXC-01",
+  "variante": "serie",
+  "candidats": [
+   "EXC-01"
+  ],
+  "regle": "numero_serie",
+  "lu": {
+   "fabricant": "FAB-CHARLIE",
+   "modele": "230LCR",
+   "numero_serie": "FX-EX-004512",
+   "autres": ""
+  },
+  "ms": 10161,
+  "fraction": 0.75,
+  "angle": 17.4,
+  "ecrase": 0.74,
+  "flou": 1.5,
+  "luminosite": 1.17,
+  "jpeg": 75
+ },
+ {
+  "attendu": "GEN-01",
+  "variante": "serie",
+  "candidats": [
+   "GEN-01"
+  ],
+  "regle": "numero_serie",
+  "lu": {
+   "fabricant": "FAB-ALPHA",
+   "modele": "MEP-806A",
+   "numero_serie": "FX-60-000117",
+   "autres": ""
+  },
+  "ms": 7094,
+  "fraction": 0.587,
+  "angle": 29.2,
+  "ecrase": 0.77,
+  "flou": 0,
+  "luminosite": 1.04,
+  "jpeg": 60
+ },
+ {
+  "attendu": null,
+  "variante": "inconnu",
+  "candidats": [],
+  "regle": "",
+  "lu": {
+   "fabricant": "FAB-CHARLIE",
+   "modele": "XR-694",
+   "numero_serie": "QA-34-298238",
+   "autres": ""
+  },
+  "ms": 3386,
+  "fraction": 0.38,
+  "angle": -14.9,
+  "ecrase": 0.72,
+  "flou": 0.8,
+  "luminosite": 0.96,
+  "jpeg": 60
+ }
+]

@@ -1,0 +1,26 @@
+{
+  "torch": "2.11.0+cpu",
+  "onnxruntime": "1.32.0",
+  "modeles": {
+    "dinov2_small": {
+      "depot": "facebook/dinov2-small",
+      "revision": "ed25f3a31f01632728cabb09d1542f84ab7b0056",
+      "taille_entree": 224,
+      "dimension": 384,
+      "ecart_max_onnx_torch": 2.09808349609375e-05,
+      "sha256": "7f954a353d490ea4f76edc9160dc87de5d59ba65a40fe713d50e6557d7a12faa",
+      "octets": 88396083,
+      "duree_s": 9.6
+    },
+    "siglip2_base": {
+      "depot": "google/siglip2-base-patch16-224",
+      "revision": "75de2d55ec2d0b4efc50b3e9ad70dba96a7b2fa2",
+      "taille_entree": 224,
+      "dimension": 768,
+      "ecart_max_onnx_torch": 3.4570693969726562e-06,
+      "sha256": "57d919c410c92ca6cbf73cc32c22bf05bd523cb0ac3fe4487bc493bd61ce96d6",
+      "octets": 371773534,
+      "duree_s": 20.7
+    }
+  }
+}

@@ -22,6 +22,8 @@ class Config:
     modele_stt: str = "small"
     voix_fr: str = "fr_FR-siwis-medium"
     dossier_modeles: Path = RACINE / "modeles"
+    encodeur_visuel: str = "dinov2_small"  # ou siglip2_base
+    collecte: str | None = None  # dossier où ranger les photos et voix collectées (pages /capture, /enregistrer)
     journal: str | None = None  # chemin SQLite du journal de session (texte seulement) ; None = en mémoire
 
     @classmethod
@@ -38,5 +40,7 @@ class Config:
             modele_stt=env.get("PLASTRON_MODELE_STT", cls.modele_stt),
             voix_fr=env.get("PLASTRON_VOIX_FR", cls.voix_fr),
             dossier_modeles=Path(env.get("PLASTRON_MODELES", str(cls.dossier_modeles))),
+            encodeur_visuel=env.get("PLASTRON_ENCODEUR", cls.encodeur_visuel),
             journal=env.get("PLASTRON_JOURNAL"),
+            collecte=env.get("PLASTRON_COLLECTE"),
         )
