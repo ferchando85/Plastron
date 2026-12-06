@@ -1,0 +1,31 @@
+# Procédure reprise du manuel : le texte anglais suit le manuel (TM 5-3805-280-10, « Drain water separator »,
+# p. 11-4) ; les textes français et espagnols en sont des traductions, à relire par l'auteur avant tout usage.
+machine_id: 230LCR
+tache: purge_separateur_eau
+titre: {fr: "Purge du séparateur d'eau", es: "Purga del separador de agua", en: "Drain water separator"}
+declencheurs: ["separateur d'eau", "separateur", "purger", "purge", "separador de agua", "separador", "purgar", "water separator", "drain"]
+statut: extrait_du_manuel_a_relire
+documents: ["TM 5-3805-280-10"]
+etapes:
+  - numero: 1
+    texte:
+      fr: "Ouvrez la porte d'accès droite pour atteindre le séparateur d'eau."
+      es: "Abra la puerta de acceso derecha para llegar al separador de agua."
+      en: "Open right access door to access water separator."
+    source: "TM 5-3805-280-10, p. 11-4"
+    critere_visuel: "la porte d'accès droite est ouverte et le séparateur d'eau est visible"
+  - numero: 2
+    texte:
+      fr: "Ouvrez le robinet de vidange (A) et actionnez la pompe (B) pour extraire l'eau du circuit de carburant. Recueillez les résidus dans un contenant et éliminez-les correctement."
+      es: "Abra la válvula de drenaje (A) y presione la bomba (B) para extraer el agua del sistema de combustible. Recoja los residuos en un recipiente y deséchelos correctamente."
+      en: "Open drain valve (A) and press pump (B) to extract water from fuel system. Collect waste in a container and dispose of it properly."
+    source: "TM 5-3805-280-10, p. 11-4"
+    outil: "contenant de récupération"
+    critere_visuel: "un contenant est placé sous le robinet de vidange"
+  - numero: 3
+    texte:
+      fr: "Fermez le robinet de vidange."
+      es: "Cierre la válvula de drenaje."
+      en: "Close drain valve."
+    source: "TM 5-3805-280-10, p. 11-4"
+    critere_visuel: "le robinet de vidange est fermé"

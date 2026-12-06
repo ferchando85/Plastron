@@ -264,13 +264,18 @@ class Session:
     # ------------------------------------------------------------------ guidage
     def _debut_guidage(self):
         self.etat = Etat.GUIDAGE
-        self.procedure = trouver_procedure(self.machine_id, self.demande, self.dossier_procedures)
+        self.procedure = trouver_procedure(self.machine_id, self.demande, self.dossier_procedures, self._modele())
         self.etape = 0
         if self.procedure is None:
             yield self._p("pas_de_procedure", "etat")
             return
         yield self._p("debut_procedure", "etat", titre=self.procedure.titre.get(self.langue, self.procedure.titre["fr"]))
         yield from self._dire_etape()
+
+    def _modele(self) -> str | None:
+        if self.registre is None:
+            return None
+        return next((m.modele for m in self.registre.machines if m.id == self.machine_id), None)
 
     def _dire_etape(self):
         self.porte.exiger_ouverte(self.machine_id)  # lève PorteFermee si la porte n'est pas ouverte
@@ -285,6 +290,14 @@ class Session:
         if C.TERMINE.search(t):
             yield from self._fin_intervention()
             return
+        if self.procedure is None and not C.est_question(texte):  # tâche nommée après la confirmation
+            self.procedure = trouver_procedure(self.machine_id, texte, self.dossier_procedures, self._modele())
+            if self.procedure is not None:
+                self.etape = 0
+                yield self._p("debut_procedure", "etat",
+                              titre=self.procedure.titre.get(self.langue, self.procedure.titre["fr"]))
+                yield from self._dire_etape()
+                return
         if self.procedure:
             numero = C.NUMERO_ETAPE.search(t)
             if C.REPETE.search(t):

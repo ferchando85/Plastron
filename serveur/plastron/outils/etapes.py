@@ -52,16 +52,26 @@ class Procedure(BaseModel):
         return self
 
 
-def charger_procedures(machine_id: str, dossier: Path | None = None) -> list[Procedure]:
-    d = (dossier or DOSSIER_PROCEDURES) / machine_id
-    return [Procedure.model_validate(yaml.safe_load(f.read_text(encoding="utf-8"))) for f in sorted(d.glob("*.yaml"))]
+def charger_procedures(machine_id: str, dossier: Path | None = None, modele: str | None = None) -> list[Procedure]:
+    """Procédures de la machine (<dossier>/<machine_id>/) puis celles de son modèle (<dossier>/<modele>/),
+    communes à toutes les machines du modèle ; une procédure propre à la machine l'emporte."""
+    racine = dossier or DOSSIER_PROCEDURES
+    vues, sortie = set(), []
+    for d in [racine / machine_id] + ([racine / modele] if modele else []):
+        for f in sorted(d.glob("*.yaml")):
+            p = Procedure.model_validate(yaml.safe_load(f.read_text(encoding="utf-8")))
+            if p.tache not in vues:
+                vues.add(p.tache)
+                sortie.append(p)
+    return sortie
 
 
-def trouver_procedure(machine_id: str, demande: str, dossier: Path | None = None) -> Procedure | None:
+def trouver_procedure(machine_id: str, demande: str, dossier: Path | None = None,
+                      modele: str | None = None) -> Procedure | None:
     """La procédure dont le plus de déclencheurs figurent dans la demande ; aucune si rien ne correspond."""
     t = f" {normaliser(demande)} "
     meilleures = []
-    for p in charger_procedures(machine_id, dossier):
+    for p in charger_procedures(machine_id, dossier, modele):
         score = sum(f" {normaliser(d)} " in t for d in p.declencheurs)
         if score:
             meilleures.append((score, p))

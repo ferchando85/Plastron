@@ -1,0 +1,61 @@
+# Procédure reprise du manuel : le texte anglais suit le manuel (TM 9-6115-645-10, § 3-3.3.2, p. 3-13) ;
+# les textes français et espagnols en sont des traductions, à relire par l'auteur avant tout usage.
+# Commune aux machines du modèle MEP-806A (GEN-01, GEN-02).
+machine_id: MEP-806A
+tache: filtre_a_air
+titre: {fr: "Entretien du filtre à air", es: "Mantenimiento del filtro de aire", en: "Air cleaner service"}
+declencheurs: ["filtre a air", "filtre d'air", "filtro de aire", "air cleaner", "air filter"]
+statut: extrait_du_manuel_a_relire
+documents: ["TM 9-6115-645-10"]
+etapes:
+  - numero: 1
+    texte:
+      fr: "Arrêtez le groupe électrogène, paragraphe 2-9.2."
+      es: "Apague el grupo electrógeno, párrafo 2-9.2."
+      en: "Shut down generator set, paragraph 2-9.2."
+    source: "TM 9-6115-645-10, p. 3-13"
+    securite: true
+    critere_visuel: "le moteur est arrêté, le panneau de commande est éteint"
+  - numero: 2
+    texte:
+      fr: "Ouvrez la porte d'accès du filtre à air, à l'arrière du groupe électrogène."
+      es: "Abra la puerta de acceso del filtro de aire, en la parte trasera del grupo electrógeno."
+      en: "Open air cleaner access door (rear of generator set)."
+    source: "TM 9-6115-645-10, p. 3-13"
+    critere_visuel: "la porte d'accès arrière est ouverte et le boîtier du filtre est visible"
+  - numero: 3
+    texte:
+      fr: "Desserrez l'écrou à oreilles (1) et retirez le couvercle d'extrémité (2) du boîtier du filtre à air (5)."
+      es: "Afloje la tuerca de mariposa (1) y retire la tapa del extremo (2) de la carcasa del filtro de aire (5)."
+      en: "Loosen wing nut (1) and remove end cap (2) on air cleaner housing (5)."
+    source: "TM 9-6115-645-10, p. 3-13"
+    critere_visuel: "le couvercle d'extrémité est retiré"
+  - numero: 4
+    texte:
+      fr: "Retirez l'écrou à oreilles (3) et l'élément filtrant (4). S'il est encrassé, jetez l'élément filtrant."
+      es: "Retire la tuerca de mariposa (3) y el elemento filtrante (4). Si está sucio, deseche el elemento filtrante."
+      en: "Remove wing nut (3) and air cleaner element (4). If fouled, discard air cleaner element."
+    source: "TM 9-6115-645-10, p. 3-13"
+    critere_visuel: "l'élément filtrant est sorti du boîtier"
+  - numero: 5
+    texte:
+      fr: "Inspectez l'intérieur du boîtier (5) pour y trouver des débris. Essuyez l'intérieur avec un chiffon propre non pelucheux (article 1, annexe D)."
+      es: "Inspeccione el interior de la carcasa (5) en busca de residuos. Limpie el interior con un paño limpio que no suelte pelusa (artículo 1, apéndice D)."
+      en: "Inspect inside of air cleaner housing (5) for debris. Wipe housing interior with clean lint-free cloth (Item 1, Appendix D)."
+    source: "TM 9-6115-645-10, p. 3-13"
+    outil: "chiffon propre non pelucheux"
+    critere_visuel: "l'intérieur du boîtier est propre"
+  - numero: 6
+    texte:
+      fr: "Posez l'élément filtrant (4), l'écrou à oreilles (3), le couvercle (2) et serrez à la main l'écrou à oreilles (1)."
+      es: "Coloque el elemento filtrante (4), la tuerca de mariposa (3), la tapa (2) y apriete a mano la tuerca de mariposa (1)."
+      en: "Install air cleaner element (4), wing nut (3), end cap (2) and hand tighten wing nut (1)."
+    source: "TM 9-6115-645-10, p. 3-13"
+    critere_visuel: "le couvercle est en place et l'écrou est serré"
+  - numero: 7
+    texte:
+      fr: "Fermez la porte d'accès du filtre à air."
+      es: "Cierre la puerta de acceso del filtro de aire."
+      en: "Close air cleaner access door."
+    source: "TM 9-6115-645-10, p. 3-13"
+    critere_visuel: "la porte d'accès arrière est fermée"

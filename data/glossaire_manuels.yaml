@@ -1,0 +1,30 @@
+# Correspondance entre les mots de l'atelier (fr, es, en courant) et le vocabulaire des manuels TM.
+# Sert seulement à formuler la requête de recherche ; aucun texte de réponse n'en sort.
+- manuel: "air cleaner element"
+  mots: ["filtre a air", "filtre d'air", "filtro de aire", "air filter", "air cleaner"]
+- manuel: "lubricating oil engine oil OE/HDO"
+  mots: ["huile", "aceite", "engine oil", "oil"]
+- manuel: "coolant radiator antifreeze"
+  mots: ["liquide de refroidissement", "refroidissement", "refrigerante", "anticongelante", "radiateur", "radiador", "coolant", "antifreeze"]
+- manuel: "fuel filter"
+  mots: ["filtre a carburant", "filtre a gazole", "filtro de combustible", "filtro de gasoil", "fuel filter"]
+- manuel: "water separator drain valve"
+  mots: ["separateur d'eau", "separateur", "purger", "purge", "separador de agua", "purgar", "water separator", "drain"]
+- manuel: "battery batteries"
+  mots: ["batterie", "batteries", "bateria", "baterias", "battery", "batteries"]
+- manuel: "fan belt alternator belt tension"
+  mots: ["courroie", "correa", "belt"]
+- manuel: "fuel diesel tank"
+  mots: ["carburant", "diesel", "gazole", "combustible", "gasoil"]
+- manuel: "capacity"
+  mots: ["capacite", "combien de litres", "cuantos litros", "capacidad", "capacity", "how much"]
+- manuel: "hydraulic oil reservoir"
+  mots: ["huile hydraulique", "aceite hidraulico", "hydraulic oil"]
+- manuel: "track tension sag"
+  mots: ["chenille", "oruga", "track"]
+- manuel: "shut down generator set stop"
+  mots: ["arreter", "eteindre", "apagar", "detener", "shut down", "stop"]
+- manuel: "ground rod grounding"
+  mots: ["mise a la terre", "puesta a tierra", "ground rod", "grounding"]
+- manuel: "troubleshooting malfunction"
+  mots: ["ne demarre pas", "demarre pas", "no arranca", "won't start", "does not start", "panne", "averia", "falla"]

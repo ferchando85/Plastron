@@ -51,6 +51,11 @@ class Moteurs:
         self.fabrique_session = fabrique_session
         self.journal = Journal(config.journal) if config.journal else Journal()
         self.identifieur = identifieur_par_defaut(config, llm)
+        self.recherche = None
+        if config.corpus and Path(config.corpus).is_file():
+            from plastron.outils.manuel import Manuels, RechercheManuel
+
+            self.recherche = RechercheManuel(Manuels(Path(config.corpus)), self.identifieur.registre, llm)
 
 
 def identifieur_par_defaut(config: Config, llm):
@@ -74,7 +79,8 @@ def session_par_defaut(moteurs: Moteurs):
     from plastron.session import Session
 
     identifieur = getattr(moteurs, "identifieur", None)
-    return Session(identifieur=identifieur, repondeur=RepondeurLibre(moteurs.llm), journal=moteurs.journal)
+    return Session(identifieur=identifieur, repondeur=RepondeurLibre(moteurs.llm, getattr(moteurs, "recherche", None)),
+                   journal=moteurs.journal)
 
 
 def creer_app(moteurs: Moteurs) -> FastAPI:

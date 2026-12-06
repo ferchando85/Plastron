@@ -1,0 +1,53 @@
+# Procédure reprise du manuel : le texte anglais suit le manuel (TM 9-6115-645-10, § 3-3.4.1, p. 3-13) ;
+# les textes français et espagnols en sont des traductions, à relire par l'auteur avant tout usage.
+machine_id: MEP-806A
+tache: inspection_refroidissement
+titre: {fr: "Inspection du circuit de refroidissement", es: "Inspección del sistema de enfriamiento", en: "Cooling system inspection"}
+declencheurs: ["refroidissement", "radiateur", "liquide de refroidissement", "enfriamiento", "refrigeracion", "radiador", "refrigerante", "cooling", "radiator", "coolant"]
+statut: extrait_du_manuel_a_relire
+documents: ["TM 9-6115-645-10"]
+etapes:
+  - numero: 1
+    texte:
+      fr: "Arrêtez le groupe électrogène, voir le paragraphe 2-9.2."
+      es: "Apague el grupo electrógeno, vea el párrafo 2-9.2."
+      en: "Shut down generator set, refer to paragraph 2-9.2."
+    source: "TM 9-6115-645-10, p. 3-13"
+    securite: true
+    critere_visuel: "le moteur est arrêté"
+  - numero: 2
+    texte:
+      fr: "Ouvrez les deux portes d'accès du moteur. Avertissement du manuel : le circuit de refroidissement fonctionne à haute température ; le contact avec la vapeur ou le liquide sous haute pression peut causer des brûlures graves ou la mort."
+      es: "Abra las dos puertas de acceso del motor. Advertencia del manual: el sistema de enfriamiento funciona a alta temperatura; el contacto con vapor o líquido a alta presión puede causar quemaduras graves o la muerte."
+      en: "Open both engine access doors. Manual warning: cooling system operates at high temperatures. Personal injury or death from burns or scalding can result from contact with high pressure steam and/or liquid."
+    source: "TM 9-6115-645-10, p. 3-13"
+    securite: true
+    critere_visuel: "les deux portes d'accès du moteur sont ouvertes"
+  - numero: 3
+    texte:
+      fr: "Vérifiez que le radiateur n'est pas bouché par de la saleté, des feuilles ou des insectes qui gêneraient le passage de l'air."
+      es: "Compruebe que el radiador no esté tapado por suciedad, hojas o insectos que bloqueen el paso del aire."
+      en: "Check radiator for dirt, leaves, insects, etc. blocking air flow."
+    source: "TM 9-6115-645-10, p. 3-13"
+    critere_visuel: "la face du radiateur est visible et dégagée"
+  - numero: 4
+    texte:
+      fr: "Vérifiez le radiateur et les durites : fuites, raccords desserrés, fixations desserrées, corrosion, frottement et pièces manquantes."
+      es: "Revise el radiador y las mangueras: fugas, conexiones flojas, soportes flojos, corrosión, roce y piezas faltantes."
+      en: "Check radiator and hoses for leaks, loose connections, loose mountings, corrosion, chafing, and missing parts."
+    source: "TM 9-6115-645-10, p. 3-13"
+    critere_visuel: "les durites du radiateur sont visibles"
+  - numero: 5
+    texte:
+      fr: "Vérifiez le niveau du liquide de refroidissement dans le vase d'expansion (bouteille de trop-plein)."
+      es: "Revise el nivel de refrigerante en el depósito de recuperación (botella de rebose)."
+      en: "Check coolant level at coolant recovery (overflow) bottle."
+    source: "TM 9-6115-645-10, p. 3-13"
+    critere_visuel: "le vase d'expansion et son niveau sont visibles"
+  - numero: 6
+    texte:
+      fr: "Fermez les deux portes d'accès du moteur."
+      es: "Cierre las dos puertas de acceso del motor."
+      en: "Close both engine access doors."
+    source: "TM 9-6115-645-10, p. 3-13"
+    critere_visuel: "les deux portes d'accès du moteur sont fermées"

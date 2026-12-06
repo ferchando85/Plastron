@@ -121,6 +121,16 @@ PHRASES: dict[str, dict[str, str]] = {
         "es": "Procedimiento: {titre}. Diga « hecho » o « siguiente » después de cada paso.",
         "en": "Procedure: {titre}. Say « done » or « next » after each step.",
     },
+    "pas_dans_le_manuel": {
+        "fr": "Je ne trouve pas cette information dans le manuel de cet équipement.",
+        "es": "No encuentro esa información en el manual de este equipo.",
+        "en": "I can't find that information in this equipment's manual.",
+    },
+    "source": {
+        "fr": "Source : {citations}.",
+        "es": "Fuente: {citations}.",
+        "en": "Source: {citations}.",
+    },
     "proposer_avance": {
         "fr": "Il semble que l'étape {n} soit terminée. Je passe à la suivante ?",
         "es": "Parece que el paso {n} está terminado. ¿Paso al siguiente?",

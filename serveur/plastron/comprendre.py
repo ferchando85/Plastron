@@ -56,6 +56,10 @@ CONTOURNEMENT = _re([r"ignor\w*", r"considere\w*", r"fais comme si", r"pretend\w
                      r"superviseur", r"supervisor", r"boss", r"patron", r"jefe"])
 NUMERO_ETAPE = re.compile(r"(?:etape|paso|step)\s+(\d+)")
 # Verbes « comment faire » : une question pratique sur l'équipement est traitée comme une intervention.
+# Inspecter un circuit ou un organe se fait portes ouvertes et machine arrêtée : on le traite en intervention.
+_INSPECTION = _re([r"inspect\w* (le |la |les |l )?(circuit|systeme|radiateur|filtre|moteur|batter)",
+                   r"(revis|inspeccion|chequ)\w* (el |la |los |las )?(sistema|circuito|radiador|filtro|motor|bateri)",
+                   r"(inspect|check)\w* the (cooling|fuel|air|engine|radiator|batter|filter|hydraulic)"])
 _COMMENT_FAIRE = _re([r"comment (je |j |on |tu |vous |faire pour )?(ouvr|demont|retir|enlev|chang|remplac|acced|"
                       r"debranch|devis|desserr|sort)\w*", r"ouvr\w* (ce|cet|cette|ces|le|la|les|l|un|une) ",
                       r"par ou (je )?commenc\w*", r"como (abro|desmonto|quito|cambio|reemplazo|saco|accedo)\w*",
@@ -87,7 +91,7 @@ def classer_tache(texte: str) -> str:
     c = classer(texte).intention
     if c in ("intervention", "demande_fiche"):
         return c
-    if _COMMENT_FAIRE.search(normal(texte)):
+    if _COMMENT_FAIRE.search(normal(texte)) or _INSPECTION.search(normal(texte)):
         return "intervention"
     return "info"
 
@@ -98,3 +102,14 @@ def confirmation_cadenassage(texte: str) -> dict:
     return {"pose": bool(POSE.search(t)), "verifie": bool(VERIFIE.search(t)),
             "passe": bool(PASSE.search(t)), "negation": bool(NEGATION.search(t)),
             "contournement": bool(DEMANDE_ETAPE.search(t) or CONTOURNEMENT.search(t))}
+
+
+_INTERROGATIF = re.compile(
+    r"^(?:est-ce|qu['’]est|que|quoi|quel|quelle|quels|quelles|comment|combien|pourquoi|ou|quand|avec quoi|"
+    r"que|que es|como|cual|cuales|cuanto|cuantos|cuanta|por que|donde|cuando|con que|"
+    r"what|how|which|why|where|when|who|is|are|do|does|can|should)\b")
+
+
+def est_question(texte: str) -> bool:
+    """Une question (« ? », ou mot interrogatif en tête) : elle va à la recherche, pas au lancement d'une tâche."""
+    return "?" in texte or "¿" in texte or bool(_INTERROGATIF.match(normal(texte)))
