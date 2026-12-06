@@ -1,0 +1,44 @@
+[project]
+name = "maintelien"
+version = "0.1.0"
+description = "Relie l'ordre de travail, le manuel et la fiche de cadenassage, et répond dans la langue de la question (FR, ES, EN)."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "AGPL-3.0-only" }
+dependencies = [
+    "pydantic>=2.14",
+    "pyyaml>=6.0",
+    "requests>=2.34",
+    "pymupdf>=2.2",
+    "bm25s>=0.3.17",
+    "PyStemmer>=2.2",
+    "qdrant-client>=1.20",
+    "numpy>=2.0",
+    "lingua-language-detector>=2.2",
+]
+
+[project.optional-dependencies]
+# Dépendances installées au besoin (indexation vectorielle, API web, données).
+rag = [
+    "sentence-transformers>=6.3",
+    "FlagEmbedding>=1.4",
+]
+api = ["fastapi>=0.165", "uvicorn>=0.55"]
+donnees = ["huggingface_hub>=2.6", "pandas>=2.2", "pyarrow>=18"]
+# Les tests de l'API utilisent le TestClient de FastAPI (httpx), sans réseau.
+dev = ["pytest>=9.2", "fastapi>=0.165", "httpx>=0.29"]
+# Outil de lancement des calculs GPU sur Kaggle (pas nécessaire pour les tests).
+kaggle = ["kaggle>=2.2.5"]
+
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["maintelien"]
+
+[tool.setuptools.package-data]
+maintelien = ["statique/*.html"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

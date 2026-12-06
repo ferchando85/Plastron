@@ -1,0 +1,29 @@
+{
+  "projet": "MainteLien",
+  "commit": "333300c",
+  "fichiers": {
+    "maintelien/__init__.py": "8ecc9e2f6dc54d0b8b0874029c846a938f8ca388a8792b0092644d7ea4c1768b",
+    "maintelien/api.py": "7dbed4c1cac436aff4fde7737c4f63251437efa29c81c4fb1f08ada405074fd2",
+    "maintelien/assemble.py": "4d383f6a3cb5fcb4840e0bcb586954a0e669b2cbf8b14937790383af7704bb77",
+    "maintelien/base.py": "d4d0c748f54714a950261fa3428a5bd40c0e52c5e01b01e55e6428377c2040c2",
+    "maintelien/chunking.py": "f9f1649244b243fbcadd8e6927a2f3ed05c1dfcbbdf289757e4abf083e6fd8d2",
+    "maintelien/diagnostics.py": "afb033432b7a9a98086ea70f9f76580029f26d2c09c479d2ec7b2f7df26a120a",
+    "maintelien/embeddings.py": "fac294144736dd3e5f8f35428b150efcdcf7ae339a0189d2d928bc92e2a03c70",
+    "maintelien/evaluation.py": "d6f5ee612d32a5031c5d378b71f7728ed86626ae54154cbca4e1547cb85d111e",
+    "maintelien/fiches.py": "aa52859175c5ecc1945cd0a599151b431a184843f50176de7f85c1c27959c508",
+    "maintelien/generate.py": "f975c7f23bc8b9a012358e11bf51404d01d3cffcd90dfb540a6174fcbcace893",
+    "maintelien/index_bm25.py": "add45c1b6d22abae04017c6088a982000823589dfb75794b05007c11a23be677",
+    "maintelien/index_qdrant.py": "c5185f8b40d0170830acf384f17e12fd98c8bf21be464f95b29cd58396667dd5",
+    "maintelien/ingest.py": "fab220e6600b18741b959139c0daf3545ff3f002f3e4b7f1a799f193b6fd7702",
+    "maintelien/intention.py": "0274631a4c9e385e111f4aa9f53d9717a9a79e01df78fd6af0a1520df301f6ed",
+    "maintelien/langue.py": "7f411490b202e24f6dcc6cee13d1843daef7edbb0d116d8ea232cbd4a2690461",
+    "maintelien/machines.py": "793ddc1bf1b40b53b70c01107d3564b9afc644da8324ed5fc0005d7c1e93f785",
+    "maintelien/rerank.py": "d690be79f44c65f968dc36cca794cbbf3e246a86c94c314404181166588514e3",
+    "maintelien/retrieve.py": "d2b0df2baf7fdfc7c638427a8bc3e93d59b91778073cd75475ec7273351ff635",
+    "maintelien/securite.py": "672ffcc5f9cc017e75c58cf352bd599ed8c46ba429bc5bc6af2358d938966fd8",
+    "maintelien/sources.py": "83ecd7f1813f4ad3b1d62006fbe383b157e8cda2981ede130b6769b6c9f6e5ba",
+    "maintelien/statique/index.html": "ff248881daaf45f857753d70c08a84c94d804af840cb442443ca7cb22be1936c",
+    "maintelien/systeme.py": "289d3367d6537ca756ca6967471ec4596b886047f0d04c9aec56a9e62f173fd5",
+    "maintelien/work_orders.py": "1b230f55d7abbb90d3f94b59a4e3af17b3c9b69ad64baa2245c992bfafc1f87c"
+  }
+}

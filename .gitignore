@@ -1,0 +1,27 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+.env
+.env.*
+# Poids, modèles et jeux de données : régénérés ou téléchargés par script (voir README).
+*.pt
+*.onnx
+*.engine
+*.gguf
+*.safetensors
+*.pdf
+modeles/
+donnees_brutes/
+data/references_images/*.jpg
+data/references_images/*.png
+# Métadonnées Kaggle générées avec l'utilisateur lu dans l'environnement.
+kaggle/_genere/
+resultats/kaggle/**/*.pt
+# MLflow local.
+mlruns/
+mlartifacts/
+# Sessions enregistrées localement (texte seulement, effaçable).
+serveur/sessions*.sqlite

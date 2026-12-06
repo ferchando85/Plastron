@@ -1,0 +1,30 @@
+[project]
+name = "plastron"
+version = "0.1.0"
+description = "Assistant porté sur la poitrine : identifie l'équipement, remet la fiche de cadenassage littérale et guide à voix haute avec les sources."
+readme = "../README.md"
+requires-python = ">=3.12"
+license = { text = "AGPL-3.0-only" }
+authors = [{ name = "Fernando Suárez Arce" }]
+dependencies = [
+    "maintelien",
+    "pydantic>=2.10",
+    "pyyaml>=6.0",
+    "numpy>=2.0",
+]
+
+[project.optional-dependencies]
+# Voix : reconnaissance (faster-whisper), synthèse (Piper), orchestration (Pipecat).
+voix = ["faster-whisper>=1.1", "piper-tts>=1.2"]
+serveur = ["fastapi>=0.115", "uvicorn>=0.32", "httpx>=0.28"]
+dev = ["pytest>=8.3", "ruff>=0.8", "fastapi>=0.115", "httpx>=0.28"]
+
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["plastron*"]
+
+[tool.setuptools.package-data]
+plastron = ["statique/*", "voix/phrases/*"]

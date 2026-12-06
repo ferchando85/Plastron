@@ -1,0 +1,37 @@
+# Vérifications à chaque poussée : style, tests (sécurité comprise, sans GPU ni réseau), copie de MainteLien
+# intacte, aucun secret dans les fichiers ni dans l'historique.
+name: ci
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  tests:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: serveur/pyproject.toml
+      - name: Dépendances
+        run: pip install -e tiers/maintelien -e "serveur[dev]"
+      - name: Style (ruff)
+        run: ruff check serveur scripts tests
+      - name: Tests
+        run: python -m pytest -q
+      - name: Aucun secret dans les fichiers ni dans l'historique
+        run: python scripts/verifier_secrets.py --historique

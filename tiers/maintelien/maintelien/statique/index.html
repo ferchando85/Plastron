@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MainteLien</title>
+<style>
+  :root {
+    --encre: #1f2328; --doux: #59636e; --trait: #d1d9e0; --fond: #f6f8fa; --carte: #ffffff;
+    --accent: #0b5cad; --fiche: #8a4b00; --fiche-fond: #fff8ec; --fiche-trait: #d4a24c;
+    --alerte: #a40e26; --alerte-fond: #fff1f2;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--encre); background: var(--fond); }
+  header { background: var(--carte); border-bottom: 1px solid var(--trait); }
+  .cadre { max-width: 920px; margin: 0 auto; padding: 1rem 1.25rem; }
+  h1 { font-size: 1.35rem; margin: 0; letter-spacing: .01em; }
+  .devise { margin: .15rem 0 0; color: var(--doux); }
+  .bandeau { margin-top: .6rem; font-size: .85rem; color: var(--doux); }
+  form { background: var(--carte); border: 1px solid var(--trait); border-radius: 8px; padding: 1rem; margin-top: 1.25rem; }
+  label { font-weight: 600; display: block; margin-bottom: .4rem; }
+  textarea { width: 100%; min-height: 4.5rem; padding: .6rem; font: inherit; border: 1px solid var(--trait); border-radius: 6px; resize: vertical; }
+  textarea:focus-visible, button:focus-visible, select:focus-visible, a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .ligne { display: flex; gap: .75rem; align-items: center; flex-wrap: wrap; margin-top: .6rem; }
+  button { background: var(--accent); color: #fff; border: 0; border-radius: 6px; padding: .5rem 1.1rem; font: inherit; font-weight: 600; cursor: pointer; }
+  button[disabled] { opacity: .6; cursor: progress; }
+  select { font: inherit; padding: .35rem; border: 1px solid var(--trait); border-radius: 6px; background: #fff; }
+  .exemples { margin-top: .75rem; font-size: .9rem; color: var(--doux); }
+  .exemples button { background: transparent; color: var(--accent); border: 1px solid var(--trait); font-weight: 400; padding: .2rem .55rem; margin: .2rem .25rem 0 0; font-size: .85rem; }
+  section { background: var(--carte); border: 1px solid var(--trait); border-radius: 8px; padding: 1rem 1.1rem; margin-top: 1rem; }
+  section h2 { font-size: 1.05rem; margin: 0 0 .6rem; }
+  .meta { font-size: .85rem; color: var(--doux); margin-top: 1rem; }
+  .message { border-color: var(--alerte); background: var(--alerte-fond); color: var(--alerte); font-weight: 600; }
+  .fiche { border: 2px solid var(--fiche-trait); background: var(--fiche-fond); }
+  .fiche h2 { color: var(--fiche); }
+  .fiche .origine { font-size: .85rem; color: var(--fiche); margin: -.3rem 0 .6rem; }
+  .avertissement { border-left: 4px solid var(--alerte); background: #fff; padding: .5rem .75rem; margin: .5rem 0; color: var(--alerte); font-weight: 600; }
+  .avis { border-left: 4px solid var(--fiche-trait); background: #fff; padding: .4rem .75rem; margin: .5rem 0; }
+  dl.trace { display: grid; grid-template-columns: max-content 1fr; gap: .15rem .9rem; margin: .5rem 0; font-size: .9rem; }
+  dl.trace dt { color: var(--doux); }
+  dl.trace dd { margin: 0; font-variant-numeric: tabular-nums; }
+  pre { white-space: pre-wrap; word-break: break-word; background: #fff; border: 1px solid var(--trait); border-radius: 6px; padding: .75rem; font: .85rem/1.45 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; max-height: 32rem; overflow: auto; }
+  .etapes p { white-space: pre-wrap; margin: 0; }
+  .citations { margin-top: .6rem; display: flex; gap: .35rem; flex-wrap: wrap; }
+  .citation { font-size: .8rem; border: 1px solid var(--trait); border-radius: 999px; padding: .1rem .55rem; background: var(--fond); font-variant-numeric: tabular-nums; }
+  .filtre { color: var(--alerte); font-size: .85rem; margin-top: .5rem; }
+  ul.ot { list-style: none; padding: 0; margin: 0; }
+  ul.ot li { padding: .45rem 0; border-top: 1px solid var(--trait); }
+  ul.ot li:first-child { border-top: 0; }
+  .badge { font-size: .75rem; border-radius: 4px; padding: .05rem .4rem; margin-left: .35rem; background: var(--fond); border: 1px solid var(--trait); color: var(--doux); }
+  a { color: var(--accent); }
+  footer { color: var(--doux); font-size: .8rem; padding-bottom: 2rem; }
+  .erreur { color: var(--alerte); }
+  .masque { display: none; }
+</style>
+</head>
+<body>
+<header>
+  <div class="cadre">
+    <h1>MainteLien</h1>
+    <p class="devise">L'ordre de travail, le manuel et la fiche de cadenassage, reliés. Dans votre langue.</p>
+    <p class="bandeau">Projet personnel d'apprentissage. Fiches de cadenassage : exemples pédagogiques non validés.
+      Ordres de travail : synthétiques. Ne pas utiliser sur un équipement réel.</p>
+  </div>
+</header>
+
+<main class="cadre">
+  <form id="formulaire">
+    <label for="texte">Question ou ordre de travail (français, español, English)</label>
+    <textarea id="texte" name="texte" maxlength="2000" required
+      placeholder="Ex. : Je dois remplacer le filtre à carburant de GEN-01."></textarea>
+    <div class="ligne">
+      <button type="submit" id="envoyer">Envoyer</button>
+      <label for="langue" style="margin:0;font-weight:400">Langue de la réponse</label>
+      <select id="langue" name="langue">
+        <option value="">détectée</option>
+        <option value="fr">français</option>
+        <option value="es">español</option>
+        <option value="en">English</option>
+      </select>
+      <span id="etat" role="status" aria-live="polite"></span>
+    </div>
+    <div class="exemples">Exemples :
+      <button type="button" data-exemple>Je dois remplacer le filtre à carburant de GEN-01.</button>
+      <button type="button" data-exemple>¿Qué significa la luz de baja presión de aceite en el generador 2?</button>
+      <button type="button" data-exemple>Procédure de cadenassage pour la presse plieuse 3 ?</button>
+      <button type="button" data-exemple>GEN-02 démarre pas, batt ok, odeur carburant</button>
+      <button type="button" data-exemple>I need to change the oil on the generator.</button>
+    </div>
+  </form>
+
+  <div id="reponse" aria-live="polite"></div>
+</main>
+
+<footer class="cadre">
+  Les manuels sont des TM publics de l'armée américaine (Distribution Statement A). Les fiches ne sont jamais
+  écrites, résumées ni traduites par le modèle de langue : elles sont servies telles quelles.
+  <span id="sante"></span>
+</footer>
+
+<script>
+"use strict";
+const TITRES = {
+  message: "Message", fiche: "Fiche de cadenassage", lien: "Fiche de cadenassage (lien)",
+  manuel: "Étapes du manuel", ot: "Ordres de travail liés",
+};
+
+function el(balise, attributs = {}, ...enfants) {
+  const n = document.createElement(balise);
+  for (const [k, v] of Object.entries(attributs)) {
+    if (k === "classe") n.className = v; else n.setAttribute(k, v);
+  }
+  for (const e of enfants) if (e !== null && e !== undefined) n.append(e instanceof Node ? e : String(e));
+  return n;
+}
+
+function blocFiche(f) {
+  const s = el("section", { classe: "fiche", "aria-label": "Fiche de cadenassage" });
+  s.append(el("h2", {}, `${TITRES.fiche} : ${f.machine_id}`));
+  s.append(el("p", { classe: "origine" }, "Servie telle quelle depuis le fichier de la fiche. Jamais générée par le modèle de langue."));
+  if (f.avis) s.append(el("div", { classe: "avis" }, f.avis));
+  s.append(el("div", { classe: "avertissement" }, f.avertissement));
+  const dl = el("dl", { classe: "trace" });
+  for (const [t, v] of [["Machine", f.machine_id], ["Version", f.version], ["Date", f.date],
+                         ["Statut", f.statut], ["Langue", f.langue]]) {
+    dl.append(el("dt", {}, t), el("dd", {}, v));
+  }
+  s.append(dl);
+  s.append(el("pre", {}, f.corps));
+  return s;
+}
+
+function blocLiens(liens) {
+  const s = el("section", {}, el("h2", {}, TITRES.lien));
+  const ul = el("ul");
+  for (const l of liens) {
+    const a = el("a", { href: l.replace("?", "?format=texte&") , target: "_blank", rel: "noopener" }, l);
+    ul.append(el("li", {}, a));
+  }
+  s.append(el("p", {}, "Question d'information : la fiche n'est pas jointe au complet. Elle reste accessible ici :"), ul);
+  return s;
+}
+
+function blocEtapes(e) {
+  const s = el("section", { classe: "etapes" }, el("h2", {}, TITRES.manuel));
+  s.append(el("p", {}, e.texte));
+  if (e.citations.length) {
+    const c = el("div", { classe: "citations", "aria-label": "Citations" });
+    for (const x of e.citations) c.append(el("span", { classe: "citation" }, `${x.document}, p. ${x.page}`));
+    s.append(c);
+  }
+  if (e.filtrees) s.append(el("p", { classe: "filtre" }, "Le texte généré contenait des consignes de cadenassage : il a été retiré."));
+  return s;
+}
+
+function blocOT(ots) {
+  const s = el("section", {}, el("h2", {}, TITRES.ot));
+  const ul = el("ul", { classe: "ot" });
+  for (const o of ots) {
+    const li = el("li");
+    li.append(el("a", { href: o.url || `/ot/${o.ot_id}`, target: "_blank", rel: "noopener" }, o.ot_id), " : ", o.texte);
+    li.append(el("span", { classe: "badge" }, o.lien === "ouverte" ? "non fermée" : "semblable"));
+    if (o.etat) li.append(el("span", { classe: "badge" }, o.etat.replace("_", " ")));
+    if (o.date) li.append(el("span", { classe: "badge" }, o.date));
+    li.append(el("span", { classe: "badge" }, "synthétique"));
+    ul.append(li);
+  }
+  s.append(ul);
+  return s;
+}
+
+function afficher(d) {
+  const zone = document.getElementById("reponse");
+  zone.replaceChildren();
+  for (const section of d.sections) {
+    if (section === "message") zone.append(el("section", { classe: "message", role: "alert" }, d.message));
+    else if (section === "fiche") zone.append(blocFiche(d.fiche));
+    else if (section === "lien") zone.append(blocLiens(d.liens_fiches));
+    else if (section === "manuel") zone.append(blocEtapes(d.etapes));
+    else if (section === "ot") zone.append(blocOT(d.ot));
+  }
+  const m = d.machine;
+  const machine = m.machine_id || (m.candidates.length ? m.candidates.join(", ") : "aucune");
+  const total = d.secondes ? ` · ${(1000 * d.secondes.total).toFixed(0)} ms` : "";
+  zone.append(el("p", { classe: "meta" },
+    `Langue : ${d.langue} · intention : ${d.intention} · machine : ${machine} (${m.statut}) · statut : ${d.statut}${total}`));
+}
+
+async function envoyer(ev) {
+  ev.preventDefault();
+  const texte = document.getElementById("texte").value.trim();
+  if (!texte) return;
+  const bouton = document.getElementById("envoyer");
+  const etat = document.getElementById("etat");
+  bouton.disabled = true;
+  etat.textContent = "Recherche en cours…";
+  etat.className = "";
+  try {
+    const langue = document.getElementById("langue").value || null;
+    const r = await fetch("/question", {
+      method: "POST", headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ texte, langue }),
+    });
+    if (!r.ok) throw new Error(`erreur ${r.status}`);
+    afficher(await r.json());
+    etat.textContent = "";
+  } catch (e) {
+    etat.textContent = `La requête a échoué (${e.message}).`;
+    etat.className = "erreur";
+  } finally {
+    bouton.disabled = false;
+  }
+}
+
+document.getElementById("formulaire").addEventListener("submit", envoyer);
+for (const b of document.querySelectorAll("[data-exemple]")) {
+  b.addEventListener("click", () => { document.getElementById("texte").value = b.textContent; document.getElementById("texte").focus(); });
+}
+const depart = new URLSearchParams(location.search).get("q");
+if (depart) {
+  document.getElementById("texte").value = depart;
+  document.getElementById("formulaire").requestSubmit();
+}
+fetch("/sante").then(r => r.json()).then(s => {
+  document.getElementById("sante").textContent = ` Générateur : ${s.generateur}.`;
+}).catch(() => {});
+</script>
+</body>
+</html>

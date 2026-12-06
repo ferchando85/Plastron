@@ -1,0 +1,13 @@
+# Configuration des outils pour tout le dépôt (le paquet Python est dans serveur/).
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["serveur", "."]
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+extend-exclude = ["tiers"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+ignore = ["E501"]
