@@ -1,0 +1,4 @@
+mode,courant_ma_min,courant_ma_max,autonomie_h_500mah_min,autonomie_h_500mah_max,autonomie_h_1000mah_min,autonomie_h_1000mah_max
+veille,5.0,30.0,16.7,100.0,33.3,200.0
+a_la_demande_20_questions_h,13.3,36.9,13.6,37.6,27.1,75.2
+continu_1_image_s,155.0,155.0,3.2,3.2,6.5,6.5

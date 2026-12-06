@@ -1,0 +1,42 @@
+{
+  "nature": "ESTIMATION à partir de courants publiés et d'hypothèses, pas une mesure",
+  "hypotheses": {
+    "continu_ma": 155.0,
+    "wifi_actif_ma": 110.0,
+    "veille_ma": [
+      5.0,
+      30.0
+    ],
+    "questions_par_heure": 20,
+    "duree_question_s": 10.0
+  },
+  "modes": [
+    {
+      "mode": "veille",
+      "courant_ma_min": 5.0,
+      "courant_ma_max": 30.0,
+      "autonomie_h_500mah_min": 16.7,
+      "autonomie_h_500mah_max": 100.0,
+      "autonomie_h_1000mah_min": 33.3,
+      "autonomie_h_1000mah_max": 200.0
+    },
+    {
+      "mode": "a_la_demande_20_questions_h",
+      "courant_ma_min": 13.3,
+      "courant_ma_max": 36.9,
+      "autonomie_h_500mah_min": 13.6,
+      "autonomie_h_500mah_max": 37.6,
+      "autonomie_h_1000mah_min": 27.1,
+      "autonomie_h_1000mah_max": 75.2
+    },
+    {
+      "mode": "continu_1_image_s",
+      "courant_ma_min": 155.0,
+      "courant_ma_max": 155.0,
+      "autonomie_h_500mah_min": 3.2,
+      "autonomie_h_500mah_max": 3.2,
+      "autonomie_h_1000mah_min": 6.5,
+      "autonomie_h_1000mah_max": 6.5
+    }
+  ]
+}

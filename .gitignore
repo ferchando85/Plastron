@@ -25,3 +25,8 @@ mlruns/
 mlartifacts/
 # Sessions enregistrées localement (texte seulement, effaçable).
 serveur/sessions*.sqlite
+
+# Micrologiciel : configuration locale (secrets) et compilation
+firmware/broche/src/plastron_config.h
+firmware/**/.pio/
+mlflow.db

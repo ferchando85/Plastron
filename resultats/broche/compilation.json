@@ -1,0 +1,17 @@
+{
+  "nature": "compilation seulement, sans matériel (aucune carte achetée, rien flashé)",
+  "date": "2026-12-06",
+  "carte": "XIAO ESP32-S3 Sense (seeed_xiao_esp32s3)",
+  "plateforme": "espressif32 6.9.0",
+  "cadre_arduino": "3.20017.241212+sha.dcc1105b",
+  "avertissements": 0,
+  "ram_statique_octets": 51176,
+  "ram_totale_octets": 327680,
+  "flash_octets": 924149,
+  "flash_totale_octets": 3342336,
+  "ram_pourcent": 15.6,
+  "flash_pourcent": 27.6,
+  "binaire_octets": 924512,
+  "binaire_sha256": "124f2cae904e570b7e5253e7a7f91c4a7a6c556832faf68143e024d2c9b272e6",
+  "duree_s": 1.2
+}
