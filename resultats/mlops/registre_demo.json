@@ -1,5 +1,5 @@
 {
-  "nature": "laboratoire local : registre MLflow sur fichiers, résultats E2 synthétiques",
+  "nature": "laboratoire local : registre MLflow local (SQLite), résultats E2 synthétiques",
   "date": "2026-12-06",
   "mlflow": "3.18.0",
   "etapes": {

@@ -185,7 +185,7 @@ def main() -> int:
         etapes["forcage"] = {"production_apres": production(c).version}
         t_rb = time.perf_counter()
         etapes["retour_arriere"] = retour_arriere(c) | {"duree_s": round(time.perf_counter() - t_rb, 2)}
-        resume = {"nature": "laboratoire local : registre MLflow sur fichiers, résultats E2 synthétiques",
+        resume = {"nature": "laboratoire local : registre MLflow local (SQLite), résultats E2 synthétiques",
                   "date": time.strftime("%Y-%m-%d"), "mlflow": mlflow.__version__, "etapes": etapes,
                   "retour_arriere_reussi": etapes["retour_arriere"]["vers"] == etapes["v_reference"]["version"]
                   and production(c).version == etapes["v_reference"]["version"],
