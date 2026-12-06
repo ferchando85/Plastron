@@ -2,7 +2,7 @@
 name = "plastron"
 version = "0.1.0"
 description = "Assistant porté sur la poitrine : identifie l'équipement, remet la fiche de cadenassage littérale et guide à voix haute avec les sources."
-readme = "../README.md"
+
 requires-python = ">=3.12"
 license = { text = "AGPL-3.0-only" }
 authors = [{ name = "Fernando Suárez Arce" }]
