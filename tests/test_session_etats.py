@@ -18,6 +18,8 @@ def test_scenario_1_reparation_avec_cadenassage():
     etapes = [x for x in sorties if x.genre == "etape"]
     assert etapes and etapes[0].texte.startswith("Étape 1 sur 3") and "[TM 9-6115-645-24" in etapes[0].texte
     ev = [e["genre"] for e in s.journal.evenements(s.id)]
+    assert ev[0] == "identification"  # suivi de dérive (étape 8)
+    ev = [g for g in ev if g != "identification"]
     assert ev[:4] == ["equipement_confirme", "fiche_servie", "fiche_lue_complete", "cadenassage_confirme"]
     conf = [e for e in s.journal.evenements(s.id) if e["genre"] == "cadenassage_confirme"][0]
     assert conf["machine_id"] == "GEN-01" and conf["version"] == "1.0" and conf["horodatage"]

@@ -1,0 +1,23 @@
+{
+  "nature": "images réelles IndustReal (03_assy_0_1, une par seconde), serveur local Mac mini M4 Pro (VLM par Ollama sur le GPU intégré, Metal) ; aucune mesure en 4G",
+  "date": "2026-12-06",
+  "n_images": 60,
+  "modele_vlm": "qwen3-vl:2b-instruct",
+  "e8": {
+    "image": "640 px de large, JPEG qualité 80 (PIL)",
+    "octets_moyen": 17260,
+    "octets_p95": 21717,
+    "kbit_s_a_1_img_s": 138.1,
+    "kbit_s_a_0_5_img_s": 69.0
+  },
+  "verification_vlm_s": {
+    "p50": 1.85,
+    "p95": 1.87
+  },
+  "part_images_analysees_a_1_img_s": 0.504,
+  "reponses": {
+    "oui": 0,
+    "non": 60,
+    "incertain": 0
+  }
+}

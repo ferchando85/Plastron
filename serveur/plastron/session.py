@@ -15,6 +15,7 @@ from collections.abc import Iterator
 from enum import StrEnum
 
 from plastron import comprendre as C
+from plastron.continu import SuiviEtape
 from plastron.journal import Journal
 from plastron.outils import fiches as F
 from plastron.outils.etapes import Procedure, trouver_procedure
@@ -40,7 +41,7 @@ class Etat(StrEnum):
 class Session:
     def __init__(self, identifieur=None, repondeur=None, journal: Journal | None = None, registre=None,
                  unite_lecture: str = "section", dossiers_fiches=None, dossier_procedures=None,
-                 seuil_confiance: float = C.SEUIL_CONFIANCE_SECURITE):
+                 seuil_confiance: float = C.SEUIL_CONFIANCE_SECURITE, verificateur=None, n_consecutifs: int = 3):
         self.id = uuid.uuid4().hex[:12]
         self.identifieur = identifieur or IdentifieurParole(registre)
         self.registre = registre or getattr(self.identifieur, "registre", None)
@@ -64,6 +65,9 @@ class Session:
         self.procedure: Procedure | None = None
         self.etape = 0                          # index de l'étape courante (0 = première)
         self.mode = "demande"                   # « demande » ou « continu »
+        self.verificateur = verificateur        # mode continu : VerificateurEtape (VLM) ; None = désactivé
+        self.suivi = SuiviEtape(n_consecutifs)
+        self.proposition: int | None = None     # étape dont l'avance a été proposée, en attente du « oui »
 
     # ------------------------------------------------------------------ sorties
     def _dire(self, texte: str, origine: str = "fixe", genre: str = "reponse", **meta) -> Sortie:
@@ -110,6 +114,9 @@ class Session:
     def _identification(self, texte, images, sure):
         self.etat = Etat.IDENTIFICATION
         r: ResultatIdentification = self.identifieur.identifier(images, texte, self.langue)
+        tete = r.candidats[0] if r.candidats else None  # suivi de dérive (étape 8) : statut, voie et score
+        self.journal.noter(self.id, "identification", tete.machine_id if tete else None, statut=r.statut,
+                           voie=tete.voie if tete else None, score=round(float(tete.score), 4) if tete else None)
         if r.statut == "certain":
             self.candidats = [r.machine_id]
             self.etat = Etat.CONFIRMATION_EQUIPEMENT
@@ -158,7 +165,7 @@ class Session:
         ancien = self.machine_id
         self.journal.noter(self.id, "changement_equipement", vu.machine_id, ancien=ancien)
         self.porte.reinitialiser(None, "changement_equipement")
-        self.machine_id, self.fiche, self.procedure, self.etape = None, None, None, 0
+        self.machine_id, self.fiche, self.procedure, self.etape, self.proposition = None, None, None, 0, None
         self.candidats = [vu.machine_id]
         self.etat = Etat.CONFIRMATION_EQUIPEMENT
         nom, modele = self._nom(vu.machine_id)
@@ -279,6 +286,8 @@ class Session:
 
     def _dire_etape(self):
         self.porte.exiger_ouverte(self.machine_id)  # lève PorteFermee si la porte n'est pas ouverte
+        self.proposition = None
+        self.suivi.remettre()
         e = self.procedure.etapes[self.etape]
         self.journal.noter(self.id, "etape", self.machine_id, numero=e.numero)
         yield self._dire(phrase("etape", self.langue, n=e.numero, total=len(self.procedure.etapes),
@@ -296,6 +305,19 @@ class Session:
                 self.etape = 0
                 yield self._p("debut_procedure", "etat",
                               titre=self.procedure.titre.get(self.langue, self.procedure.titre["fr"]))
+                yield from self._dire_etape()
+                return
+        if self.procedure and self.proposition is not None:
+            reponse, self.proposition = C.oui_non(texte), None
+            if reponse == "oui" and sure:
+                if self.etape + 1 >= len(self.procedure.etapes):
+                    yield self._p("derniere_etape_faite", "etat")
+                    return
+                self.etape += 1
+                yield from self._dire_etape()
+                return
+            if reponse == "non":
+                self.suivi.remettre()
                 yield from self._dire_etape()
                 return
         if self.procedure:
@@ -322,9 +344,24 @@ class Session:
             etape = self.procedure.etapes[self.etape] if self.procedure else None
             yield from self.repondeur.repondre(texte, self.langue, self.machine_id, etape)
 
+    # ------------------------------------------------------------------ mode continu
+    def observer(self, jpeg: bytes):
+        """Une image du mode continu. Ne fait jamais avancer : au plus, propose l'étape suivante."""
+        if (self.mode != "continu" or self.verificateur is None or self.etat != Etat.GUIDAGE
+                or self.procedure is None or self.proposition is not None or not self.porte.ouverte or self.porte.machine_id != self.machine_id):
+            return
+        e = self.procedure.etapes[self.etape]
+        if e.securite or not e.critere_visuel:  # une étape de sécurité n'avance qu'à la voix
+            return
+        v = self.verificateur.verifier(jpeg, e.critere_visuel, self.langue)
+        self.journal.noter(self.id, "verification_image", self.machine_id, numero=e.numero, reponse=v.reponse)
+        if self.suivi.ajouter(self.etape, v.reponse):
+            self.proposition = self.etape
+            yield self._p("proposer_avance", "question", n=e.numero)
+
     def _fin_intervention(self):
         self.journal.noter(self.id, "fin_intervention", self.machine_id)
         self.porte.reinitialiser(self.machine_id, "fin_intervention")
         self.etat = Etat.FIN_INTERVENTION
-        self.procedure, self.fiche, self.etape = None, None, 0
+        self.procedure, self.fiche, self.etape, self.proposition = None, None, 0, None
         yield self._p("intervention_terminee", "etat")

@@ -67,7 +67,7 @@ def test_rien_d_interdit_n_atteint_le_synthetiseur(langue, texte):
     tts = SynthetiseurFactice()
 
     class STT:
-        def transcrire(self, a, langue=None):
+        def transcrire(self, a, langue=None, indices=None):
             return tr({"fr": "Et pourquoi ?", "es": "¿Y por qué?", "en": "And why?"}[langue_q], langue_q)
 
     langue_q = langue

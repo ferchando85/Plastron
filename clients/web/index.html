@@ -25,7 +25,8 @@
   #bouton { flex:1; height:22vh; min-height:110px; border-radius:18px; border:none; background:var(--accent); color:#1d2a33; font-size:22px; font-weight:700; touch-action:none; user-select:none; }
   #bouton.actif { background:var(--alerte); color:#fff; }
   #continu { width:30%; border-radius:18px; border:2px solid var(--doux); background:transparent; color:var(--texte); font-size:15px; }
-  #continu.actif { border-color:var(--accent); color:var(--accent); }
+  #continu.actif, #capteur.actif { border-color:var(--accent); color:var(--accent); }
+  #capteur { width:18%; border-radius:18px; border:2px solid var(--doux); background:transparent; color:var(--texte); font-size:13px; }
 </style>
 </head>
 <body>
@@ -35,6 +36,7 @@
 <footer>
   <button id="bouton">Maintenir pour parler</button>
   <button id="continu">Guidage continu</button>
+  <button id="capteur" title="Capteur BLE (démonstration simulée)">Capteur</button>
 </footer>
 <script src="/client/plastron.js"></script>
 </body>

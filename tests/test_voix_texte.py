@@ -29,7 +29,7 @@ class STTFactice:
     def __init__(self, texte, langue="fr"):
         self.t = Transcription(texte, langue, 1.0, 0.9, 1.0, 0.0)
 
-    def transcrire(self, audio, langue=None):
+    def transcrire(self, audio, langue=None, indices=None):
         return self.t
 
 
@@ -47,3 +47,37 @@ def test_pipeline_filtre_le_llm_et_chronometre():
     assert {"stt", "premiere_sortie", "premier_audio", "fin"} <= set(r.chrono)
     assert [t for _, t in tts.journal] == textes
     assert emis[0] == "transcription" and "audio" in emis
+
+
+def test_enonce_court_transcrit_dans_la_langue_de_la_session():
+    import numpy as np
+    from plastron.pipeline import langue_imposee
+
+    class S:
+        class etat:
+            value = "LECTURE_FICHE"
+        langue = "fr"
+
+    court, long_ = np.zeros(16000, np.float32), np.zeros(48000, np.float32)
+    assert langue_imposee(S, court) == "fr"
+    assert langue_imposee(S, long_) is None  # énoncé long : détection libre (changement de langue possible)
+    S.etat.value = "REPOS"
+    assert langue_imposee(S, court) is None  # début de séance : rien d'établi
+
+
+def test_indice_non_cru_si_confiance_faible():
+    from plastron.pipeline import transcrire_court
+    from plastron.voix.stt import Transcription
+
+    class STT:
+        def __init__(self, avec, sans):
+            self.avec, self.sans, self.appels = avec, sans, []
+
+        def transcrire(self, audio, langue=None, indices=None):
+            self.appels.append(indices)
+            return self.avec if indices else self.sans
+
+    bruit = STT(Transcription("Oui.", "fr", 1, 0.59, 1, 0), Transcription("", "fr", 1, 0.0, 1, 0))
+    assert transcrire_court(bruit, None, "fr").texte == "" and bruit.appels[1] is None
+    mot = STT(Transcription("Suivant.", "fr", 1, 0.86, 1, 0), None)
+    assert transcrire_court(mot, None, "fr").texte == "Suivant." and len(mot.appels) == 1

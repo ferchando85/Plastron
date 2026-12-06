@@ -20,7 +20,7 @@ AUDIO_OUT = 0x11  # entier 32 bits petit-boutiste (fréquence en Hz), puis PCM 1
 TYPES_BINAIRES = {AUDIO: "audio", IMAGE: "image", AUDIO_OUT: "audio_out"}
 
 # Événements (JSON, appareil → serveur) : {"type": "evenement", "nom": ...}
-EVENEMENTS = {"bonjour", "debut_parole", "fin_parole", "double_toucher", "batterie", "mode", "fin_lecture_audio"}
+EVENEMENTS = {"bonjour", "debut_parole", "fin_parole", "double_toucher", "batterie", "mode", "fin_lecture_audio", "capteur"}
 # Messages (JSON, serveur → appareil) : texte, fiche, etat, cmd, mesures, erreur
 
 

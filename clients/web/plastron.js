@@ -118,6 +118,24 @@ $("continu").onclick = async () => {
   else { clearInterval(minuterieContinu); basculerCamera(false); }
 };
 
+// Pont Web Bluetooth (Chrome Android) : le capteur BLE notifie une trame de 12 octets, relayée telle quelle au
+// serveur avec une photo prise juste avant (pour associer la lecture au point de mesure vu). Seul capteur fourni : SIMULÉ.
+const SERVICE_CAPTEUR = "5a1e0001-8c6f-4b3e-9d1a-706c61737472", CARAC_MESURE = "5a1e0002-8c6f-4b3e-9d1a-706c61737472";
+$("capteur").onclick = async () => {
+  if (!navigator.bluetooth) { ajouter("Web Bluetooth indisponible sur ce navigateur.", "fixe"); return; }
+  await preparerMicro();
+  const appareil = await navigator.bluetooth.requestDevice({filters: [{services: [SERVICE_CAPTEUR]}]});
+  const serveurGatt = await appareil.gatt.connect();
+  const carac = await (await serveurGatt.getPrimaryService(SERVICE_CAPTEUR)).getCharacteristic(CARAC_MESURE);
+  carac.addEventListener("characteristicvaluechanged", async (e) => {
+    const octets = new Uint8Array(e.target.value.buffer);
+    basculerCamera(true); await envoyerPhoto();
+    ws.send(JSON.stringify({type: "evenement", nom: "capteur", trame: btoa(String.fromCharCode(...octets))}));
+  });
+  await carac.startNotifications();
+  $("capteur").classList.add("actif"); ajouter("Capteur connecté (simulé).", "simule");
+};
+
 bouton.addEventListener("pointerdown", appuyer);
 bouton.addEventListener("pointerup", relacher);
 bouton.addEventListener("pointercancel", relacher);

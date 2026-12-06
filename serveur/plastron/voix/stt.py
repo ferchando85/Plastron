@@ -40,13 +40,15 @@ class Reconnaisseur:
         lang, p = max(permises, key=lambda x: x[1]) if permises else ("fr", 0.0)
         return lang, p / total
 
-    def transcrire(self, audio: np.ndarray, langue: str | None = None) -> Transcription:
+    def transcrire(self, audio: np.ndarray, langue: str | None = None, indices: str | None = None) -> Transcription:
+        """`indices` : mots attendus (hotwords de faster-whisper), donnés seulement pour les énoncés courts."""
         t0 = time.perf_counter()
         proba = 1.0
         if langue is None:
             langue, proba = self.detecter_langue(audio)
         segments, _ = self.modele.transcribe(audio, language=langue, beam_size=1, without_timestamps=True,
-                                             condition_on_previous_text=False, vad_filter=False)
+                                             condition_on_previous_text=False, vad_filter=False,
+                                             hotwords=indices)
         segments = list(segments)
         texte = " ".join(s.text.strip() for s in segments).strip()
         logprob = float(np.mean([s.avg_logprob for s in segments])) if segments else -10.0

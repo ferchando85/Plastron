@@ -17,7 +17,7 @@ class STTScript:
     def __init__(self):
         self.suivante = None
 
-    def transcrire(self, audio, langue=None):
+    def transcrire(self, audio, langue=None, indices=None):
         return self.suivante
 
 

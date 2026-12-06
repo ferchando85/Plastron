@@ -10,7 +10,7 @@ from plastron.voix.tts import SynthetiseurFactice
 
 
 class STTFactice:
-    def transcrire(self, audio, langue=None):
+    def transcrire(self, audio, langue=None, indices=None):
         return Transcription(f"{len(audio)} échantillons", "fr", 1.0, 0.9, len(audio) / 16000, 0.0)
 
 

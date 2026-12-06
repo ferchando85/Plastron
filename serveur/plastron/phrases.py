@@ -136,6 +136,31 @@ PHRASES: dict[str, dict[str, str]] = {
         "es": "Parece que el paso {n} está terminado. ¿Paso al siguiente?",
         "en": "Step {n} seems finished. Shall I move to the next one?",
     },
+    "lecture_simulee": {
+        "fr": "Lecture simulée, point de mesure {n} : {valeur} {unite}.",
+        "es": "Lectura simulada, punto de medición {n}: {valeur} {unite}.",
+        "en": "Simulated reading, measurement point {n}: {valeur} {unite}.",
+    },
+    "lecture_capteur": {
+        "fr": "Lecture du capteur, point de mesure {n} : {valeur} {unite}.",
+        "es": "Lectura del sensor, punto de medición {n}: {valeur} {unite}.",
+        "en": "Sensor reading, measurement point {n}: {valeur} {unite}.",
+    },
+    "indication_signalee": {
+        "fr": "Le capteur signale une indication.",
+        "es": "El sensor señala una indicación.",
+        "en": "The sensor reports an indication.",
+    },
+    "repere_non_vu": {
+        "fr": "Attention : je ne vois pas l'étiquette du point de mesure {n} dans l'image.",
+        "es": "Atención: no veo la etiqueta del punto de medición {n} en la imagen.",
+        "en": "Caution: I don't see the tag of measurement point {n} in the image.",
+    },
+    "capteur_sans_lecture": {
+        "fr": "Le capteur n'a rendu aucune lecture.",
+        "es": "El sensor no devolvió ninguna lectura.",
+        "en": "The sensor returned no reading.",
+    },
 }
 
 

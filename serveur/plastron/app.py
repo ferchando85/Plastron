@@ -21,6 +21,7 @@ from fastapi.responses import FileResponse, JSONResponse
 from fastapi.staticfiles import StaticFiles
 
 from plastron import protocole as P
+from plastron.capteurs import annonce, ble
 from plastron.config import RACINE, Config
 from plastron.journal import Journal
 from plastron.pipeline import Chrono, Pipeline
@@ -28,6 +29,7 @@ from plastron.voix.audio import pcm16_vers_float
 
 journal = logging.getLogger("plastron")
 CLIENT_WEB = RACINE / "clients" / "web"
+FRAICHEUR_IMAGE_S = 3.0
 
 
 class Moteurs:
@@ -79,8 +81,10 @@ def session_par_defaut(moteurs: Moteurs):
     from plastron.session import Session
 
     identifieur = getattr(moteurs, "identifieur", None)
+    from plastron.continu import VerificateurEtape
+
     return Session(identifieur=identifieur, repondeur=RepondeurLibre(moteurs.llm, getattr(moteurs, "recherche", None)),
-                   journal=moteurs.journal)
+                   journal=moteurs.journal, verificateur=VerificateurEtape(moteurs.llm))
 
 
 def creer_app(moteurs: Moteurs) -> FastAPI:
@@ -116,6 +120,9 @@ def creer_app(moteurs: Moteurs) -> FastAPI:
         audio = bytearray()
         images: list[bytes] = []
         travail: asyncio.Task | None = None
+        observation: asyncio.Task | None = None
+        derniere_image: list = []  # (horodatage, jpeg) de la dernière image, pour une lecture de capteur
+        compte = {"recues": 0, "analysees": 0}  # mode continu : images reçues et images réellement analysées
 
         async def expediteur():
             while True:
@@ -155,7 +162,16 @@ def creer_app(moteurs: Moteurs) -> FastAPI:
                         audio.extend(trame.charge)
                     elif trame.type == P.IMAGE:
                         images.append(trame.charge)
+                        derniere_image[:] = [(time.monotonic(), trame.charge)]
                         images[:] = images[-3:]
+                        if getattr(session, "mode", "demande") == "continu":
+                            compte["recues"] += 1
+                            libre = (travail is None or travail.done()) and (observation is None or observation.done())
+                            if libre:  # une image à la fois : les autres sont ignorées pendant l'analyse
+                                compte["analysees"] += 1
+                                observation = asyncio.create_task(asyncio.to_thread(
+                                    moteurs.pipeline.observer, session, trame.charge, emettre))
+                                emettre("continu", dict(compte))
                     continue
                 evt = P.decoder_texte(msg["text"])
                 if evt.get("type") != "evenement":
@@ -172,6 +188,20 @@ def creer_app(moteurs: Moteurs) -> FastAPI:
                     travail = asyncio.create_task(asyncio.to_thread(tour, son, imgs, chrono))
                 elif evt["nom"] == "mode" and hasattr(session, "mode"):
                     session.mode = "continu" if evt.get("valeur") == "continu" else "demande"
+                elif evt["nom"] == "capteur":  # trame GATT relayée par le pont Web Bluetooth du téléphone
+                    try:
+                        _, mesure = ble.decoder(base64.b64decode(evt.get("trame", "")), time.time())
+                    except ValueError as e:
+                        await file.put(("texte", P.encoder_texte("erreur", message=str(e))))
+                        continue
+                    # Seule une image reçue depuis la lecture précédente, il y a moins de FRAICHEUR_IMAGE_S, compte.
+                    fraiche = derniere_image and time.monotonic() - derniere_image[0][0] <= FRAICHEUR_IMAGE_S
+                    vues = annonce.reperes_vus(derniere_image[0][1]) if fraiche else None
+                    derniere_image.clear()
+                    sortie = annonce.annoncer(mesure, vues, getattr(session, "langue", "fr"))
+                    if hasattr(session, "journal"):
+                        session.journal.noter(session.id, "capteur", getattr(session, "machine_id", None), **sortie.meta)
+                    await asyncio.to_thread(moteurs.pipeline.dire, sortie, emettre)
                 elif evt["nom"] == "bonjour":
                     await file.put(("texte", P.encoder_texte("etat", etat="pret", protocole=P.VERSION)))
         except WebSocketDisconnect:
