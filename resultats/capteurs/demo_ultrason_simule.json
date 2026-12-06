@@ -1,0 +1,34 @@
+{
+  "nature": "DÉMONSTRATION SIMULÉE : capteur à ultrasons simulé (données synthétiques, scénario écrit), images QR générées, WebSocket local ; la liaison BLE n'est pas mesurée",
+  "date": "2026-12-06",
+  "machine": "Mac mini M4 Pro (synthèse vocale sur processeur)",
+  "synthese_vocale": "Piper (réelle)",
+  "n_lectures": 50,
+  "taille_trame_octets": 12,
+  "annonces_disant_simulee": 50,
+  "indications_correctes": 50,
+  "associations_correctes": 50,
+  "par_serie": {
+    "visible": {
+      "n": 30,
+      "associations_correctes": 30
+    },
+    "autre": {
+      "n": 10,
+      "associations_correctes": 10
+    },
+    "sans_image": {
+      "n": 10,
+      "associations_correctes": 10
+    }
+  },
+  "delai_trame_vers_texte_ms": {
+    "p50": 3.4,
+    "p95": 3.7
+  },
+  "delai_trame_vers_premier_son_ms": {
+    "p50": 56.1,
+    "p95": 67.5,
+    "moyenne": 59.0
+  }
+}
