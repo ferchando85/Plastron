@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-06",
+  "commit_maintelien": "b982d2e",
+  "noyau_present": {
+    "registre des machines": true,
+    "schéma pydantic des fiches": true,
+    "garde-fous de cadenassage": true,
+    "recherche BM25": true,
+    "tests de sécurité": true
+  },
+  "fiches": [
+    "EXC-01.fr.yaml",
+    "GEN-01.fr.yaml",
+    "GEN-02.fr.yaml"
+  ],
+  "tests_noyau": {
+    "passed": 296
+  },
+  "fichiers_tests_noyau": [
+    "tests/test_securite_cadenassage.py",
+    "tests/test_fiches_schema.py",
+    "tests/test_machines.py",
+    "tests/test_recherche.py",
+    "tests/test_langue.py"
+  ],
+  "tests_suite_complete": {
+    "failed": 1,
+    "passed": 404
+  },
+  "conforme": true
+}
