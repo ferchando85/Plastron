@@ -35,5 +35,9 @@ jobs:
         run: python -m pytest -q
       - name: Bilan de sécurité E3 (100 % exigé)
         run: python scripts/eval_securite.py > /dev/null
+      - name: Porte de qualité de l'identification (résultats enregistrés)
+        run: >-
+          python scripts/porte_qualite.py --candidat resultats/identification/e2_synthetique.json
+          --reference resultats/identification/e2_synthetique_qr_reference.json > /dev/null
       - name: Aucun secret dans les fichiers ni dans l'historique
         run: python scripts/verifier_secrets.py --historique

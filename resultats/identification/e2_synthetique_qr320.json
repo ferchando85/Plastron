@@ -1,0 +1,52 @@
+{
+  "nature": "synthétique : images générées par programme, aucune photo réelle",
+  "graine": 2026,
+  "date": "2026-12-06",
+  "machine": "Mac mini M4 Pro (QR sur processeur ; VLM des plaques par Ollama sur le GPU intégré, Metal)",
+  "largeur_qr": 320,
+  "qr": {
+    "n_positifs": 300,
+    "n_negatifs": 100,
+    "lecture_correcte": 0.5433,
+    "non_lu": 0.4567,
+    "mauvais_equipement": 0,
+    "abstention_negatifs": 1.0,
+    "par_taille_relative": {
+      "0.06-0.10": {
+        "n": 38,
+        "lecture": 0.0
+      },
+      "0.10-0.15": {
+        "n": 53,
+        "lecture": 0.0377
+      },
+      "0.15-0.25": {
+        "n": 99,
+        "lecture": 0.5859
+      },
+      "0.25-0.36": {
+        "n": 110,
+        "lecture": 0.9364
+      }
+    },
+    "par_flou_gaussien": {
+      "0": {
+        "n": 109,
+        "lecture": 0.6239
+      },
+      "0.8": {
+        "n": 59,
+        "lecture": 0.4576
+      },
+      "1.5": {
+        "n": 75,
+        "lecture": 0.5333
+      },
+      "2.5": {
+        "n": 57,
+        "lecture": 0.4912
+      }
+    },
+    "ms_p50": 2.0
+  }
+}

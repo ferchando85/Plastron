@@ -1,0 +1,23 @@
+{
+  "n_reference": 200,
+  "n_courant": 200,
+  "repartition_reference": {
+    "certain": 0.98,
+    "ambigu": 0.0,
+    "inconnu": 0.02
+  },
+  "repartition_courante": {
+    "certain": 0.985,
+    "ambigu": 0.0,
+    "inconnu": 0.015
+  },
+  "psi": 0.0015,
+  "seuil": 0.2,
+  "alerte": false,
+  "non_reconnu_reference": 0.02,
+  "non_reconnu_courant": 0.015,
+  "nature": "sessions synthétiques (images générées, voie QR réelle, journal réel)",
+  "date": "2026-12-06",
+  "nom": "normale",
+  "duree_flux_s": 9.0
+}

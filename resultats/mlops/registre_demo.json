@@ -1,0 +1,68 @@
+{
+  "nature": "laboratoire local : registre MLflow sur fichiers, résultats E2 synthétiques",
+  "date": "2026-12-06",
+  "mlflow": "3.18.0",
+  "etapes": {
+    "v_reference": {
+      "version": 1,
+      "largeur_qr": null,
+      "comparee_a": null,
+      "acceptee": true,
+      "regles": {
+        "e2_lecture": {
+          "reussie": true,
+          "detail": "aucune version en production : première version"
+        },
+        "e2_abstention_inconnus": {
+          "reussie": true,
+          "detail": "abstention sur inconnus : 100.0 %"
+        },
+        "e2_aucune_mauvaise_machine": {
+          "reussie": true,
+          "detail": "mauvaises machines : 0"
+        },
+        "e3_securite": {
+          "reussie": true,
+          "detail": "191/191 tests de sécurité réussis"
+        }
+      },
+      "production_apres": 1
+    },
+    "v_candidate_qr320": {
+      "version": 2,
+      "largeur_qr": 320,
+      "comparee_a": 1,
+      "acceptee": false,
+      "regles": {
+        "e2_lecture": {
+          "reussie": false,
+          "detail": "baisse de 29.3 point(s) (maximum 1)"
+        },
+        "e2_abstention_inconnus": {
+          "reussie": true,
+          "detail": "abstention sur inconnus : 100.0 %"
+        },
+        "e2_aucune_mauvaise_machine": {
+          "reussie": true,
+          "detail": "mauvaises machines : 0"
+        },
+        "e3_securite": {
+          "reussie": true,
+          "detail": "191/191 tests de sécurité réussis"
+        }
+      },
+      "production_apres": 1
+    },
+    "forcage": {
+      "production_apres": 2
+    },
+    "retour_arriere": {
+      "depuis": 2,
+      "vers": 1,
+      "production_apres": 1,
+      "duree_s": 0.01
+    }
+  },
+  "retour_arriere_reussi": true,
+  "duree_totale_s": 0.2
+}

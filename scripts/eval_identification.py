@@ -31,7 +31,7 @@ RACINE = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(RACINE / "serveur"))
 
 from plastron.config import Config  # noqa: E402
-from plastron.outils.identification import IdentifieurCascade, charger_plaques  # noqa: E402
+from plastron.outils.identification import IdentifieurCascade, Seuils, charger_plaques  # noqa: E402
 
 SORTIE = RACINE / "resultats" / "identification"
 POLICES = ["/System/Library/Fonts/Supplemental/Arial Bold.ttf", "/System/Library/Fonts/Supplemental/Arial.ttf",
@@ -261,9 +261,10 @@ def main() -> int:
     p.add_argument("--graine", type=int, default=2026)
     p.add_argument("--plaques", type=int, default=48)
     p.add_argument("--sans-vlm", action="store_true")
+    p.add_argument("--largeur-qr", type=int, default=None, help="version candidate : image réduite avant la lecture QR")
+    p.add_argument("--nom", default="e2_synthetique", help="nom du fichier de résultats")
     a = p.parse_args()
     if a.volet == "photos":
-        from plastron.outils.identification import Seuils
 
         config = Config.depuis_environnement()
         onnx = config.dossier_modeles / "vision" / f"{a.encodeur}.onnx"
@@ -282,18 +283,18 @@ def main() -> int:
         from plastron.llm import ClientLLM
 
         llm = ClientLLM(modele=config.modele_llm)
-    ident = IdentifieurCascade(llm=llm)
+    ident = IdentifieurCascade(llm=llm, seuils=Seuils(largeur_qr=a.largeur_qr))
     SORTIE.mkdir(parents=True, exist_ok=True)
     res = {
         "nature": "synthétique : images générées par programme, aucune photo réelle",
-        "graine": a.graine, "date": time.strftime("%Y-%m-%d"), "machine": "Mac mini M4 Pro (processeur)",
-        "qr": eval_qr(r, ident),
+        "graine": a.graine, "date": time.strftime("%Y-%m-%d"), "machine": "Mac mini M4 Pro (QR sur processeur ; VLM des plaques par Ollama sur le GPU intégré, Metal)",
+        "largeur_qr": a.largeur_qr, "qr": eval_qr(r, ident),
     }
     if llm:
         resume, lignes = eval_plaques(r, ident, a.plaques)
         res["plaque"] = resume | {"modele_vlm": config.modele_llm}
         (SORTIE / "e2_synthetique_plaques_detail.json").write_text(json.dumps(lignes, ensure_ascii=False, indent=1))
-    (SORTIE / "e2_synthetique.json").write_text(json.dumps(res, ensure_ascii=False, indent=2))
+    (SORTIE / f"{a.nom}.json").write_text(json.dumps(res, ensure_ascii=False, indent=2))
     print(json.dumps(res, ensure_ascii=False, indent=2))
     return 0
 

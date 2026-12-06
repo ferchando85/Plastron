@@ -2,7 +2,7 @@
   "nature": "synthétique : images générées par programme, aucune photo réelle",
   "graine": 2026,
   "date": "2026-12-06",
-  "machine": "Mac mini M4 Pro (processeur)",
+  "machine": "Mac mini M4 Pro (QR sur processeur ; VLM des plaques par Ollama sur le GPU intégré, Metal)",
   "qr": {
     "n_positifs": 300,
     "n_negatifs": 100,

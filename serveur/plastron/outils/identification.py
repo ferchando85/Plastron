@@ -77,6 +77,7 @@ class Seuils:
 
     visuel_min: float = 0.55   # similarité cosinus minimale du premier candidat
     visuel_marge: float = 0.05  # écart minimal entre le premier et le deuxième
+    largeur_qr: int | None = None  # réduire l'image à cette largeur avant la lecture QR (None = telle quelle)
 
 
 class IdentifieurCascade:
@@ -100,7 +101,7 @@ class IdentifieurCascade:
     def voie_qr(self, jpeg: bytes) -> list[Candidat]:
         from plastron.vision.qr import identifiants
 
-        return [Candidat(i, 1.0, "qr") for i in identifiants(jpeg) if i in self.connus]
+        return [Candidat(i, 1.0, "qr") for i in identifiants(jpeg, self.seuils.largeur_qr) if i in self.connus]
 
     def voie_plaque(self, jpeg: bytes) -> tuple[list[Candidat], dict]:
         if self.llm is None or not self.plaques:

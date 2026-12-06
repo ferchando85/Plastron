@@ -22,14 +22,14 @@ Code : `serveur/plastron/vision/` et `serveur/plastron/outils/identification.py`
 Toutes les mesures ci-dessous sont **synthétiques** : images générées par programme (étiquettes et plaques
 rendues, collées sur un fond, puis tournées, écrasées en perspective, floutées, assombries et compressées en JPEG
 640 × 480). Elles mesurent les voies QR et plaque, pas la performance sur des photos réelles.
-Fichier : `resultats/identification/e2_synthetique.json` (graine 2026, Mac mini M4 Pro, processeur).
+Fichier : `resultats/identification/e2_synthetique.json` (graine 2026, Mac mini M4 Pro).
 
 - **QR** : 300 images avec étiquette, 100 sans étiquette ou avec un identifiant inconnu.
   Lecture correcte 83,7 % ; aucune mauvaise machine ; abstention 100 % sur les 100 négatifs.
   Par taille de l'étiquette (fraction de la largeur de l'image) : 18,4 % (6 à 10 %), 75,5 % (10 à 15 %),
   95,0 % (15 à 25 %), 100 % (25 à 36 %). L'étiquette doit donc occuper au moins environ 15 % du champ.
 - **Plaque** (Qwen3-VL 2B) : 48 plaques, dont 12 d'équipements absents du registre. 48/48 correctes, aucune
-  mauvaise machine. Durée par plaque : p50 6,5 s, p95 11,9 s sur processeur. Les plaques synthétiques sont nettes
+  mauvaise machine. Durée par plaque : p50 6,5 s, p95 11,9 s (Ollama sur le GPU intégré du Mac, Metal). Les plaques synthétiques sont nettes
   et imprimées en police standard : ce résultat ne dit rien des plaques réelles, usées ou gravées.
 - **Visuel** : pas encore mesuré. Il faut les photos réelles D3 (au moins 15 équipements, environ 25 photos
   chacun, et 10 équipements « inconnus »). Le script est prêt :

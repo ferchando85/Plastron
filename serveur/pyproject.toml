@@ -19,6 +19,8 @@ voix = ["faster-whisper>=1.1", "piper-tts>=1.2"]
 serveur = ["fastapi>=0.115", "uvicorn>=0.32", "httpx>=0.28"]
 # Vision : étiquettes QR, encodeurs d'images ONNX.
 vision = ["zxing-cpp>=2.2", "segno>=1.6", "pillow>=11", "onnxruntime>=1.20"]
+# Laboratoire MLOps local (étape 8) : registre de modèles et flux de suivi de dérive.
+mlops = ["mlflow-skinny>=3", "prefect>=3"]
 dev = ["pytest>=8.3", "ruff>=0.8", "fastapi>=0.115", "httpx>=0.28"]
 
 [build-system]
