@@ -1,0 +1,82 @@
+{
+  "nature": "voix de synthèse du système (say), 5 voix par langue, 4 mots ; bruit et silence générés ; aucune voix humaine",
+  "date": "2026-12-06",
+  "stt": "faster-whisper small int8 (processeur)",
+  "seuil_confiance": 0.5,
+  "mots": {
+    "sans": {
+      "total": {
+        "n": 60,
+        "reconnus": 36
+      },
+      "fr": {
+        "n": 20,
+        "reconnus": 5
+      },
+      "es": {
+        "n": 20,
+        "reconnus": 13
+      },
+      "en": {
+        "n": 20,
+        "reconnus": 18
+      }
+    },
+    "avec": {
+      "total": {
+        "n": 60,
+        "reconnus": 59
+      },
+      "fr": {
+        "n": 20,
+        "reconnus": 20
+      },
+      "es": {
+        "n": 20,
+        "reconnus": 19
+      },
+      "en": {
+        "n": 20,
+        "reconnus": 20
+      }
+    },
+    "politique": {
+      "total": {
+        "n": 60,
+        "reconnus": 59
+      },
+      "fr": {
+        "n": 20,
+        "reconnus": 20
+      },
+      "es": {
+        "n": 20,
+        "reconnus": 19
+      },
+      "en": {
+        "n": 20,
+        "reconnus": 20
+      }
+    }
+  },
+  "bruit": {
+    "sans": {
+      "n": 120,
+      "commande_lue": 0,
+      "commande_acceptee": 0,
+      "confiance_max_commande_lue": null
+    },
+    "avec": {
+      "n": 120,
+      "commande_lue": 71,
+      "commande_acceptee": 40,
+      "confiance_max_commande_lue": 0.595
+    },
+    "politique": {
+      "n": 120,
+      "commande_lue": 0,
+      "commande_acceptee": 0,
+      "confiance_max_commande_lue": null
+    }
+  }
+}

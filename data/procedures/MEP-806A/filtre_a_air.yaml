@@ -4,7 +4,7 @@
 machine_id: MEP-806A
 tache: filtre_a_air
 titre: {fr: "Entretien du filtre à air", es: "Mantenimiento del filtro de aire", en: "Air cleaner service"}
-declencheurs: ["filtre a air", "filtre d'air", "filtro de aire", "air cleaner", "air filter"]
+declencheurs: ["filtre a air", "filtre d'air", "filtre a l air", "filtraire", "filtro de aire", "air cleaner", "air filter"]
 statut: extrait_du_manuel_a_relire
 documents: ["TM 9-6115-645-10"]
 etapes:

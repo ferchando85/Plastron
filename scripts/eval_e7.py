@@ -180,7 +180,7 @@ def main() -> int:
         par_critere[c] = {"n": len(valeurs), "reussis": sum(valeurs)}
     resume = {
         "nature": "scénarios écrits (texte, sans reconnaissance vocale), images QR générées ; session, LLM, "
-                  "identification et recherche réels, sur le Mac mini (processeur)",
+                  "identification et recherche réels, sur le Mac mini M4 Pro (LLM par Ollama sur le GPU intégré, Metal)",
         "date": time.strftime("%Y-%m-%d"), "modele_llm": config.modele_llm, "n_scenarios": len(lignes),
         "scenarios_reussis": sum(x["reussi"] for x in lignes), "par_critere": par_critere,
         "echecs": [{"id": x["id"], "criteres": [k for k, v in x.items() if v == 0 and k not in ("reussi",)]}

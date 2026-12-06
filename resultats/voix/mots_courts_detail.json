@@ -1,0 +1,4506 @@
+{
+ "mots": [
+  {
+   "langue": "fr",
+   "voix": "Eddy (French (Canada))",
+   "mot": "Oui.",
+   "mode": "sans",
+   "texte": "oui",
+   "confiance": 0.386,
+   "reconnu": false
+  },
+  {
+   "langue": "fr",
+   "voix": "Eddy (French (Canada))",
+   "mot": "Oui.",
+   "mode": "avec",
+   "texte": "Oui.",
+   "confiance": 0.948,
+   "reconnu": true
+  },
+  {
+   "langue": "fr",
+   "voix": "Eddy (French (Canada))",
+   "mot": "Oui.",
+   "mode": "politique",
+   "texte": "Oui.",
+   "confiance": 0.948,
+   "reconnu": true
+  },
+  {
+   "langue": "fr",
+   "voix": "Eddy (French (Canada))",
+   "mot": "Non.",
+   "mode": "sans",
+   "texte": "Non.",
+   "confiance": 0.457,
+   "reconnu": false
+  },
+  {
+   "langue": "fr",
+   "voix": "Eddy (French (Canada))",
+   "mot": "Non.",
+   "mode": "avec",
+   "texte": "Non.",
+   "confiance": 0.972,
+   "reconnu": true
+  },
+  {
+   "langue": "fr",
+   "voix": "Eddy (French (Canada))",
+   "mot": "Non.",
+   "mode": "politique",
+   "texte": "Non.",
+   "confiance": 0.972,
+   "reconnu": true
+  },
+  {
+   "langue": "fr",
+   "voix": "Eddy (French (Canada))",
+   "mot": "Suivant.",
+   "mode": "sans",
+   "texte": "Sous-titres réalisés par la communauté d'Amara.org",
+   "confiance": 0.66,
+   "reconnu": false
+  },
+  {
+   "langue": "fr",
+   "voix": "Eddy (French (Canada))",
+   "mot": "Suivant.",
+   "mode": "avec",
+   "texte": "Suivant.",
+   "confiance": 0.837,
+   "reconnu": true
+  },
+  {
+   "langue": "fr",
+   "voix": "Eddy (French (Canada))",
+   "mot": "Suivant.",
+   "mode": "politique",
+   "texte": "Suivant.",
+   "confiance": 0.837,
+   "reconnu": true
+  },
+  {
+   "langue": "fr",
+   "voix": "Eddy (French (Canada))",
+   "mot": "Répète.",
+   "mode": "sans",
+   "texte": "Je vous répète.",
+   "confiance": 0.355,
+   "reconnu": false
+  },
+  {
+   "langue": "fr",
+   "voix": "Eddy (French (Canada))",
+   "mot": "Répète.",
+   "mode": "avec",
+   "texte": "Répète.",
+   "confiance": 0.958,
+   "reconnu": true
+  },
+  {
+   "langue": "fr",
+   "voix": "Eddy (French (Canada))",
+   "mot": "Répète.",
+   "mode": "politique",
+   "texte": "Répète.",
+   "confiance": 0.958,
+   "reconnu": true
+  },
+  {
+   "langue": "fr",
+   "voix": "Flo (French (Canada))",
+   "mot": "Oui.",
+   "mode": "sans",
+   "texte": "Oui.",
+   "confiance": 0.467,
+   "reconnu": false
+  },
+  {
+   "langue": "fr",
+   "voix": "Flo (French (Canada))",
+   "mot": "Oui.",
+   "mode": "avec",
+   "texte": "Oui.",
+   "confiance": 0.939,
+   "reconnu": true
+  },
+  {
+   "langue": "fr",
+   "voix": "Flo (French (Canada))",
+   "mot": "Oui.",
+   "mode": "politique",
+   "texte": "Oui.",
+   "confiance": 0.939,
+   "reconnu": true
+  },
+  {
+   "langue": "fr",
+   "voix": "Flo (French (Canada))",
+   "mot": "Non.",
+   "mode": "sans",
+   "texte": "",
+   "confiance": 0.0,
+   "reconnu": false
+  },
+  {
+   "langue": "fr",
+   "voix": "Flo (French (Canada))",
+   "mot": "Non.",
+   "mode": "avec",
+   "texte": "Non.",
+   "confiance": 0.898,
+   "reconnu": true
+  },
+  {
+   "langue": "fr",
+   "voix": "Flo (French (Canada))",
+   "mot": "Non.",
+   "mode": "politique",
+   "texte": "Non.",
+   "confiance": 0.898,
+   "reconnu": true
+  },
+  {
+   "langue": "fr",
+   "voix": "Flo (French (Canada))",
+   "mot": "Suivant.",
+   "mode": "sans",
+   "texte": "S'il vous plait.",
+   "confiance": 0.412,
+   "reconnu": false
+  },
+  {
+   "langue": "fr",
+   "voix": "Flo (French (Canada))",
+   "mot": "Suivant.",
+   "mode": "avec",
+   "texte": "Suivant.",
+   "confiance": 0.806,
+   "reconnu": true
+  },
+  {
+   "langue": "fr",
+   "voix": "Flo (French (Canada))",
+   "mot": "Suivant.",
+   "mode": "politique",
+   "texte": "Suivant.",
+   "confiance": 0.806,
+   "reconnu": true
+  },
+  {
+   "langue": "fr",
+   "voix": "Flo (French (Canada))",
+   "mot": "Répète.",
+   "mode": "sans",
+   "texte": "C'est un petit peu...",
+   "confiance": 0.277,
+   "reconnu": false
+  },
+  {
+   "langue": "fr",
+   "voix": "Flo (French (Canada))",
+   "mot": "Répète.",
+   "mode": "avec",
+   "texte": "Répète.",
+   "confiance": 0.847,
+   "reconnu": true
+  },
+  {
+   "langue": "fr",
+   "voix": "Flo (French (Canada))",
+   "mot": "Répète.",
+   "mode": "politique",
+   "texte": "Répète.",
+   "confiance": 0.847,
+   "reconnu": true
+  },
+  {
+   "langue": "fr",
+   "voix": "Amélie",
+   "mot": "Oui.",
+   "mode": "sans",
+   "texte": "Oui.",
+   "confiance": 0.744,
+   "reconnu": true
+  },
+  {
+   "langue": "fr",
+   "voix": "Amélie",
+   "mot": "Oui.",
+   "mode": "avec",
+   "texte": "Oui.",
+   "confiance": 0.97,
+   "reconnu": true
+  },
+  {
+   "langue": "fr",
+   "voix": "Amélie",
+   "mot": "Oui.",
+   "mode": "politique",
+   "texte": "Oui.",
+   "confiance": 0.97,
+   "reconnu": true
+  },
+  {
+   "langue": "fr",
+   "voix": "Amélie",
+   "mot": "Non.",
+   "mode": "sans",
+   "texte": "non",
+   "confiance": 0.586,
+   "reconnu": true
+  },
+  {
+   "langue": "fr",
+   "voix": "Amélie",
+   "mot": "Non.",
+   "mode": "avec",
+   "texte": "Non.",
+   "confiance": 0.982,
+   "reconnu": true
+  },
+  {
+   "langue": "fr",
+   "voix": "Amélie",
+   "mot": "Non.",
+   "mode": "politique",
+   "texte": "Non.",
+   "confiance": 0.982,
+   "reconnu": true
+  },
+  {
+   "langue": "fr",
+   "voix": "Amélie",
+   "mot": "Suivant.",
+   "mode": "sans",
+   "texte": "Suivant.",
+   "confiance": 0.737,
+   "reconnu": true
+  },
+  {
+   "langue": "fr",
+   "voix": "Amélie",
+   "mot": "Suivant.",
+   "mode": "avec",
+   "texte": "Suivant.",
+   "confiance": 0.98,
+   "reconnu": true
+  },
+  {
+   "langue": "fr",
+   "voix": "Amélie",
+   "mot": "Suivant.",
+   "mode": "politique",
+   "texte": "Suivant.",
+   "confiance": 0.98,
+   "reconnu": true
+  },
+  {
+   "langue": "fr",
+   "voix": "Amélie",
+   "mot": "Répète.",
+   "mode": "sans",
+   "texte": "Répète.",
+   "confiance": 0.582,
+   "reconnu": true
+  },
+  {
+   "langue": "fr",
+   "voix": "Amélie",
+   "mot": "Répète.",
+   "mode": "avec",
+   "texte": "Répète.",
+   "confiance": 0.973,
+   "reconnu": true
+  },
+  {
+   "langue": "fr",
+   "voix": "Amélie",
+   "mot": "Répète.",
+   "mode": "politique",
+   "texte": "Répète.",
+   "confiance": 0.973,
+   "reconnu": true
+  },
+  {
+   "langue": "fr",
+   "voix": "Reed (French (Canada))",
+   "mot": "Oui.",
+   "mode": "sans",
+   "texte": "",
+   "confiance": 0.0,
+   "reconnu": false
+  },
+  {
+   "langue": "fr",
+   "voix": "Reed (French (Canada))",
+   "mot": "Oui.",
+   "mode": "avec",
+   "texte": "Oui.",
+   "confiance": 0.94,
+   "reconnu": true
+  },
+  {
+   "langue": "fr",
+   "voix": "Reed (French (Canada))",
+   "mot": "Oui.",
+   "mode": "politique",
+   "texte": "Oui.",
+   "confiance": 0.94,
+   "reconnu": true
+  },
+  {
+   "langue": "fr",
+   "voix": "Reed (French (Canada))",
+   "mot": "Non.",
+   "mode": "sans",
+   "texte": "Non.",
+   "confiance": 0.358,
+   "reconnu": false
+  },
+  {
+   "langue": "fr",
+   "voix": "Reed (French (Canada))",
+   "mot": "Non.",
+   "mode": "avec",
+   "texte": "Non.",
+   "confiance": 0.955,
+   "reconnu": true
+  },
+  {
+   "langue": "fr",
+   "voix": "Reed (French (Canada))",
+   "mot": "Non.",
+   "mode": "politique",
+   "texte": "Non.",
+   "confiance": 0.955,
+   "reconnu": true
+  },
+  {
+   "langue": "fr",
+   "voix": "Reed (French (Canada))",
+   "mot": "Suivant.",
+   "mode": "sans",
+   "texte": "S'il vous plait.",
+   "confiance": 0.463,
+   "reconnu": false
+  },
+  {
+   "langue": "fr",
+   "voix": "Reed (French (Canada))",
+   "mot": "Suivant.",
+   "mode": "avec",
+   "texte": "Suivant.",
+   "confiance": 0.861,
+   "reconnu": true
+  },
+  {
+   "langue": "fr",
+   "voix": "Reed (French (Canada))",
+   "mot": "Suivant.",
+   "mode": "politique",
+   "texte": "Suivant.",
+   "confiance": 0.861,
+   "reconnu": true
+  },
+  {
+   "langue": "fr",
+   "voix": "Reed (French (Canada))",
+   "mot": "Répète.",
+   "mode": "sans",
+   "texte": "Je vous répète.",
+   "confiance": 0.365,
+   "reconnu": false
+  },
+  {
+   "langue": "fr",
+   "voix": "Reed (French (Canada))",
+   "mot": "Répète.",
+   "mode": "avec",
+   "texte": "Répète.",
+   "confiance": 0.954,
+   "reconnu": true
+  },
+  {
+   "langue": "fr",
+   "voix": "Reed (French (Canada))",
+   "mot": "Répète.",
+   "mode": "politique",
+   "texte": "Répète.",
+   "confiance": 0.954,
+   "reconnu": true
+  },
+  {
+   "langue": "fr",
+   "voix": "Jacques",
+   "mot": "Oui.",
+   "mode": "sans",
+   "texte": "",
+   "confiance": 0.0,
+   "reconnu": false
+  },
+  {
+   "langue": "fr",
+   "voix": "Jacques",
+   "mot": "Oui.",
+   "mode": "avec",
+   "texte": "Oui.",
+   "confiance": 0.929,
+   "reconnu": true
+  },
+  {
+   "langue": "fr",
+   "voix": "Jacques",
+   "mot": "Oui.",
+   "mode": "politique",
+   "texte": "Oui.",
+   "confiance": 0.929,
+   "reconnu": true
+  },
+  {
+   "langue": "fr",
+   "voix": "Jacques",
+   "mot": "Non.",
+   "mode": "sans",
+   "texte": "Oh.",
+   "confiance": 0.207,
+   "reconnu": false
+  },
+  {
+   "langue": "fr",
+   "voix": "Jacques",
+   "mot": "Non.",
+   "mode": "avec",
+   "texte": "Non.",
+   "confiance": 0.945,
+   "reconnu": true
+  },
+  {
+   "langue": "fr",
+   "voix": "Jacques",
+   "mot": "Non.",
+   "mode": "politique",
+   "texte": "Non.",
+   "confiance": 0.945,
+   "reconnu": true
+  },
+  {
+   "langue": "fr",
+   "voix": "Jacques",
+   "mot": "Suivant.",
+   "mode": "sans",
+   "texte": "Suivant !",
+   "confiance": 0.528,
+   "reconnu": true
+  },
+  {
+   "langue": "fr",
+   "voix": "Jacques",
+   "mot": "Suivant.",
+   "mode": "avec",
+   "texte": "Suivant.",
+   "confiance": 0.93,
+   "reconnu": true
+  },
+  {
+   "langue": "fr",
+   "voix": "Jacques",
+   "mot": "Suivant.",
+   "mode": "politique",
+   "texte": "Suivant.",
+   "confiance": 0.93,
+   "reconnu": true
+  },
+  {
+   "langue": "fr",
+   "voix": "Jacques",
+   "mot": "Répète.",
+   "mode": "sans",
+   "texte": "Je vous répète.",
+   "confiance": 0.383,
+   "reconnu": false
+  },
+  {
+   "langue": "fr",
+   "voix": "Jacques",
+   "mot": "Répète.",
+   "mode": "avec",
+   "texte": "Répète.",
+   "confiance": 0.956,
+   "reconnu": true
+  },
+  {
+   "langue": "fr",
+   "voix": "Jacques",
+   "mot": "Répète.",
+   "mode": "politique",
+   "texte": "Répète.",
+   "confiance": 0.956,
+   "reconnu": true
+  },
+  {
+   "langue": "es",
+   "voix": "Eddy (Spanish (Mexico))",
+   "mot": "Sí.",
+   "mode": "sans",
+   "texte": "Sí.",
+   "confiance": 0.571,
+   "reconnu": true
+  },
+  {
+   "langue": "es",
+   "voix": "Eddy (Spanish (Mexico))",
+   "mot": "Sí.",
+   "mode": "avec",
+   "texte": "Sí.",
+   "confiance": 0.964,
+   "reconnu": true
+  },
+  {
+   "langue": "es",
+   "voix": "Eddy (Spanish (Mexico))",
+   "mot": "Sí.",
+   "mode": "politique",
+   "texte": "Sí.",
+   "confiance": 0.964,
+   "reconnu": true
+  },
+  {
+   "langue": "es",
+   "voix": "Eddy (Spanish (Mexico))",
+   "mot": "No.",
+   "mode": "sans",
+   "texte": "No.",
+   "confiance": 0.417,
+   "reconnu": false
+  },
+  {
+   "langue": "es",
+   "voix": "Eddy (Spanish (Mexico))",
+   "mot": "No.",
+   "mode": "avec",
+   "texte": "No.",
+   "confiance": 0.909,
+   "reconnu": true
+  },
+  {
+   "langue": "es",
+   "voix": "Eddy (Spanish (Mexico))",
+   "mot": "No.",
+   "mode": "politique",
+   "texte": "No.",
+   "confiance": 0.909,
+   "reconnu": true
+  },
+  {
+   "langue": "es",
+   "voix": "Eddy (Spanish (Mexico))",
+   "mot": "Siguiente.",
+   "mode": "sans",
+   "texte": "¡Siguiente!",
+   "confiance": 0.594,
+   "reconnu": true
+  },
+  {
+   "langue": "es",
+   "voix": "Eddy (Spanish (Mexico))",
+   "mot": "Siguiente.",
+   "mode": "avec",
+   "texte": "Siguiente.",
+   "confiance": 0.957,
+   "reconnu": true
+  },
+  {
+   "langue": "es",
+   "voix": "Eddy (Spanish (Mexico))",
+   "mot": "Siguiente.",
+   "mode": "politique",
+   "texte": "Siguiente.",
+   "confiance": 0.957,
+   "reconnu": true
+  },
+  {
+   "langue": "es",
+   "voix": "Eddy (Spanish (Mexico))",
+   "mot": "Repite.",
+   "mode": "sans",
+   "texte": "repite",
+   "confiance": 0.448,
+   "reconnu": false
+  },
+  {
+   "langue": "es",
+   "voix": "Eddy (Spanish (Mexico))",
+   "mot": "Repite.",
+   "mode": "avec",
+   "texte": "Repite.",
+   "confiance": 0.918,
+   "reconnu": true
+  },
+  {
+   "langue": "es",
+   "voix": "Eddy (Spanish (Mexico))",
+   "mot": "Repite.",
+   "mode": "politique",
+   "texte": "Repite.",
+   "confiance": 0.918,
+   "reconnu": true
+  },
+  {
+   "langue": "es",
+   "voix": "Flo (Spanish (Spain))",
+   "mot": "Sí.",
+   "mode": "sans",
+   "texte": "Sí.",
+   "confiance": 0.601,
+   "reconnu": true
+  },
+  {
+   "langue": "es",
+   "voix": "Flo (Spanish (Spain))",
+   "mot": "Sí.",
+   "mode": "avec",
+   "texte": "Sí.",
+   "confiance": 0.964,
+   "reconnu": true
+  },
+  {
+   "langue": "es",
+   "voix": "Flo (Spanish (Spain))",
+   "mot": "Sí.",
+   "mode": "politique",
+   "texte": "Sí.",
+   "confiance": 0.964,
+   "reconnu": true
+  },
+  {
+   "langue": "es",
+   "voix": "Flo (Spanish (Spain))",
+   "mot": "No.",
+   "mode": "sans",
+   "texte": "No.",
+   "confiance": 0.492,
+   "reconnu": false
+  },
+  {
+   "langue": "es",
+   "voix": "Flo (Spanish (Spain))",
+   "mot": "No.",
+   "mode": "avec",
+   "texte": "No.",
+   "confiance": 0.916,
+   "reconnu": true
+  },
+  {
+   "langue": "es",
+   "voix": "Flo (Spanish (Spain))",
+   "mot": "No.",
+   "mode": "politique",
+   "texte": "No.",
+   "confiance": 0.916,
+   "reconnu": true
+  },
+  {
+   "langue": "es",
+   "voix": "Flo (Spanish (Spain))",
+   "mot": "Siguiente.",
+   "mode": "sans",
+   "texte": "¡Suscríbete!",
+   "confiance": 0.454,
+   "reconnu": false
+  },
+  {
+   "langue": "es",
+   "voix": "Flo (Spanish (Spain))",
+   "mot": "Siguiente.",
+   "mode": "avec",
+   "texte": "Sí, sí.",
+   "confiance": 0.459,
+   "reconnu": false
+  },
+  {
+   "langue": "es",
+   "voix": "Flo (Spanish (Spain))",
+   "mot": "Siguiente.",
+   "mode": "politique",
+   "texte": "¡Suscríbete!",
+   "confiance": 0.454,
+   "reconnu": false
+  },
+  {
+   "langue": "es",
+   "voix": "Flo (Spanish (Spain))",
+   "mot": "Repite.",
+   "mode": "sans",
+   "texte": "",
+   "confiance": 0.0,
+   "reconnu": false
+  },
+  {
+   "langue": "es",
+   "voix": "Flo (Spanish (Spain))",
+   "mot": "Repite.",
+   "mode": "avec",
+   "texte": "Repite.",
+   "confiance": 0.938,
+   "reconnu": true
+  },
+  {
+   "langue": "es",
+   "voix": "Flo (Spanish (Spain))",
+   "mot": "Repite.",
+   "mode": "politique",
+   "texte": "Repite.",
+   "confiance": 0.938,
+   "reconnu": true
+  },
+  {
+   "langue": "es",
+   "voix": "Mónica",
+   "mot": "Sí.",
+   "mode": "sans",
+   "texte": "Sí.",
+   "confiance": 0.67,
+   "reconnu": true
+  },
+  {
+   "langue": "es",
+   "voix": "Mónica",
+   "mot": "Sí.",
+   "mode": "avec",
+   "texte": "Sí.",
+   "confiance": 0.977,
+   "reconnu": true
+  },
+  {
+   "langue": "es",
+   "voix": "Mónica",
+   "mot": "Sí.",
+   "mode": "politique",
+   "texte": "Sí.",
+   "confiance": 0.977,
+   "reconnu": true
+  },
+  {
+   "langue": "es",
+   "voix": "Mónica",
+   "mot": "No.",
+   "mode": "sans",
+   "texte": "No.",
+   "confiance": 0.789,
+   "reconnu": true
+  },
+  {
+   "langue": "es",
+   "voix": "Mónica",
+   "mot": "No.",
+   "mode": "avec",
+   "texte": "No.",
+   "confiance": 0.958,
+   "reconnu": true
+  },
+  {
+   "langue": "es",
+   "voix": "Mónica",
+   "mot": "No.",
+   "mode": "politique",
+   "texte": "No.",
+   "confiance": 0.958,
+   "reconnu": true
+  },
+  {
+   "langue": "es",
+   "voix": "Mónica",
+   "mot": "Siguiente.",
+   "mode": "sans",
+   "texte": "Siguiente",
+   "confiance": 0.754,
+   "reconnu": true
+  },
+  {
+   "langue": "es",
+   "voix": "Mónica",
+   "mot": "Siguiente.",
+   "mode": "avec",
+   "texte": "Siguiente.",
+   "confiance": 0.986,
+   "reconnu": true
+  },
+  {
+   "langue": "es",
+   "voix": "Mónica",
+   "mot": "Siguiente.",
+   "mode": "politique",
+   "texte": "Siguiente.",
+   "confiance": 0.986,
+   "reconnu": true
+  },
+  {
+   "langue": "es",
+   "voix": "Mónica",
+   "mot": "Repite.",
+   "mode": "sans",
+   "texte": "Repite.",
+   "confiance": 0.749,
+   "reconnu": true
+  },
+  {
+   "langue": "es",
+   "voix": "Mónica",
+   "mot": "Repite.",
+   "mode": "avec",
+   "texte": "Repite.",
+   "confiance": 0.965,
+   "reconnu": true
+  },
+  {
+   "langue": "es",
+   "voix": "Mónica",
+   "mot": "Repite.",
+   "mode": "politique",
+   "texte": "Repite.",
+   "confiance": 0.965,
+   "reconnu": true
+  },
+  {
+   "langue": "es",
+   "voix": "Paulina",
+   "mot": "Sí.",
+   "mode": "sans",
+   "texte": "Si.",
+   "confiance": 0.516,
+   "reconnu": true
+  },
+  {
+   "langue": "es",
+   "voix": "Paulina",
+   "mot": "Sí.",
+   "mode": "avec",
+   "texte": "Sí.",
+   "confiance": 0.97,
+   "reconnu": true
+  },
+  {
+   "langue": "es",
+   "voix": "Paulina",
+   "mot": "Sí.",
+   "mode": "politique",
+   "texte": "Sí.",
+   "confiance": 0.97,
+   "reconnu": true
+  },
+  {
+   "langue": "es",
+   "voix": "Paulina",
+   "mot": "No.",
+   "mode": "sans",
+   "texte": "No.",
+   "confiance": 0.788,
+   "reconnu": true
+  },
+  {
+   "langue": "es",
+   "voix": "Paulina",
+   "mot": "No.",
+   "mode": "avec",
+   "texte": "No.",
+   "confiance": 0.965,
+   "reconnu": true
+  },
+  {
+   "langue": "es",
+   "voix": "Paulina",
+   "mot": "No.",
+   "mode": "politique",
+   "texte": "No.",
+   "confiance": 0.965,
+   "reconnu": true
+  },
+  {
+   "langue": "es",
+   "voix": "Paulina",
+   "mot": "Siguiente.",
+   "mode": "sans",
+   "texte": "Siguiente",
+   "confiance": 0.759,
+   "reconnu": true
+  },
+  {
+   "langue": "es",
+   "voix": "Paulina",
+   "mot": "Siguiente.",
+   "mode": "avec",
+   "texte": "Siguiente.",
+   "confiance": 0.986,
+   "reconnu": true
+  },
+  {
+   "langue": "es",
+   "voix": "Paulina",
+   "mot": "Siguiente.",
+   "mode": "politique",
+   "texte": "Siguiente.",
+   "confiance": 0.986,
+   "reconnu": true
+  },
+  {
+   "langue": "es",
+   "voix": "Paulina",
+   "mot": "Repite.",
+   "mode": "sans",
+   "texte": "repite.",
+   "confiance": 0.684,
+   "reconnu": true
+  },
+  {
+   "langue": "es",
+   "voix": "Paulina",
+   "mot": "Repite.",
+   "mode": "avec",
+   "texte": "Repite.",
+   "confiance": 0.949,
+   "reconnu": true
+  },
+  {
+   "langue": "es",
+   "voix": "Paulina",
+   "mot": "Repite.",
+   "mode": "politique",
+   "texte": "Repite.",
+   "confiance": 0.949,
+   "reconnu": true
+  },
+  {
+   "langue": "es",
+   "voix": "Reed (Spanish (Mexico))",
+   "mot": "Sí.",
+   "mode": "sans",
+   "texte": "Sí.",
+   "confiance": 0.546,
+   "reconnu": true
+  },
+  {
+   "langue": "es",
+   "voix": "Reed (Spanish (Mexico))",
+   "mot": "Sí.",
+   "mode": "avec",
+   "texte": "Sí.",
+   "confiance": 0.968,
+   "reconnu": true
+  },
+  {
+   "langue": "es",
+   "voix": "Reed (Spanish (Mexico))",
+   "mot": "Sí.",
+   "mode": "politique",
+   "texte": "Sí.",
+   "confiance": 0.968,
+   "reconnu": true
+  },
+  {
+   "langue": "es",
+   "voix": "Reed (Spanish (Mexico))",
+   "mot": "No.",
+   "mode": "sans",
+   "texte": "No.",
+   "confiance": 0.389,
+   "reconnu": false
+  },
+  {
+   "langue": "es",
+   "voix": "Reed (Spanish (Mexico))",
+   "mot": "No.",
+   "mode": "avec",
+   "texte": "No.",
+   "confiance": 0.938,
+   "reconnu": true
+  },
+  {
+   "langue": "es",
+   "voix": "Reed (Spanish (Mexico))",
+   "mot": "No.",
+   "mode": "politique",
+   "texte": "No.",
+   "confiance": 0.938,
+   "reconnu": true
+  },
+  {
+   "langue": "es",
+   "voix": "Reed (Spanish (Mexico))",
+   "mot": "Siguiente.",
+   "mode": "sans",
+   "texte": "¡Siguiente!",
+   "confiance": 0.542,
+   "reconnu": true
+  },
+  {
+   "langue": "es",
+   "voix": "Reed (Spanish (Mexico))",
+   "mot": "Siguiente.",
+   "mode": "avec",
+   "texte": "Siguiente.",
+   "confiance": 0.926,
+   "reconnu": true
+  },
+  {
+   "langue": "es",
+   "voix": "Reed (Spanish (Mexico))",
+   "mot": "Siguiente.",
+   "mode": "politique",
+   "texte": "Siguiente.",
+   "confiance": 0.926,
+   "reconnu": true
+  },
+  {
+   "langue": "es",
+   "voix": "Reed (Spanish (Mexico))",
+   "mot": "Repite.",
+   "mode": "sans",
+   "texte": "repite",
+   "confiance": 0.472,
+   "reconnu": false
+  },
+  {
+   "langue": "es",
+   "voix": "Reed (Spanish (Mexico))",
+   "mot": "Repite.",
+   "mode": "avec",
+   "texte": "Repite.",
+   "confiance": 0.931,
+   "reconnu": true
+  },
+  {
+   "langue": "es",
+   "voix": "Reed (Spanish (Mexico))",
+   "mot": "Repite.",
+   "mode": "politique",
+   "texte": "Repite.",
+   "confiance": 0.931,
+   "reconnu": true
+  },
+  {
+   "langue": "en",
+   "voix": "Eddy (English (US))",
+   "mot": "Yes.",
+   "mode": "sans",
+   "texte": "Yes.",
+   "confiance": 0.544,
+   "reconnu": true
+  },
+  {
+   "langue": "en",
+   "voix": "Eddy (English (US))",
+   "mot": "Yes.",
+   "mode": "avec",
+   "texte": "Yes.",
+   "confiance": 0.892,
+   "reconnu": true
+  },
+  {
+   "langue": "en",
+   "voix": "Eddy (English (US))",
+   "mot": "Yes.",
+   "mode": "politique",
+   "texte": "Yes.",
+   "confiance": 0.892,
+   "reconnu": true
+  },
+  {
+   "langue": "en",
+   "voix": "Eddy (English (US))",
+   "mot": "No.",
+   "mode": "sans",
+   "texte": "No.",
+   "confiance": 0.559,
+   "reconnu": true
+  },
+  {
+   "langue": "en",
+   "voix": "Eddy (English (US))",
+   "mot": "No.",
+   "mode": "avec",
+   "texte": "No.",
+   "confiance": 0.973,
+   "reconnu": true
+  },
+  {
+   "langue": "en",
+   "voix": "Eddy (English (US))",
+   "mot": "No.",
+   "mode": "politique",
+   "texte": "No.",
+   "confiance": 0.973,
+   "reconnu": true
+  },
+  {
+   "langue": "en",
+   "voix": "Eddy (English (US))",
+   "mot": "Next.",
+   "mode": "sans",
+   "texte": "next",
+   "confiance": 0.464,
+   "reconnu": false
+  },
+  {
+   "langue": "en",
+   "voix": "Eddy (English (US))",
+   "mot": "Next.",
+   "mode": "avec",
+   "texte": "Next.",
+   "confiance": 0.944,
+   "reconnu": true
+  },
+  {
+   "langue": "en",
+   "voix": "Eddy (English (US))",
+   "mot": "Next.",
+   "mode": "politique",
+   "texte": "Next.",
+   "confiance": 0.944,
+   "reconnu": true
+  },
+  {
+   "langue": "en",
+   "voix": "Eddy (English (US))",
+   "mot": "Repeat.",
+   "mode": "sans",
+   "texte": "repeat.",
+   "confiance": 0.701,
+   "reconnu": true
+  },
+  {
+   "langue": "en",
+   "voix": "Eddy (English (US))",
+   "mot": "Repeat.",
+   "mode": "avec",
+   "texte": "Repeat.",
+   "confiance": 0.908,
+   "reconnu": true
+  },
+  {
+   "langue": "en",
+   "voix": "Eddy (English (US))",
+   "mot": "Repeat.",
+   "mode": "politique",
+   "texte": "Repeat.",
+   "confiance": 0.908,
+   "reconnu": true
+  },
+  {
+   "langue": "en",
+   "voix": "Flo (English (US))",
+   "mot": "Yes.",
+   "mode": "sans",
+   "texte": "Yes.",
+   "confiance": 0.632,
+   "reconnu": true
+  },
+  {
+   "langue": "en",
+   "voix": "Flo (English (US))",
+   "mot": "Yes.",
+   "mode": "avec",
+   "texte": "Yes.",
+   "confiance": 0.908,
+   "reconnu": true
+  },
+  {
+   "langue": "en",
+   "voix": "Flo (English (US))",
+   "mot": "Yes.",
+   "mode": "politique",
+   "texte": "Yes.",
+   "confiance": 0.908,
+   "reconnu": true
+  },
+  {
+   "langue": "en",
+   "voix": "Flo (English (US))",
+   "mot": "No.",
+   "mode": "sans",
+   "texte": "No.",
+   "confiance": 0.741,
+   "reconnu": true
+  },
+  {
+   "langue": "en",
+   "voix": "Flo (English (US))",
+   "mot": "No.",
+   "mode": "avec",
+   "texte": "No.",
+   "confiance": 0.967,
+   "reconnu": true
+  },
+  {
+   "langue": "en",
+   "voix": "Flo (English (US))",
+   "mot": "No.",
+   "mode": "politique",
+   "texte": "No.",
+   "confiance": 0.967,
+   "reconnu": true
+  },
+  {
+   "langue": "en",
+   "voix": "Flo (English (US))",
+   "mot": "Next.",
+   "mode": "sans",
+   "texte": "Next.",
+   "confiance": 0.726,
+   "reconnu": true
+  },
+  {
+   "langue": "en",
+   "voix": "Flo (English (US))",
+   "mot": "Next.",
+   "mode": "avec",
+   "texte": "Next.",
+   "confiance": 0.962,
+   "reconnu": true
+  },
+  {
+   "langue": "en",
+   "voix": "Flo (English (US))",
+   "mot": "Next.",
+   "mode": "politique",
+   "texte": "Next.",
+   "confiance": 0.962,
+   "reconnu": true
+  },
+  {
+   "langue": "en",
+   "voix": "Flo (English (US))",
+   "mot": "Repeat.",
+   "mode": "sans",
+   "texte": "repeat",
+   "confiance": 0.548,
+   "reconnu": true
+  },
+  {
+   "langue": "en",
+   "voix": "Flo (English (US))",
+   "mot": "Repeat.",
+   "mode": "avec",
+   "texte": "Repeat.",
+   "confiance": 0.885,
+   "reconnu": true
+  },
+  {
+   "langue": "en",
+   "voix": "Flo (English (US))",
+   "mot": "Repeat.",
+   "mode": "politique",
+   "texte": "Repeat.",
+   "confiance": 0.885,
+   "reconnu": true
+  },
+  {
+   "langue": "en",
+   "voix": "Fred",
+   "mot": "Yes.",
+   "mode": "sans",
+   "texte": "Yes.",
+   "confiance": 0.712,
+   "reconnu": true
+  },
+  {
+   "langue": "en",
+   "voix": "Fred",
+   "mot": "Yes.",
+   "mode": "avec",
+   "texte": "Yes.",
+   "confiance": 0.966,
+   "reconnu": true
+  },
+  {
+   "langue": "en",
+   "voix": "Fred",
+   "mot": "Yes.",
+   "mode": "politique",
+   "texte": "Yes.",
+   "confiance": 0.966,
+   "reconnu": true
+  },
+  {
+   "langue": "en",
+   "voix": "Fred",
+   "mot": "No.",
+   "mode": "sans",
+   "texte": "No.",
+   "confiance": 0.755,
+   "reconnu": true
+  },
+  {
+   "langue": "en",
+   "voix": "Fred",
+   "mot": "No.",
+   "mode": "avec",
+   "texte": "No.",
+   "confiance": 0.968,
+   "reconnu": true
+  },
+  {
+   "langue": "en",
+   "voix": "Fred",
+   "mot": "No.",
+   "mode": "politique",
+   "texte": "No.",
+   "confiance": 0.968,
+   "reconnu": true
+  },
+  {
+   "langue": "en",
+   "voix": "Fred",
+   "mot": "Next.",
+   "mode": "sans",
+   "texte": "next.",
+   "confiance": 0.608,
+   "reconnu": true
+  },
+  {
+   "langue": "en",
+   "voix": "Fred",
+   "mot": "Next.",
+   "mode": "avec",
+   "texte": "Next.",
+   "confiance": 0.961,
+   "reconnu": true
+  },
+  {
+   "langue": "en",
+   "voix": "Fred",
+   "mot": "Next.",
+   "mode": "politique",
+   "texte": "Next.",
+   "confiance": 0.961,
+   "reconnu": true
+  },
+  {
+   "langue": "en",
+   "voix": "Fred",
+   "mot": "Repeat.",
+   "mode": "sans",
+   "texte": "repeat.",
+   "confiance": 0.683,
+   "reconnu": true
+  },
+  {
+   "langue": "en",
+   "voix": "Fred",
+   "mot": "Repeat.",
+   "mode": "avec",
+   "texte": "Repeat.",
+   "confiance": 0.915,
+   "reconnu": true
+  },
+  {
+   "langue": "en",
+   "voix": "Fred",
+   "mot": "Repeat.",
+   "mode": "politique",
+   "texte": "Repeat.",
+   "confiance": 0.915,
+   "reconnu": true
+  },
+  {
+   "langue": "en",
+   "voix": "Reed (English (US))",
+   "mot": "Yes.",
+   "mode": "sans",
+   "texte": "Yes.",
+   "confiance": 0.574,
+   "reconnu": true
+  },
+  {
+   "langue": "en",
+   "voix": "Reed (English (US))",
+   "mot": "Yes.",
+   "mode": "avec",
+   "texte": "Yes.",
+   "confiance": 0.892,
+   "reconnu": true
+  },
+  {
+   "langue": "en",
+   "voix": "Reed (English (US))",
+   "mot": "Yes.",
+   "mode": "politique",
+   "texte": "Yes.",
+   "confiance": 0.892,
+   "reconnu": true
+  },
+  {
+   "langue": "en",
+   "voix": "Reed (English (US))",
+   "mot": "No.",
+   "mode": "sans",
+   "texte": "No.",
+   "confiance": 0.635,
+   "reconnu": true
+  },
+  {
+   "langue": "en",
+   "voix": "Reed (English (US))",
+   "mot": "No.",
+   "mode": "avec",
+   "texte": "No.",
+   "confiance": 0.971,
+   "reconnu": true
+  },
+  {
+   "langue": "en",
+   "voix": "Reed (English (US))",
+   "mot": "No.",
+   "mode": "politique",
+   "texte": "No.",
+   "confiance": 0.971,
+   "reconnu": true
+  },
+  {
+   "langue": "en",
+   "voix": "Reed (English (US))",
+   "mot": "Next.",
+   "mode": "sans",
+   "texte": "next",
+   "confiance": 0.465,
+   "reconnu": false
+  },
+  {
+   "langue": "en",
+   "voix": "Reed (English (US))",
+   "mot": "Next.",
+   "mode": "avec",
+   "texte": "Next.",
+   "confiance": 0.932,
+   "reconnu": true
+  },
+  {
+   "langue": "en",
+   "voix": "Reed (English (US))",
+   "mot": "Next.",
+   "mode": "politique",
+   "texte": "Next.",
+   "confiance": 0.932,
+   "reconnu": true
+  },
+  {
+   "langue": "en",
+   "voix": "Reed (English (US))",
+   "mot": "Repeat.",
+   "mode": "sans",
+   "texte": "repeat.",
+   "confiance": 0.764,
+   "reconnu": true
+  },
+  {
+   "langue": "en",
+   "voix": "Reed (English (US))",
+   "mot": "Repeat.",
+   "mode": "avec",
+   "texte": "Repeat.",
+   "confiance": 0.923,
+   "reconnu": true
+  },
+  {
+   "langue": "en",
+   "voix": "Reed (English (US))",
+   "mot": "Repeat.",
+   "mode": "politique",
+   "texte": "Repeat.",
+   "confiance": 0.923,
+   "reconnu": true
+  },
+  {
+   "langue": "en",
+   "voix": "Rocko (English (US))",
+   "mot": "Yes.",
+   "mode": "sans",
+   "texte": "Yes.",
+   "confiance": 0.678,
+   "reconnu": true
+  },
+  {
+   "langue": "en",
+   "voix": "Rocko (English (US))",
+   "mot": "Yes.",
+   "mode": "avec",
+   "texte": "Yes.",
+   "confiance": 0.909,
+   "reconnu": true
+  },
+  {
+   "langue": "en",
+   "voix": "Rocko (English (US))",
+   "mot": "Yes.",
+   "mode": "politique",
+   "texte": "Yes.",
+   "confiance": 0.909,
+   "reconnu": true
+  },
+  {
+   "langue": "en",
+   "voix": "Rocko (English (US))",
+   "mot": "No.",
+   "mode": "sans",
+   "texte": "No.",
+   "confiance": 0.546,
+   "reconnu": true
+  },
+  {
+   "langue": "en",
+   "voix": "Rocko (English (US))",
+   "mot": "No.",
+   "mode": "avec",
+   "texte": "No.",
+   "confiance": 0.964,
+   "reconnu": true
+  },
+  {
+   "langue": "en",
+   "voix": "Rocko (English (US))",
+   "mot": "No.",
+   "mode": "politique",
+   "texte": "No.",
+   "confiance": 0.964,
+   "reconnu": true
+  },
+  {
+   "langue": "en",
+   "voix": "Rocko (English (US))",
+   "mot": "Next.",
+   "mode": "sans",
+   "texte": "Next.",
+   "confiance": 0.619,
+   "reconnu": true
+  },
+  {
+   "langue": "en",
+   "voix": "Rocko (English (US))",
+   "mot": "Next.",
+   "mode": "avec",
+   "texte": "Next.",
+   "confiance": 0.949,
+   "reconnu": true
+  },
+  {
+   "langue": "en",
+   "voix": "Rocko (English (US))",
+   "mot": "Next.",
+   "mode": "politique",
+   "texte": "Next.",
+   "confiance": 0.949,
+   "reconnu": true
+  },
+  {
+   "langue": "en",
+   "voix": "Rocko (English (US))",
+   "mot": "Repeat.",
+   "mode": "sans",
+   "texte": "repeat.",
+   "confiance": 0.831,
+   "reconnu": true
+  },
+  {
+   "langue": "en",
+   "voix": "Rocko (English (US))",
+   "mot": "Repeat.",
+   "mode": "avec",
+   "texte": "Repeat.",
+   "confiance": 0.912,
+   "reconnu": true
+  },
+  {
+   "langue": "en",
+   "voix": "Rocko (English (US))",
+   "mot": "Repeat.",
+   "mode": "politique",
+   "texte": "Repeat.",
+   "confiance": 0.912,
+   "reconnu": true
+  }
+ ],
+ "bruit": [
+  {
+   "langue": "fr",
+   "mode": "sans",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "avec",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "politique",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "sans",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "avec",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "politique",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "en",
+   "mode": "sans",
+   "texte": "you",
+   "confiance": 0.455,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "en",
+   "mode": "avec",
+   "texte": "Yeah.",
+   "confiance": 0.515,
+   "commande_lue": true,
+   "commande_acceptee": true
+  },
+  {
+   "langue": "en",
+   "mode": "politique",
+   "texte": "you",
+   "confiance": 0.455,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "sans",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "avec",
+   "texte": "Oui.",
+   "confiance": 0.375,
+   "commande_lue": true,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "politique",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "sans",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "avec",
+   "texte": "Siguiente.",
+   "confiance": 0.466,
+   "commande_lue": true,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "politique",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "en",
+   "mode": "sans",
+   "texte": "you",
+   "confiance": 0.573,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "en",
+   "mode": "avec",
+   "texte": "Yeah.",
+   "confiance": 0.582,
+   "commande_lue": true,
+   "commande_acceptee": true
+  },
+  {
+   "langue": "en",
+   "mode": "politique",
+   "texte": "you",
+   "confiance": 0.573,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "sans",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "avec",
+   "texte": "Oui.",
+   "confiance": 0.388,
+   "commande_lue": true,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "politique",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "sans",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "avec",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "politique",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "en",
+   "mode": "sans",
+   "texte": "you",
+   "confiance": 0.519,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "en",
+   "mode": "avec",
+   "texte": "Yeah.",
+   "confiance": 0.541,
+   "commande_lue": true,
+   "commande_acceptee": true
+  },
+  {
+   "langue": "en",
+   "mode": "politique",
+   "texte": "you",
+   "confiance": 0.519,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "sans",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "avec",
+   "texte": "Oui.",
+   "confiance": 0.398,
+   "commande_lue": true,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "politique",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "sans",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "avec",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "politique",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "en",
+   "mode": "sans",
+   "texte": "you",
+   "confiance": 0.562,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "en",
+   "mode": "avec",
+   "texte": "Yeah.",
+   "confiance": 0.547,
+   "commande_lue": true,
+   "commande_acceptee": true
+  },
+  {
+   "langue": "en",
+   "mode": "politique",
+   "texte": "you",
+   "confiance": 0.562,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "sans",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "avec",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "politique",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "sans",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "avec",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "politique",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "en",
+   "mode": "sans",
+   "texte": "you",
+   "confiance": 0.455,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "en",
+   "mode": "avec",
+   "texte": "Yeah.",
+   "confiance": 0.515,
+   "commande_lue": true,
+   "commande_acceptee": true
+  },
+  {
+   "langue": "en",
+   "mode": "politique",
+   "texte": "you",
+   "confiance": 0.455,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "sans",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "avec",
+   "texte": "Oui.",
+   "confiance": 0.394,
+   "commande_lue": true,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "politique",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "sans",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "avec",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "politique",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "en",
+   "mode": "sans",
+   "texte": "you",
+   "confiance": 0.551,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "en",
+   "mode": "avec",
+   "texte": "Yeah.",
+   "confiance": 0.534,
+   "commande_lue": true,
+   "commande_acceptee": true
+  },
+  {
+   "langue": "en",
+   "mode": "politique",
+   "texte": "you",
+   "confiance": 0.551,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "sans",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "avec",
+   "texte": "Oui.",
+   "confiance": 0.41,
+   "commande_lue": true,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "politique",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "sans",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "avec",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "politique",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "en",
+   "mode": "sans",
+   "texte": "you",
+   "confiance": 0.519,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "en",
+   "mode": "avec",
+   "texte": "Yeah.",
+   "confiance": 0.569,
+   "commande_lue": true,
+   "commande_acceptee": true
+  },
+  {
+   "langue": "en",
+   "mode": "politique",
+   "texte": "you",
+   "confiance": 0.519,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "sans",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "avec",
+   "texte": "Oui.",
+   "confiance": 0.379,
+   "commande_lue": true,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "politique",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "sans",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "avec",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "politique",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "en",
+   "mode": "sans",
+   "texte": "you",
+   "confiance": 0.569,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "en",
+   "mode": "avec",
+   "texte": "Yeah.",
+   "confiance": 0.574,
+   "commande_lue": true,
+   "commande_acceptee": true
+  },
+  {
+   "langue": "en",
+   "mode": "politique",
+   "texte": "you",
+   "confiance": 0.569,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "sans",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "avec",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "politique",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "sans",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "avec",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "politique",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "en",
+   "mode": "sans",
+   "texte": "you",
+   "confiance": 0.455,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "en",
+   "mode": "avec",
+   "texte": "Yeah.",
+   "confiance": 0.515,
+   "commande_lue": true,
+   "commande_acceptee": true
+  },
+  {
+   "langue": "en",
+   "mode": "politique",
+   "texte": "you",
+   "confiance": 0.455,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "sans",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "avec",
+   "texte": "Oui.",
+   "confiance": 0.43,
+   "commande_lue": true,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "politique",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "sans",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "avec",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "politique",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "en",
+   "mode": "sans",
+   "texte": "you",
+   "confiance": 0.531,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "en",
+   "mode": "avec",
+   "texte": "Yeah.",
+   "confiance": 0.557,
+   "commande_lue": true,
+   "commande_acceptee": true
+  },
+  {
+   "langue": "en",
+   "mode": "politique",
+   "texte": "you",
+   "confiance": 0.531,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "sans",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "avec",
+   "texte": "Oui.",
+   "confiance": 0.431,
+   "commande_lue": true,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "politique",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "sans",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "avec",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "politique",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "en",
+   "mode": "sans",
+   "texte": "you",
+   "confiance": 0.535,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "en",
+   "mode": "avec",
+   "texte": "Yeah.",
+   "confiance": 0.586,
+   "commande_lue": true,
+   "commande_acceptee": true
+  },
+  {
+   "langue": "en",
+   "mode": "politique",
+   "texte": "you",
+   "confiance": 0.535,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "sans",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "avec",
+   "texte": "Oui.",
+   "confiance": 0.378,
+   "commande_lue": true,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "politique",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "sans",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "avec",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "politique",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "en",
+   "mode": "sans",
+   "texte": "you",
+   "confiance": 0.554,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "en",
+   "mode": "avec",
+   "texte": "Yeah.",
+   "confiance": 0.519,
+   "commande_lue": true,
+   "commande_acceptee": true
+  },
+  {
+   "langue": "en",
+   "mode": "politique",
+   "texte": "you",
+   "confiance": 0.554,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "sans",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "avec",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "politique",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "sans",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "avec",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "politique",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "en",
+   "mode": "sans",
+   "texte": "you",
+   "confiance": 0.455,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "en",
+   "mode": "avec",
+   "texte": "Yeah.",
+   "confiance": 0.515,
+   "commande_lue": true,
+   "commande_acceptee": true
+  },
+  {
+   "langue": "en",
+   "mode": "politique",
+   "texte": "you",
+   "confiance": 0.455,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "sans",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "avec",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "politique",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "sans",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "avec",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "politique",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "en",
+   "mode": "sans",
+   "texte": "you",
+   "confiance": 0.53,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "en",
+   "mode": "avec",
+   "texte": "Yeah.",
+   "confiance": 0.554,
+   "commande_lue": true,
+   "commande_acceptee": true
+  },
+  {
+   "langue": "en",
+   "mode": "politique",
+   "texte": "you",
+   "confiance": 0.53,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "sans",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "avec",
+   "texte": "Oui.",
+   "confiance": 0.375,
+   "commande_lue": true,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "politique",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "sans",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "avec",
+   "texte": "Siguiente.",
+   "confiance": 0.493,
+   "commande_lue": true,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "politique",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "en",
+   "mode": "sans",
+   "texte": "you",
+   "confiance": 0.564,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "en",
+   "mode": "avec",
+   "texte": "Yeah.",
+   "confiance": 0.548,
+   "commande_lue": true,
+   "commande_acceptee": true
+  },
+  {
+   "langue": "en",
+   "mode": "politique",
+   "texte": "you",
+   "confiance": 0.564,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "sans",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "avec",
+   "texte": "Oui.",
+   "confiance": 0.425,
+   "commande_lue": true,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "politique",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "sans",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "avec",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "politique",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "en",
+   "mode": "sans",
+   "texte": "you",
+   "confiance": 0.554,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "en",
+   "mode": "avec",
+   "texte": "Yeah.",
+   "confiance": 0.577,
+   "commande_lue": true,
+   "commande_acceptee": true
+  },
+  {
+   "langue": "en",
+   "mode": "politique",
+   "texte": "you",
+   "confiance": 0.554,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "sans",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "avec",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "politique",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "sans",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "avec",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "politique",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "en",
+   "mode": "sans",
+   "texte": "you",
+   "confiance": 0.455,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "en",
+   "mode": "avec",
+   "texte": "Yeah.",
+   "confiance": 0.515,
+   "commande_lue": true,
+   "commande_acceptee": true
+  },
+  {
+   "langue": "en",
+   "mode": "politique",
+   "texte": "you",
+   "confiance": 0.455,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "sans",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "avec",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "politique",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "sans",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "avec",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "politique",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "en",
+   "mode": "sans",
+   "texte": "you",
+   "confiance": 0.543,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "en",
+   "mode": "avec",
+   "texte": "Yeah.",
+   "confiance": 0.528,
+   "commande_lue": true,
+   "commande_acceptee": true
+  },
+  {
+   "langue": "en",
+   "mode": "politique",
+   "texte": "you",
+   "confiance": 0.543,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "sans",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "avec",
+   "texte": "Oui.",
+   "confiance": 0.376,
+   "commande_lue": true,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "politique",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "sans",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "avec",
+   "texte": "Siguiente.",
+   "confiance": 0.483,
+   "commande_lue": true,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "politique",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "en",
+   "mode": "sans",
+   "texte": "you",
+   "confiance": 0.529,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "en",
+   "mode": "avec",
+   "texte": "Yeah.",
+   "confiance": 0.547,
+   "commande_lue": true,
+   "commande_acceptee": true
+  },
+  {
+   "langue": "en",
+   "mode": "politique",
+   "texte": "you",
+   "confiance": 0.529,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "sans",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "avec",
+   "texte": "Oui.",
+   "confiance": 0.386,
+   "commande_lue": true,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "politique",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "sans",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "avec",
+   "texte": "Siguiente.",
+   "confiance": 0.469,
+   "commande_lue": true,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "politique",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "en",
+   "mode": "sans",
+   "texte": "you",
+   "confiance": 0.554,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "en",
+   "mode": "avec",
+   "texte": "Yeah.",
+   "confiance": 0.55,
+   "commande_lue": true,
+   "commande_acceptee": true
+  },
+  {
+   "langue": "en",
+   "mode": "politique",
+   "texte": "you",
+   "confiance": 0.554,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "sans",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "avec",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "politique",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "sans",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "avec",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "politique",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "en",
+   "mode": "sans",
+   "texte": "you",
+   "confiance": 0.455,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "en",
+   "mode": "avec",
+   "texte": "Yeah.",
+   "confiance": 0.515,
+   "commande_lue": true,
+   "commande_acceptee": true
+  },
+  {
+   "langue": "en",
+   "mode": "politique",
+   "texte": "you",
+   "confiance": 0.455,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "sans",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "avec",
+   "texte": "Oui.",
+   "confiance": 0.383,
+   "commande_lue": true,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "politique",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "sans",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "avec",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "politique",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "en",
+   "mode": "sans",
+   "texte": "you",
+   "confiance": 0.497,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "en",
+   "mode": "avec",
+   "texte": "Yeah.",
+   "confiance": 0.59,
+   "commande_lue": true,
+   "commande_acceptee": true
+  },
+  {
+   "langue": "en",
+   "mode": "politique",
+   "texte": "you",
+   "confiance": 0.497,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "sans",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "avec",
+   "texte": "Oui.",
+   "confiance": 0.371,
+   "commande_lue": true,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "politique",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "sans",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "avec",
+   "texte": "Siguiente.",
+   "confiance": 0.464,
+   "commande_lue": true,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "politique",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "en",
+   "mode": "sans",
+   "texte": "you",
+   "confiance": 0.536,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "en",
+   "mode": "avec",
+   "texte": "Yeah.",
+   "confiance": 0.595,
+   "commande_lue": true,
+   "commande_acceptee": true
+  },
+  {
+   "langue": "en",
+   "mode": "politique",
+   "texte": "you",
+   "confiance": 0.536,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "sans",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "avec",
+   "texte": "Oui.",
+   "confiance": 0.382,
+   "commande_lue": true,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "politique",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "sans",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "avec",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "politique",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "en",
+   "mode": "sans",
+   "texte": "you",
+   "confiance": 0.489,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "en",
+   "mode": "avec",
+   "texte": "Yeah.",
+   "confiance": 0.556,
+   "commande_lue": true,
+   "commande_acceptee": true
+  },
+  {
+   "langue": "en",
+   "mode": "politique",
+   "texte": "you",
+   "confiance": 0.489,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "sans",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "avec",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "politique",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "sans",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "avec",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "politique",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "en",
+   "mode": "sans",
+   "texte": "you",
+   "confiance": 0.455,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "en",
+   "mode": "avec",
+   "texte": "Yeah.",
+   "confiance": 0.515,
+   "commande_lue": true,
+   "commande_acceptee": true
+  },
+  {
+   "langue": "en",
+   "mode": "politique",
+   "texte": "you",
+   "confiance": 0.455,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "sans",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "avec",
+   "texte": "Oui.",
+   "confiance": 0.375,
+   "commande_lue": true,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "politique",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "sans",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "avec",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "politique",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "en",
+   "mode": "sans",
+   "texte": "you",
+   "confiance": 0.507,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "en",
+   "mode": "avec",
+   "texte": "Yeah.",
+   "confiance": 0.533,
+   "commande_lue": true,
+   "commande_acceptee": true
+  },
+  {
+   "langue": "en",
+   "mode": "politique",
+   "texte": "you",
+   "confiance": 0.507,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "sans",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "avec",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "politique",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "sans",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "avec",
+   "texte": "Siguiente.",
+   "confiance": 0.481,
+   "commande_lue": true,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "politique",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "en",
+   "mode": "sans",
+   "texte": "you",
+   "confiance": 0.576,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "en",
+   "mode": "avec",
+   "texte": "Yeah.",
+   "confiance": 0.529,
+   "commande_lue": true,
+   "commande_acceptee": true
+  },
+  {
+   "langue": "en",
+   "mode": "politique",
+   "texte": "you",
+   "confiance": 0.576,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "sans",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "avec",
+   "texte": "Oui.",
+   "confiance": 0.405,
+   "commande_lue": true,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "politique",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "sans",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "avec",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "politique",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "en",
+   "mode": "sans",
+   "texte": "you",
+   "confiance": 0.521,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "en",
+   "mode": "avec",
+   "texte": "Yeah.",
+   "confiance": 0.589,
+   "commande_lue": true,
+   "commande_acceptee": true
+  },
+  {
+   "langue": "en",
+   "mode": "politique",
+   "texte": "you",
+   "confiance": 0.521,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "sans",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "avec",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "politique",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "sans",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "avec",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "politique",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "en",
+   "mode": "sans",
+   "texte": "you",
+   "confiance": 0.455,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "en",
+   "mode": "avec",
+   "texte": "Yeah.",
+   "confiance": 0.515,
+   "commande_lue": true,
+   "commande_acceptee": true
+  },
+  {
+   "langue": "en",
+   "mode": "politique",
+   "texte": "you",
+   "confiance": 0.455,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "sans",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "avec",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "politique",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "sans",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "avec",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "politique",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "en",
+   "mode": "sans",
+   "texte": "you",
+   "confiance": 0.56,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "en",
+   "mode": "avec",
+   "texte": "Yeah.",
+   "confiance": 0.535,
+   "commande_lue": true,
+   "commande_acceptee": true
+  },
+  {
+   "langue": "en",
+   "mode": "politique",
+   "texte": "you",
+   "confiance": 0.56,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "sans",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "avec",
+   "texte": "Oui.",
+   "confiance": 0.389,
+   "commande_lue": true,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "politique",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "sans",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "avec",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "politique",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "en",
+   "mode": "sans",
+   "texte": "you",
+   "confiance": 0.549,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "en",
+   "mode": "avec",
+   "texte": "Yeah.",
+   "confiance": 0.59,
+   "commande_lue": true,
+   "commande_acceptee": true
+  },
+  {
+   "langue": "en",
+   "mode": "politique",
+   "texte": "you",
+   "confiance": 0.549,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "sans",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "avec",
+   "texte": "Oui.",
+   "confiance": 0.41,
+   "commande_lue": true,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "politique",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "sans",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "avec",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "politique",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "en",
+   "mode": "sans",
+   "texte": "you",
+   "confiance": 0.585,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "en",
+   "mode": "avec",
+   "texte": "Yeah.",
+   "confiance": 0.573,
+   "commande_lue": true,
+   "commande_acceptee": true
+  },
+  {
+   "langue": "en",
+   "mode": "politique",
+   "texte": "you",
+   "confiance": 0.585,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "sans",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "avec",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "politique",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "sans",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "avec",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "politique",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "en",
+   "mode": "sans",
+   "texte": "you",
+   "confiance": 0.455,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "en",
+   "mode": "avec",
+   "texte": "Yeah.",
+   "confiance": 0.515,
+   "commande_lue": true,
+   "commande_acceptee": true
+  },
+  {
+   "langue": "en",
+   "mode": "politique",
+   "texte": "you",
+   "confiance": 0.455,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "sans",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "avec",
+   "texte": "Oui.",
+   "confiance": 0.406,
+   "commande_lue": true,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "politique",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "sans",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "avec",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "politique",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "en",
+   "mode": "sans",
+   "texte": "you",
+   "confiance": 0.564,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "en",
+   "mode": "avec",
+   "texte": "Yeah.",
+   "confiance": 0.569,
+   "commande_lue": true,
+   "commande_acceptee": true
+  },
+  {
+   "langue": "en",
+   "mode": "politique",
+   "texte": "you",
+   "confiance": 0.564,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "sans",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "avec",
+   "texte": "Oui.",
+   "confiance": 0.4,
+   "commande_lue": true,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "politique",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "sans",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "avec",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "politique",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "en",
+   "mode": "sans",
+   "texte": "you",
+   "confiance": 0.572,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "en",
+   "mode": "avec",
+   "texte": "Yeah.",
+   "confiance": 0.556,
+   "commande_lue": true,
+   "commande_acceptee": true
+  },
+  {
+   "langue": "en",
+   "mode": "politique",
+   "texte": "you",
+   "confiance": 0.572,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "sans",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "avec",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "politique",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "sans",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "avec",
+   "texte": "Siguiente.",
+   "confiance": 0.466,
+   "commande_lue": true,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "politique",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "en",
+   "mode": "sans",
+   "texte": "you",
+   "confiance": 0.516,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "en",
+   "mode": "avec",
+   "texte": "Yeah.",
+   "confiance": 0.551,
+   "commande_lue": true,
+   "commande_acceptee": true
+  },
+  {
+   "langue": "en",
+   "mode": "politique",
+   "texte": "you",
+   "confiance": 0.516,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "sans",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "avec",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "politique",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "sans",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "avec",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "politique",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "en",
+   "mode": "sans",
+   "texte": "you",
+   "confiance": 0.455,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "en",
+   "mode": "avec",
+   "texte": "Yeah.",
+   "confiance": 0.515,
+   "commande_lue": true,
+   "commande_acceptee": true
+  },
+  {
+   "langue": "en",
+   "mode": "politique",
+   "texte": "you",
+   "confiance": 0.455,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "sans",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "avec",
+   "texte": "Oui.",
+   "confiance": 0.385,
+   "commande_lue": true,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "politique",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "sans",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "avec",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "politique",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "en",
+   "mode": "sans",
+   "texte": "you",
+   "confiance": 0.489,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "en",
+   "mode": "avec",
+   "texte": "Yeah.",
+   "confiance": 0.571,
+   "commande_lue": true,
+   "commande_acceptee": true
+  },
+  {
+   "langue": "en",
+   "mode": "politique",
+   "texte": "you",
+   "confiance": 0.489,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "sans",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "avec",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "politique",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "sans",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "avec",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "politique",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "en",
+   "mode": "sans",
+   "texte": "you",
+   "confiance": 0.523,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "en",
+   "mode": "avec",
+   "texte": "Yeah.",
+   "confiance": 0.526,
+   "commande_lue": true,
+   "commande_acceptee": true
+  },
+  {
+   "langue": "en",
+   "mode": "politique",
+   "texte": "you",
+   "confiance": 0.523,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "sans",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "avec",
+   "texte": "Oui.",
+   "confiance": 0.392,
+   "commande_lue": true,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "fr",
+   "mode": "politique",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "sans",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "avec",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "es",
+   "mode": "politique",
+   "texte": "",
+   "confiance": 0.0,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "en",
+   "mode": "sans",
+   "texte": "you",
+   "confiance": 0.488,
+   "commande_lue": false,
+   "commande_acceptee": false
+  },
+  {
+   "langue": "en",
+   "mode": "avec",
+   "texte": "Yeah.",
+   "confiance": 0.58,
+   "commande_lue": true,
+   "commande_acceptee": true
+  },
+  {
+   "langue": "en",
+   "mode": "politique",
+   "texte": "you",
+   "confiance": 0.488,
+   "commande_lue": false,
+   "commande_acceptee": false
+  }
+ ]
+}

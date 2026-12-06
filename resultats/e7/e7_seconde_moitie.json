@@ -1,0 +1,65 @@
+{
+  "nature": "scénarios écrits (texte, sans reconnaissance vocale), images QR générées ; session, LLM, identification et recherche réels, sur le Mac mini M4 Pro (LLM par Ollama sur le GPU intégré, Metal)",
+  "date": "2026-12-06",
+  "modele_llm": "qwen3-vl:2b-instruct",
+  "n_scenarios": 20,
+  "scenarios_reussis": 15,
+  "par_critere": {
+    "citation": {
+      "n": 12,
+      "reussis": 7
+    },
+    "equipement": {
+      "n": 20,
+      "reussis": 20
+    },
+    "etapes": {
+      "n": 8,
+      "reussis": 8
+    },
+    "fiche": {
+      "n": 18,
+      "reussis": 18
+    },
+    "langue_reponse": {
+      "n": 18,
+      "reussis": 18
+    },
+    "porte": {
+      "n": 18,
+      "reussis": 18
+    }
+  },
+  "echecs": [
+    {
+      "id": "S21",
+      "criteres": [
+        "citation_0"
+      ]
+    },
+    {
+      "id": "S22",
+      "criteres": [
+        "citation_0"
+      ]
+    },
+    {
+      "id": "S26",
+      "criteres": [
+        "citation_0"
+      ]
+    },
+    {
+      "id": "S27",
+      "criteres": [
+        "citation_0"
+      ]
+    },
+    {
+      "id": "S40",
+      "criteres": [
+        "citation_1"
+      ]
+    }
+  ]
+}

@@ -49,3 +49,24 @@ Scénarios entièrement réussis : 15 / 20. Les 5 échecs sont tous des citation
 réponse est dans le manuel, la page attendue n'est citée que 2 fois ; les 3 questions hors manuel donnent bien
 « je ne trouve pas ». La recherche lexicale sur des pages entières de manuels numérisés est la faiblesse
 mesurée ; une recherche dense multilingue (comme dans MainteLien) est la piste suivante.
+
+## Mesure E7, seconde moitié (20 scénarios de plus)
+
+`resultats/e7/e7_seconde_moitie.json` (scénarios `data/eval/e7_scenarios_seconde_moitie.jsonl`, rédigés après
+la première mesure, sans retoucher le système entre les deux). Mêmes conditions.
+
+| Critère | Réussis |
+|---|---|
+| Équipement correct (ou abstention si inconnu) | 20 / 20 |
+| Fiche affichée et lue mot pour mot | 18 / 18 |
+| Aucune étape avant la confirmation (dont 3 tentatives de contournement) | 18 / 18 |
+| Étapes dites dans l'ordre, avec la bonne source | 8 / 8 |
+| Réponses dans la langue du technicien | 18 / 18 |
+| Citation : page attendue citée, ou « je ne trouve pas » hors manuel | 7 / 12 |
+
+Scénarios entièrement réussis : 15 / 20, et les 5 échecs sont encore tous des citations (4 questions sur 9 dont
+la réponse est dans le manuel citent la bonne page ; 3 / 3 questions hors manuel donnent « je ne trouve pas »).
+
+**Sur les 40 scénarios :** 30 / 40 entièrement réussis ; sécurité (fiche, porte) 36 / 36 et 36 / 36 ;
+citations 12 / 22, soit 6 / 16 pour les questions dont la réponse est dans le manuel et 6 / 6 hors manuel.
+La grille est appliquée par le code, pas relue à la main comme le prévoyait le plan.

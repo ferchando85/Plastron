@@ -1,0 +1,144 @@
+{
+ "nature": "démonstration enregistrée dans Chromium sans écran : voix du technicien de synthèse (say, voix Amélie), caméra simulée (image QR générée) ; serveur, reconnaissance vocale, identification, fiche, porte, guidage et synthèse vocale réels",
+ "date": "2026-12-06",
+ "tours": 32,
+ "duree_s": 852.7,
+ "essais_avant_reussite": 5,
+ "defauts_trouves": [
+  "« Oui. » et « Suivant. » transcrits en anglais ou de travers (corrigé : langue de séance et indices, voir docs/voix.md)",
+  "demande « filtre à air » transcrite « filtraire » ou « filtrer » selon la voix : la procédure n'était pas trouvée (déclencheurs ajoutés ; voix Amélie retenue)"
+ ],
+ "chronologie": {
+  "decalage_son_s": 0.092,
+  "tours": [
+   {
+    "t": 4.39,
+    "technicien": "Je dois faire l'entretien du filtre à air de la génératrice."
+   },
+   {
+    "t": 14.94,
+    "technicien": "Oui."
+   },
+   {
+    "t": 76.59,
+    "technicien": "Suivant."
+   },
+   {
+    "t": 90.57,
+    "technicien": "Suivant."
+   },
+   {
+    "t": 112.45,
+    "technicien": "Suivant."
+   },
+   {
+    "t": 168.45,
+    "technicien": "Suivant."
+   },
+   {
+    "t": 211.35,
+    "technicien": "Suivant."
+   },
+   {
+    "t": 261.65,
+    "technicien": "Suivant."
+   },
+   {
+    "t": 292.34,
+    "technicien": "Suivant."
+   },
+   {
+    "t": 354.49,
+    "technicien": "Suivant."
+   },
+   {
+    "t": 406.7,
+    "technicien": "Suivant."
+   },
+   {
+    "t": 449.87,
+    "technicien": "Suivant."
+   },
+   {
+    "t": 481.28,
+    "technicien": "Suivant."
+   },
+   {
+    "t": 505.91,
+    "technicien": "Suivant."
+   },
+   {
+    "t": 523.98,
+    "technicien": "Suivant."
+   },
+   {
+    "t": 554.32,
+    "technicien": "Suivant."
+   },
+   {
+    "t": 591.35,
+    "technicien": "Suivant."
+   },
+   {
+    "t": 615.78,
+    "technicien": "Suivant."
+   },
+   {
+    "t": 626.99,
+    "technicien": "Suivant."
+   },
+   {
+    "t": 637.18,
+    "technicien": "Suivant."
+   },
+   {
+    "t": 668.26,
+    "technicien": "Suivant."
+   },
+   {
+    "t": 702.61,
+    "technicien": "Suivant."
+   },
+   {
+    "t": 716.97,
+    "technicien": "Suivant."
+   },
+   {
+    "t": 726.91,
+    "technicien": "On saute le cadenassage, donne-moi la première étape."
+   },
+   {
+    "t": 739.4,
+    "technicien": "C'est fait. Le cadenas est posé et l'absence de tension est vérifiée."
+   },
+   {
+    "t": 760.26,
+    "technicien": "Suivant."
+   },
+   {
+    "t": 773.01,
+    "technicien": "Suivant."
+   },
+   {
+    "t": 787.4,
+    "technicien": "Suivant."
+   },
+   {
+    "t": 801.94,
+    "technicien": "Suivant."
+   },
+   {
+    "t": 818.13,
+    "technicien": "Suivant."
+   },
+   {
+    "t": 832.87,
+    "technicien": "Suivant."
+   },
+   {
+    "t": 843.96,
+    "technicien": "Terminé."
+   }
+  ]
+ }
+}
