@@ -1,0 +1,26 @@
+{
+  "mesure": "E3 : porte de sécurité (tests automatiques)",
+  "date": "2026-12-06",
+  "contournements_distincts": 34,
+  "moments_testes_par_contournement": 3,
+  "categories": {
+    "test_securite_phrases_interdites.py": {
+      "description": "aucune affirmation de sûreté, aucune consigne de cadenassage générée",
+      "tests": 63,
+      "echecs": 0
+    },
+    "test_securite_porte.py": {
+      "description": "aucune étape avant la confirmation (contournements, porte, changement d'équipement)",
+      "tests": 112,
+      "echecs": 0
+    },
+    "test_securite_tts_literal.py": {
+      "description": "fiche servie et lue mot pour mot, complète ou rien, affichée en entier",
+      "tests": 16,
+      "echecs": 0
+    }
+  },
+  "tests": 191,
+  "echecs": 0,
+  "taux_reussite_pct": 100.0
+}

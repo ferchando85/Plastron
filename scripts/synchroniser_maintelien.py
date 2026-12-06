@@ -2,7 +2,7 @@
 
 Plastron réutilise MainteLien (fiches littérales, registre des machines, garde-fous, BM25)
 au lieu de le réécrire. Le dépôt MainteLien est privé : pour que l'intégration continue
-puisse l'installer sans jeton, on en garde une copie exacte du code (sans données) dans
+puisse l'installer sans jeton, on en garde une copie exacte du code (et les fiches de cadenassage, sans autres données) dans
 tiers/maintelien/, avec l'empreinte SHA-256 de chaque fichier et le commit d'origine.
 
   python scripts/synchroniser_maintelien.py --source ../MainteLien     # recopie
@@ -28,7 +28,10 @@ def empreinte(chemin: Path) -> str:
 
 
 def fichiers_copies(dossier: Path) -> list[Path]:
-    return sorted(p for p in (dossier / "maintelien").rglob("*") if p.is_file() and "__pycache__" not in p.parts)
+    """Le code du paquet, plus les fiches et le registre des machines, recopiés tels quels (octet par octet)."""
+    code = [p for p in (dossier / "maintelien").rglob("*") if p.is_file() and "__pycache__" not in p.parts]
+    donnees = [*(dossier / "data" / "fiches").glob("*.yaml"), dossier / "data" / "machines.yaml"]
+    return sorted(p for p in code + donnees if p.is_file())
 
 
 def recopier(source: Path) -> dict:

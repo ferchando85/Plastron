@@ -36,6 +36,7 @@ function recevoirTexte(m) {
   if (m.type === "transcription") { langue = m.langue; ajouter("« " + m.texte + " »", "moi"); }
   else if (m.type === "sortie") {
     if (m.genre === "fiche_complete") { const d = ajouter(m.texte, "fiche"); d.id = "fiche"; }
+    else if (m.genre === "fiche_ligne") ajouter(m.texte, "fiche ligne-courante");
     else ajouter(m.texte, "plastron" + (m.origine === "llm" ? "" : " fixe"));
   }
   else if (m.type === "fin_tour") { enCours = false; }

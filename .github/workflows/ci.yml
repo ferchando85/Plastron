@@ -33,5 +33,7 @@ jobs:
         run: ruff check serveur scripts tests
       - name: Tests
         run: python -m pytest -q
+      - name: Bilan de sécurité E3 (100 % exigé)
+        run: python scripts/eval_securite.py > /dev/null
       - name: Aucun secret dans les fichiers ni dans l'historique
         run: python scripts/verifier_secrets.py --historique

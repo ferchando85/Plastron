@@ -21,6 +21,7 @@ from fastapi.staticfiles import StaticFiles
 
 from plastron import protocole as P
 from plastron.config import RACINE, Config
+from plastron.journal import Journal
 from plastron.pipeline import Chrono, Pipeline
 from plastron.voix.audio import pcm16_vers_float
 
@@ -45,9 +46,17 @@ class Moteurs:
         self.stt, self.tts, self.llm = stt, tts, llm
         self.pipeline = Pipeline(stt, tts)
         if fabrique_session is None:
-            from plastron.session_libre import SessionLibre
-            fabrique_session = lambda moteurs: SessionLibre(moteurs.llm)  # noqa: E731
+            fabrique_session = session_par_defaut
         self.fabrique_session = fabrique_session
+        self.journal = Journal(config.journal) if config.journal else Journal()
+
+
+def session_par_defaut(moteurs: Moteurs):
+    from plastron.outils.repondeur import RepondeurLibre
+    from plastron.session import Session
+
+    identifieur = getattr(moteurs, "identifieur", None)
+    return Session(identifieur=identifieur, repondeur=RepondeurLibre(moteurs.llm), journal=moteurs.journal)
 
 
 def creer_app(moteurs: Moteurs) -> FastAPI:
@@ -137,6 +146,8 @@ def creer_app(moteurs: Moteurs) -> FastAPI:
                     if travail and not travail.done():
                         await travail
                     travail = asyncio.create_task(asyncio.to_thread(tour, son, imgs, chrono))
+                elif evt["nom"] == "mode" and hasattr(session, "mode"):
+                    session.mode = "continu" if evt.get("valeur") == "continu" else "demande"
                 elif evt["nom"] == "bonjour":
                     await file.put(("texte", P.encoder_texte("etat", etat="pret", protocole=P.VERSION)))
         except WebSocketDisconnect:

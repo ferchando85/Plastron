@@ -1,0 +1,16 @@
+# Procédure de test (ne sert qu'aux tests automatiques).
+machine_id: GEN-01
+tache: filtre_carburant
+titre: {fr: "Remplacer le filtre à carburant (test)", es: "Cambiar el filtro de combustible (prueba)", en: "Replace the fuel filter (test)"}
+declencheurs: ["filtre a carburant", "filtro de combustible", "fuel filter"]
+documents: ["TM 9-6115-645-24"]
+etapes:
+  - numero: 1
+    texte: {fr: "Ouvrir la porte d'accès gauche.", es: "Abrir la puerta de acceso izquierda.", en: "Open the left access door."}
+    source: "TM 9-6115-645-24, p. test"
+  - numero: 2
+    texte: {fr: "Retirer le filtre.", es: "Quitar el filtro.", en: "Remove the filter."}
+    source: "TM 9-6115-645-24, p. test"
+  - numero: 3
+    texte: {fr: "Poser le filtre neuf.", es: "Poner el filtro nuevo.", en: "Install the new filter."}
+    source: "TM 9-6115-645-24, p. test"

@@ -1,0 +1,43 @@
+# Registre des machines de démonstration et de leurs alias (FR, ES, EN).
+# Les machines sont fictives ; leurs modèles correspondent aux manuels de data/sources.csv.
+# Les alias de modèle sont partagés par toutes les machines du modèle : s'ils
+# désignent plusieurs machines, l'identification est ambiguë et le système doit demander laquelle.
+
+modeles:
+  MEP-806A:
+    type: groupe_electrogene
+    documents: [TM-9-6115-645-10, TM-9-6115-645-24]
+    alias:
+      fr: ["groupe électrogène 60 kW", "génératrice 60 kW", "génératrice", "groupe électrogène", "MEP-806A"]
+      es: ["grupo electrógeno 60 kW", "generador 60 kW", "generador", "grupo electrógeno", "planta eléctrica"]
+      en: ["60 kW generator set", "60 kW generator", "generator set", "generator", "genset", "TQG 60 kW"]
+  230LCR:
+    type: pelle_hydraulique
+    documents: [TM-5-3805-280-10]
+    alias:
+      fr: ["pelle hydraulique", "pelle mécanique", "excavatrice"]
+      es: ["excavadora hidráulica", "excavadora", "retroexcavadora"]
+      en: ["hydraulic excavator", "excavator"]
+
+machines:
+  - id: GEN-01
+    modele: MEP-806A
+    nom: "Groupe électrogène 60 kW n° 1"
+    alias:
+      fr: ["génératrice 1", "groupe électrogène 1", "génératrice no 1"]
+      es: ["generador 1", "grupo electrógeno 1"]
+      en: ["generator 1", "genset 1"]
+  - id: GEN-02
+    modele: MEP-806A
+    nom: "Groupe électrogène 60 kW n° 2"
+    alias:
+      fr: ["génératrice 2", "groupe électrogène 2", "génératrice no 2"]
+      es: ["generador 2", "grupo electrógeno 2"]
+      en: ["generator 2", "genset 2"]
+  - id: EXC-01
+    modele: 230LCR
+    nom: "Pelle hydraulique n° 1"
+    alias:
+      fr: ["pelle 1"]
+      es: ["excavadora 1"]
+      en: ["excavator 1"]

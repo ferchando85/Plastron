@@ -1,0 +1,146 @@
+# Fiche de cadenassage de démonstration (MainteLien).
+# Structure inspirée des articles 188.6 et 188.7 du RSST (Québec) et de l'annexe A
+# de OSHA 29 CFR 1910.147. Le texte du règlement n'est pas reproduit ici.
+# Les références « TM ..., p. X » renvoient à la page imprimée du manuel où figure
+# l'avertissement ou le composant. « ajout du rédacteur » : énergie ou mesure qui ne
+# vient pas du manuel. « page à vérifier » : page non confirmée à la lecture du manuel.
+machine_id: EXC-01
+version: "1.0"
+langue: fr
+statut: exemple_pedagogique
+responsable: "Rédacteur MainteLien"
+date: "2026-12-06"
+revise_par: null
+avertissement: "Exemple pédagogique rédigé pour une démonstration. Non validé par une personne qualifiée. Ne pas utiliser sur un équipement réel."
+machine:
+  nom: "Pelle hydraulique n° 1"
+  modele: "230LCR"
+  documents: ["TM 5-3805-280-10"]
+references_reglementaires:
+  - "RSST (Québec), art. 188.6 : contenu de la procédure de cadenassage"
+  - "RSST (Québec), art. 188.7 : étapes de la procédure de cadenassage"
+  - "OSHA 29 CFR 1910.147, annexe A : procédure minimale type (structure de référence)"
+sources_energie:
+  - id: E1
+    type: gravite
+    description: "Flèche, balancier, godet ou outil relevés : descente par gravité si la pression hydraulique qui les retient chute ou est relâchée."
+    emplacement: "Équipement avant (flèche, balancier, godet) et tout outil monté."
+    point_coupure: "Équipement avant abaissé à plat au sol avant l'arrêt du moteur. Si un travail exige l'équipement relevé : appui mécanique adapté (ajout du rédacteur)."
+    liberation: "Poser le godet ou l'outil au sol ; ne jamais travailler sous un équipement soutenu seulement par les vérins."
+    reference: "TM 5-3805-280-10, p. 1-17 (SUPPORT MACHINE PROPERLY) ; p. 1-11 (PARK MACHINE SAFELY)"
+  - id: E2
+    type: hydraulique_accumulee
+    description: "Huile hydraulique sous haute pression dans les vérins, les flexibles et les conduites, même moteur arrêté ; un jet sous pression peut pénétrer la peau."
+    emplacement: "Pompes, distributeur, vérins de flèche, de balancier et de godet, moteurs de translation et d'orientation, flexibles."
+    point_coupure: "Arrêt du moteur (E6) et levier de verrouillage de la commande pilote (pilot control shut-off lever) en position verrouillée."
+    liberation: "Équipement au sol (E1), moteur arrêté, relâcher la pression avant de débrancher toute conduite. La méthode de détente (manœuvre des leviers clé en position ON, moteur arrêté) est un ajout du rédacteur, page à vérifier."
+    reference: "TM 5-3805-280-10, p. 1-20 (AVOID HIGH-PRESSURE FLUIDS) ; p. 2-1 (levier de verrouillage de la commande pilote, repère M)"
+  - id: E3
+    type: hydraulique_accumulee
+    description: "Accumulateur du circuit de commande pilote : pression résiduelle pouvant permettre de déplacer l'équipement quelques instants après l'arrêt du moteur."
+    emplacement: "Circuit de commande pilote (emplacement à vérifier)."
+    point_coupure: "Sans objet : énergie à dissiper."
+    liberation: "Équipement au sol, manœuvrer les leviers jusqu'à ce qu'aucun mouvement ni aucune pression ne subsiste, puis verrouiller la commande pilote."
+    reference: "ajout du rédacteur (accumulateur non trouvé dans les pages lues du TM 5-3805-280-10, page à vérifier)"
+  - id: E4
+    type: thermique_pression
+    description: "Réservoir, circuit et composants hydrauliques chauds et pouvant être sous pression à la température de fonctionnement."
+    emplacement: "Réservoir hydraulique et son bouchon, circuit hydraulique."
+    point_coupure: "Sans objet (énergie dissipée par refroidissement et mise à l'air)."
+    liberation: "Laisser refroidir ; relâcher la pression du réservoir en desserrant lentement le bouchon avant d'ouvrir le circuit."
+    reference: "TM 5-3805-280-10, p. 1-25 (prévention des brûlures, circuit hydraulique chaud et sous pression)"
+  - id: E5
+    type: electrique_cc_accumulee
+    description: "Batteries et circuit électrique 24 V CC ; gaz explosif dégagé par les batteries."
+    emplacement: "Compartiment des batteries de la pelle (emplacement à vérifier)."
+    point_coupure: "Câble de masse (−) des batteries ; sectionneur de batterie s'il existe (page à vérifier)."
+    liberation: "Débrancher la borne négative en premier et la rebrancher en dernier ; isoler la borne avec un capuchon isolant."
+    reference: "TM 5-3805-280-10, p. 1-18 (PRACTICE SAFE MAINTENANCE, câble de masse) ; p. 1-20 (PREVENT BATTERY EXPLOSIONS) ; p. 1-22 (ordre de débranchement des bornes)"
+  - id: E6
+    type: mecanique_mouvement
+    description: "Moteur, ventilateur et courroies en rotation ; translation de la machine ; orientation de la tourelle avec risque d'écrasement ; démarrage intempestif par le commutateur à clé."
+    emplacement: "Compartiment moteur ; zone de rotation de la tourelle ; chenilles ; commutateur à clé et levier de verrouillage au poste de l'opérateur."
+    point_coupure: "Commutateur à clé en position OFF, clé retirée et placée sous cadenas ; levier de verrouillage de la commande pilote en position verrouillée."
+    liberation: "Attendre l'arrêt complet du moteur ; sur une pente, caler les chenilles."
+    reference: "TM 5-3805-280-10, p. 1-5 (immobilisation, calage des chenilles) ; p. 1-7 et 1-8 (zone de manœuvre) ; p. 1-11 (PARK MACHINE SAFELY) ; p. 1-16 (STAY CLEAR OF MOVING PARTS) ; p. 2-14 (commutateur à clé)"
+  - id: E7
+    type: carburant
+    description: "Carburant inflammable dans le réservoir et les conduites."
+    emplacement: "Réservoir de carburant et circuit d'alimentation du moteur."
+    point_coupure: "Moteur arrêté ; robinet d'arrêt de carburant s'il existe (page à vérifier)."
+    liberation: "Récupérer le carburant des conduites ouvertes ; aucune flamme ni étincelle à proximité."
+    reference: "TM 5-3805-280-10, p. 1-12 (HANDLE FLUIDS SAFELY—AVOID FIRES)"
+  - id: E8
+    type: thermique_pression
+    description: "Liquide de refroidissement chaud sous pression : projection brûlante si le bouchon est retiré à chaud."
+    emplacement: "Radiateur et circuit de refroidissement du moteur."
+    point_coupure: "Sans objet (énergie dissipée par refroidissement)."
+    liberation: "Laisser refroidir ; retirer le bouchon lentement, au premier cran, pour relâcher la pression."
+    reference: "TM 5-3805-280-10, p. 1-17 (SERVICE COOLING SYSTEM SAFELY)"
+  - id: E9
+    type: pneumatique
+    description: "Air comprimé du compresseur d'air de la machine et du réservoir d'air, si l'équipement en est muni."
+    emplacement: "Compresseur d'air et réservoir d'air (emplacement à vérifier)."
+    point_coupure: "Arrêt du moteur ; robinet d'isolement du réservoir s'il existe."
+    liberation: "Purger le réservoir d'air jusqu'à pression nulle au manomètre."
+    reference: "TM 5-3805-280-10, chapitre « Maintenance—Air Compressor » (page à vérifier)"
+materiel:
+  - "1 cadenas personnel par travailleur, à clé unique"
+  - "1 moraillon ou pince multicadenas"
+  - "1 étiquette de cadenassage par cadenas (nom, date, raison)"
+  - "1 boîte de cadenassage pour la clé de contact"
+  - "1 capuchon isolant pour la borne négative des batteries"
+  - "2 cales pour les chenilles si la machine est sur une pente"
+  - "1 appui mécanique adapté si un travail exige l'équipement avant relevé"
+  - "1 contenant de récupération pour l'huile hydraulique et le carburant"
+epi_et_protections:
+  - "Lunettes de sécurité ou écran facial pour ouvrir un circuit hydraulique ou de refroidissement"
+  - "Gants contre la chaleur et gants résistants aux produits chimiques"
+  - "Ne jamais chercher une fuite hydraulique à la main : utiliser un morceau de carton ou de bois"
+  - "Périmètre balisé autour de la zone d'orientation de la tourelle"
+etapes:
+  - numero: 1
+    intitule: "Arrêter et immobiliser complètement la machine"
+    actions:
+      - "Stationner sur une surface plane et dégagée ; caler les chenilles si la surface est en pente (E6)."
+      - "Abaisser le godet ou l'outil à plat au sol (E1)."
+      - "Laisser tourner le moteur au ralenti environ deux minutes, puis placer le commutateur à clé en position OFF et retirer la clé (E6)."
+      - "Placer le levier de verrouillage de la commande pilote en position verrouillée (E2)."
+  - numero: 2
+    intitule: "Éliminer ou contrôler les énergies résiduelles ou accumulées"
+    actions:
+      - "Relâcher la pression hydraulique résiduelle, y compris celle de l'accumulateur pilote, équipement au sol (E2, E3)."
+      - "Laisser refroidir l'huile hydraulique, puis desserrer lentement le bouchon du réservoir hydraulique (E4)."
+      - "Laisser refroidir le moteur avant d'ouvrir le circuit de refroidissement (E8)."
+      - "Purger le réservoir d'air s'il y en a un (E9)."
+      - "Débrancher la borne négative des batteries en premier et l'isoler (E5)."
+  - numero: 3
+    intitule: "Cadenasser les points de coupure"
+    actions:
+      - "Placer la clé de contact dans la boîte de cadenassage ; chaque travailleur y pose son cadenas personnel et son étiquette."
+      - "Poser un moraillon, les cadenas personnels et les étiquettes sur l'extrémité isolée du câble négatif des batteries ou sur le sectionneur de batterie s'il existe."
+      - "Apposer une étiquette sur le levier de verrouillage de la commande pilote."
+  - numero: 4
+    intitule: "Vérifier le cadenassage"
+    actions:
+      - "Effectuer toutes les vérifications de la section « verification » avant de commencer le travail."
+  - numero: 5
+    intitule: "Décadenasser et remettre en service"
+    actions:
+      - "Suivre la section « remise_en_service »."
+verification:
+  - "Tenter de démarrer le moteur depuis le poste de l'opérateur avec un circuit de démarrage neutralisé : aucun lancement. Remettre ensuite les commandes en position d'arrêt."
+  - "Manœuvrer les leviers de commande : aucun mouvement de la flèche, du balancier, du godet ni de la tourelle."
+  - "Godet ou outil posé à plat au sol ; aucun vérin ne retient une charge."
+  - "Manomètre du circuit visé à zéro, si un point de mesure est disponible."
+  - "Bouchon du réservoir hydraulique et bouchon du radiateur froids au toucher protégé."
+remise_en_service:
+  - "Retirer les outils, les cales et les appuis ; remettre en place les protecteurs."
+  - "Refermer les circuits ouverts et vérifier les niveaux d'huile hydraulique et de liquide de refroidissement."
+  - "S'assurer que personne ne se trouve dans la zone de manœuvre ni dans la zone d'orientation de la tourelle."
+  - "Chaque travailleur retire son propre cadenas et son étiquette."
+  - "Rebrancher la borne négative des batteries en dernier."
+  - "Démarrer depuis le poste de l'opérateur selon le TM 5-3805-280-10, levier de verrouillage en position verrouillée, puis le déverrouiller une fois installé."
+releve_quart:
+  - "Le travailleur du quart entrant pose son cadenas avant que le travailleur du quart sortant retire le sien."
+  - "Les deux travailleurs vérifient ensemble l'état du cadenassage et le consignent au registre."

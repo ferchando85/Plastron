@@ -1,7 +1,11 @@
 {
   "projet": "MainteLien",
-  "commit": "333300c",
+  "commit": "5be62d3",
   "fichiers": {
+    "data/fiches/EXC-01.fr.yaml": "f2abb5ffc24630029acc44d205b4a0c0108ba5dc1f90d0782155c04ad0dd9ba5",
+    "data/fiches/GEN-01.fr.yaml": "b2ea0e743717702c0bfcb00d308abbd79f3b805e23fa55acb37e81cc915c1e08",
+    "data/fiches/GEN-02.fr.yaml": "5e3f24f7c0ae6ff8b649e881393501ce15c692d4e0132c20858f38d7269db890",
+    "data/machines.yaml": "cdc6ccdc531322044700cc8155286ae04e947ffe4d25773fa813069ce985e2f7",
     "maintelien/__init__.py": "8ecc9e2f6dc54d0b8b0874029c846a938f8ca388a8792b0092644d7ea4c1768b",
     "maintelien/api.py": "7dbed4c1cac436aff4fde7737c4f63251437efa29c81c4fb1f08ada405074fd2",
     "maintelien/assemble.py": "4d383f6a3cb5fcb4840e0bcb586954a0e669b2cbf8b14937790383af7704bb77",

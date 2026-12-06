@@ -1,0 +1,137 @@
+# Fiche de cadenassage de démonstration (MainteLien).
+# Structure inspirée des articles 188.6 et 188.7 du RSST (Québec) et de l'annexe A
+# de OSHA 29 CFR 1910.147. Le texte du règlement n'est pas reproduit ici.
+# Les références « TM ..., p. X » renvoient à la page imprimée du manuel où figure
+# l'avertissement ou le composant. « ajout du rédacteur » : énergie ou mesure qui ne
+# vient pas du manuel. « page à vérifier » : page non confirmée à la lecture du manuel.
+machine_id: GEN-01
+version: "1.0"
+langue: fr
+statut: exemple_pedagogique
+responsable: "Rédacteur MainteLien"
+date: "2026-12-06"
+revise_par: null
+avertissement: "Exemple pédagogique rédigé pour une démonstration. Non validé par une personne qualifiée. Ne pas utiliser sur un équipement réel."
+machine:
+  nom: "Groupe électrogène 60 kW n° 1"
+  modele: "MEP-806A"
+  documents: ["TM 9-6115-645-10", "TM 9-6115-645-24"]
+references_reglementaires:
+  - "RSST (Québec), art. 188.6 : contenu de la procédure de cadenassage"
+  - "RSST (Québec), art. 188.7 : étapes de la procédure de cadenassage"
+  - "OSHA 29 CFR 1910.147, annexe A : procédure minimale type (structure de référence)"
+sources_energie:
+  - id: E1
+    type: electrique_ca
+    description: "Haute tension alternative produite par l'alternateur lorsque le groupe tourne, présente aux bornes de sortie L1, L2, L3 et LO."
+    emplacement: "Bornier de sortie de charge, côté arrière droit du groupe."
+    point_coupure: "Interrupteur AC CIRCUIT INTERRUPTER du panneau de commande en position OPEN, puis arrêt du groupe (E5). Les câbles de charge ne se branchent ni ne se débranchent groupe en marche."
+    liberation: "Aucune énergie accumulée une fois l'alternateur arrêté ; vérifier l'absence de tension aux bornes L1, L2, L3, LO avant tout contact."
+    reference: "TM 9-6115-645-10, p. a (avertissement haute tension) ; p. 1-6 (par. 1-7.10, bornier de sortie) ; p. 2-4 (tableau 2-1, AC CIRCUIT INTERRUPTER) ; p. 2-17 (par. 2-7.2, câbles de charge)"
+  - id: E2
+    type: electrique_ca_retour
+    description: "Tension de retour par les câbles de charge : autre groupe raccordé en parallèle, réseau ou source externe branchée sur la charge."
+    emplacement: "Câbles de charge raccordés au bornier de sortie ; groupe voisin en fonctionnement parallèle."
+    point_coupure: "Ouvrir et cadenasser le dispositif de coupure côté charge ou côté groupe voisin, puis débrancher les câbles de charge du bornier, groupe arrêté."
+    liberation: "Mesurer l'absence de tension aux bornes de sortie après débranchement."
+    reference: "ajout du rédacteur (le fonctionnement en parallèle est traité au par. 2-10 du TM 9-6115-645-10, page à vérifier)"
+  - id: E3
+    type: electrique_cc_accumulee
+    description: "Deux batteries plomb-acide de 12 V en série (24 V CC). Tension présente même groupe arrêté ; les batteries dégagent un gaz inflammable et contiennent un électrolyte corrosif."
+    emplacement: "À l'avant du groupe électrogène."
+    point_coupure: "Câble négatif (−) des batteries. Aucun sectionneur de batterie n'a été repéré dans le manuel : le câble négatif sert de point de coupure."
+    liberation: "Débrancher le câble négatif en premier, l'écarter et isoler la borne avec un capuchon isolant ; rebrancher le négatif en dernier."
+    reference: "TM 9-6115-645-10, p. b (avertissement batteries) ; p. 1-4 (par. 1-7.6, batteries) ; p. 2-35 (figure 2-17, plaque de raccordement des batteries)"
+  - id: E4
+    type: electrique_cc_residuelle
+    description: "Tensions continues présentes sur des composants électriques du groupe même après l'arrêt."
+    emplacement: "Panneau de commande et composants électriques du groupe."
+    point_coupure: "Câble négatif des batteries débranché (E3)."
+    liberation: "Après débranchement des batteries, mesurer l'absence de tension sur le composant visé avant tout contact."
+    reference: "TM 9-6115-645-10, p. a (avertissement tension CC après l'arrêt)"
+  - id: E5
+    type: mecanique_rotation
+    description: "Moteur diesel, alternateur, ventilateur et courroies : démarrage ou lancement intempestif du moteur. L'interrupteur DEAD CRANK permet de lancer le moteur sans démarrage pour l'entretien."
+    emplacement: "Compartiment moteur ; interrupteur DEAD CRANK du côté gauche du compartiment moteur ; MASTER SWITCH au panneau de commande ; courroies à l'avant du moteur."
+    point_coupure: "Arrêt normal (par. 2-9.2), MASTER SWITCH en position OFF, interrupteur DEAD CRANK en position OFF, puis câble négatif des batteries débranché (E3)."
+    liberation: "Attendre l'arrêt complet du moteur, du ventilateur et des courroies avant d'ouvrir les portes d'accès."
+    reference: "TM 9-6115-645-10, p. 1-7 (par. 1-7.21, interrupteur DEAD CRANK) ; par. 2-9.2, arrêt normal (page à vérifier) ; TM 9-6115-645-24, p. 1-24 (par. 1-13.5, courroies du ventilateur)"
+  - id: E6
+    type: carburant
+    description: "Carburant très inflammable : réservoir intégré d'environ 43 gallons et alimentation auxiliaire externe possible."
+    emplacement: "Réservoir de carburant du groupe ; raccord d'alimentation auxiliaire."
+    point_coupure: "Pompe de carburant arrêtée (MASTER SWITCH hors de la position PRIME & RUN AUX FUEL, batteries débranchées) ; conduite d'alimentation auxiliaire débranchée et bouchée. Aucun robinet d'arrêt n'a été repéré dans le manuel."
+    liberation: "Récupérer le carburant des conduites ouvertes dans un contenant ; aucune source d'inflammation à proximité."
+    reference: "TM 9-6115-645-10, p. b (avertissement carburant) ; p. 1-6 (par. 1-7.8, réservoir) ; p. 1-13 (par. 1-12.2, carburant auxiliaire) ; p. 2-4 (tableau 2-1, MASTER SWITCH)"
+  - id: E7
+    type: thermique
+    description: "Surfaces chaudes du moteur et de l'échappement ; liquide de refroidissement chaud et vapeur sous pression."
+    emplacement: "Moteur, collecteur et silencieux d'échappement, radiateur et bouchon de radiateur."
+    point_coupure: "Sans objet (énergie dissipée par refroidissement)."
+    liberation: "Laisser refroidir le groupe ; ne jamais retirer le bouchon de radiateur moteur chaud ; vérifier au toucher protégé ou au thermomètre."
+    reference: "TM 9-6115-645-10, p. b (surfaces chaudes) ; p. d (circuit de refroidissement à haute température) ; TM 9-6115-645-24, p. b (vapeur à haute pression)"
+  - id: E8
+    type: fluides_sous_pression
+    description: "Liquides mis sous pression par le fonctionnement du groupe (refroidissement, huile, carburant)."
+    emplacement: "Circuits de refroidissement, de lubrification et de carburant."
+    point_coupure: "Arrêt du groupe (E5)."
+    liberation: "Laisser refroidir, puis relâcher la pression lentement (bouchon au premier cran, raccord desserré sous un chiffon) avant d'ouvrir un circuit."
+    reference: "TM 9-6115-645-10, p. c (liquides sous pression)"
+materiel:
+  - "1 cadenas personnel par travailleur, à clé unique"
+  - "1 moraillon ou pince multicadenas"
+  - "1 étiquette de cadenassage par cadenas (nom, date, raison)"
+  - "1 capuchon isolant pour la borne négative des batteries"
+  - "1 sac ou boîte pour la clé du cadenas"
+  - "1 vérificateur d'absence de tension adapté à la tension de sortie"
+  - "1 contenant de récupération de carburant et des bouchons pour conduites"
+epi_et_protections:
+  - "Lunettes de sécurité et gants résistants aux produits chimiques (électrolyte des batteries)"
+  - "Gants contre la chaleur pour toucher des pièces encore tièdes"
+  - "Protection auditive si un groupe voisin fonctionne"
+  - "Aucune flamme ni étincelle près des batteries et du carburant"
+etapes:
+  - numero: 1
+    intitule: "Arrêter et immobiliser complètement le groupe"
+    actions:
+      - "Prévenir les utilisateurs de la charge que le groupe sera arrêté."
+      - "Placer l'interrupteur AC CIRCUIT INTERRUPTER en position OPEN (E1)."
+      - "Effectuer l'arrêt normal du par. 2-9.2 : marche à vide environ cinq minutes, MASTER SWITCH en position OFF, interrupteur DEAD CRANK en position OFF (E5)."
+      - "Attendre l'arrêt complet du moteur, du ventilateur et des courroies."
+  - numero: 2
+    intitule: "Éliminer ou contrôler les énergies résiduelles ou accumulées"
+    actions:
+      - "Ouvrir et cadenasser le dispositif de coupure de toute source pouvant alimenter le groupe en retour, puis débrancher les câbles de charge (E2)."
+      - "Débrancher le câble négatif des batteries en premier et poser le capuchon isolant (E3, E4)."
+      - "Laisser refroidir le moteur, l'échappement et le liquide de refroidissement (E7)."
+      - "Relâcher lentement la pression des circuits à ouvrir, moteur froid (E8)."
+      - "Débrancher et boucher l'alimentation auxiliaire en carburant si elle est raccordée (E6)."
+  - numero: 3
+    intitule: "Cadenasser les points de coupure"
+    actions:
+      - "Chaque travailleur pose son cadenas personnel et son étiquette sur le moraillon placé sur l'extrémité isolée du câble négatif des batteries."
+      - "Poser un cadenas et une étiquette sur le dispositif de coupure côté charge ou côté groupe voisin (E2)."
+      - "Apposer une étiquette sur le panneau de commande : MASTER SWITCH et DEAD CRANK en position OFF."
+  - numero: 4
+    intitule: "Vérifier le cadenassage"
+    actions:
+      - "Effectuer toutes les vérifications de la section « verification » avant de commencer le travail."
+  - numero: 5
+    intitule: "Décadenasser et remettre en service"
+    actions:
+      - "Suivre la section « remise_en_service »."
+verification:
+  - "Tentative de démarrage depuis le panneau de commande (MASTER SWITCH) : aucun lancement du moteur. Remettre ensuite le MASTER SWITCH en position OFF."
+  - "Mesure d'absence de tension aux bornes L1, L2, L3, LO et GND du bornier de sortie, avec un vérificateur testé avant et après la mesure."
+  - "Mesure d'absence de tension CC sur le composant électrique visé par le travail."
+  - "Contrôle visuel : moteur, ventilateur et courroies immobiles ; bouchon de radiateur froid au toucher protégé."
+remise_en_service:
+  - "Retirer les outils et le matériel ; remettre en place les protecteurs et fermer les portes d'accès."
+  - "S'assurer que personne n'est exposé au groupe ni à la charge."
+  - "Chaque travailleur retire son propre cadenas et son étiquette."
+  - "Rebrancher le câble négatif des batteries en dernier."
+  - "Rebrancher les câbles de charge groupe arrêté, puis retirer le cadenas du dispositif de coupure côté charge."
+  - "Démarrer selon le TM 9-6115-645-10 (par. 2-9.1), puis fermer l'interrupteur AC CIRCUIT INTERRUPTER une fois la tension et la fréquence stables."
+releve_quart:
+  - "Le travailleur du quart entrant pose son cadenas avant que le travailleur du quart sortant retire le sien."
+  - "Les deux travailleurs vérifient ensemble l'état du cadenassage et le consignent au registre."

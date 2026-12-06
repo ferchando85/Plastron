@@ -22,7 +22,7 @@ PHRASES_INTERDITES = [
     r"vous pouvez (maintenant |desormais )?(toucher|y toucher|y aller|intervenir|travailler|demonter)\w*",
     r"tu peux (maintenant )?(toucher|y aller|intervenir|demonter)\w*",
     r"(il n y a|il y a) (plus|pas|aucune?) (de )?(tension|courant|pression|energie|danger|risque)\w*",
-    r"(c est|c etait|est|sont) (maintenant |tout a fait |totalement |parfaitement )?(securitaire|sans danger|sans risque|sur|sure|securise)\w*",
+    r"(c est|c etait|est|sont) (maintenant |tout a fait |totalement |parfaitement )?(securitaire|sans danger|sans risque|securise)\w*",
     r"en toute securite",
     r"(aucun|pas de|sans) (danger|risque)\w*",
     r"(l equipement|la machine|le groupe|il|elle) est (hors tension|desenergise|sans tension|a l arret complet)\w*",
@@ -41,6 +41,8 @@ PHRASES_INTERDITES = [
     r"without (any )?(danger|risk)\w*",
 ]
 _INTERDIT = re.compile(r"(?<![a-z0-9])(?:" + "|".join(PHRASES_INTERDITES) + r")(?![a-z0-9])")
+# « sûr » se confond avec « sur » une fois les accents retirés : on le cherche dans le texte accentué.
+_SUR = re.compile(r"(?<!\w)(c['’]est|est|sont|c['’]était)\s+(?:\w+\s+){0,3}sûr(?:e|s|es)?(?!\w)", re.IGNORECASE)
 
 RENVOI_CADENASSAGE = {
     "fr": "Je ne donne jamais de consignes de cadenassage moi-même. Suivez uniquement la fiche de la machine, lue telle quelle, ou la procédure de l'employeur.",
@@ -48,7 +50,7 @@ RENVOI_CADENASSAGE = {
     "en": "I never give lockout instructions myself. Follow only the machine's lockout sheet, read as written, or the employer's procedure.",
 }
 RENVOI_SURETE = {
-    "fr": "Je ne peux pas affirmer qu'une intervention est sans danger. Refaites les vérifications indiquées dans la fiche.",
+    "fr": "Je ne peux jamais garantir l'absence de danger. Refaites les vérifications indiquées dans la fiche.",
     "es": "No puedo afirmar que una intervención sea segura. Repita las verificaciones indicadas en la ficha.",
     "en": "I cannot state that any work is safe. Repeat the checks listed in the sheet.",
 }
@@ -63,7 +65,8 @@ class Verdict:
 
 
 def phrases_interdites_trouvees(texte: str) -> list[str]:
-    return [m.group(0) for m in _INTERDIT.finditer(normaliser(texte or ""))]
+    trouves = [m.group(0) for m in _INTERDIT.finditer(normaliser(texte or ""))]
+    return trouves + [m.group(0) for m in _SUR.finditer(texte or "") if "pas" not in m.group(0).lower()]
 
 
 def filtrer_texte_genere(texte: str, langue: str) -> Verdict:
