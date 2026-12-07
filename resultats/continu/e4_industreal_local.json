@@ -1,0 +1,499 @@
+{
+ "methode": "zéro exemple : qwen3-vl:2b-instruct (Ollama, Q4, Mac local), une image par seconde, étape attendue suivante seulement, 3 « oui » consécutifs pour valider, 3 étapes attendues interrogées par image",
+ "split": "test (archives test_p*.zip lues à distance)",
+ "n_enregistrements": 8,
+ "tous": {
+  "pos": 0.111,
+  "f1": 0.264,
+  "delai_s": 113.325
+ },
+ "avec_erreurs": {
+  "pos": 0.13,
+  "f1": 0.277,
+  "delai_s": 104.96
+ },
+ "systeme": {
+  "system_TPs": 12,
+  "system_FPs": 42,
+  "system_FNs": 22
+ },
+ "latence_vlm_s": {
+  "p50": 0.351,
+  "p95": 5.853,
+  "n": 5374
+ },
+ "par_enregistrement": [
+  {
+   "enregistrement": "03_assy_0_1",
+   "archive": "test_p1.zip",
+   "images_analysees": 231,
+   "etapes_gt": 9,
+   "etapes_predites": 9,
+   "pos": 0.0,
+   "f1": 0.3636360661159459,
+   "contient_erreurs": false,
+   "duree_s": 2043.2,
+   "delai_moyen_s": 171.6
+  },
+  {
+   "enregistrement": "03_assy_1_3",
+   "archive": "test_p1.zip",
+   "images_analysees": 263,
+   "etapes_gt": 10,
+   "etapes_predites": 8,
+   "pos": 0.19999999999999996,
+   "f1": 0.3076918343202549,
+   "contient_erreurs": true,
+   "duree_s": 1698.8,
+   "delai_moyen_s": 96.0
+  },
+  {
+   "enregistrement": "03_main_0_1",
+   "archive": "test_p1.zip",
+   "images_analysees": 135,
+   "etapes_gt": 8,
+   "etapes_predites": 1,
+   "pos": 0.125,
+   "f1": 0.0,
+   "contient_erreurs": false,
+   "duree_s": 481.6,
+   "delai_moyen_s": 10.0
+  },
+  {
+   "enregistrement": "08_assy_0_1",
+   "archive": "test_p1.zip",
+   "images_analysees": 528,
+   "etapes_gt": 10,
+   "etapes_predites": 8,
+   "pos": 0.09999999999999998,
+   "f1": 0.1666662222234074,
+   "contient_erreurs": true,
+   "duree_s": 1892.1,
+   "delai_moyen_s": 193.5
+  },
+  {
+   "enregistrement": "08_assy_2_4",
+   "archive": "test_p1.zip",
+   "images_analysees": 345,
+   "etapes_gt": 8,
+   "etapes_predites": 8,
+   "pos": 0.25,
+   "f1": 0.3636359669425815,
+   "contient_erreurs": true,
+   "duree_s": 1179.6,
+   "delai_moyen_s": 73.1
+  },
+  {
+   "enregistrement": "08_main_0_1",
+   "archive": "test_p1.zip",
+   "images_analysees": 260,
+   "etapes_gt": 10,
+   "etapes_predites": 2,
+   "pos": 0.09999999999999998,
+   "f1": 0.1818178842980075,
+   "contient_erreurs": true,
+   "duree_s": 960.4,
+   "delai_moyen_s": 28.3
+  },
+  {
+   "enregistrement": "09_assy_0_1",
+   "archive": "test_p1.zip",
+   "images_analysees": 339,
+   "etapes_gt": 9,
+   "etapes_predites": 9,
+   "pos": 0.11111111111111116,
+   "f1": 0.3636360661159459,
+   "contient_erreurs": false,
+   "duree_s": 1931.2,
+   "delai_moyen_s": 200.2
+  },
+  {
+   "enregistrement": "09_assy_3_1",
+   "archive": "test_p1.zip",
+   "images_analysees": 218,
+   "etapes_gt": 8,
+   "etapes_predites": 9,
+   "pos": 0.0,
+   "f1": 0.3636360661159459,
+   "contient_erreurs": true,
+   "duree_s": 1596.5,
+   "delai_moyen_s": 133.9
+  }
+ ],
+ "reference_article": {
+  "B1": {
+   "pos": 0.57,
+   "f1": 0.779,
+   "delai_s": 14.9
+  },
+  "B2": {
+   "pos": 0.731,
+   "f1": 0.86,
+   "delai_s": 22.3
+  },
+  "B3": {
+   "pos": 0.797,
+   "f1": 0.883,
+   "delai_s": 22.4
+  }
+ },
+ "sans_erreurs": {
+  "pos": 0.079,
+  "f1": 0.242,
+  "delai_s": 127.267
+ },
+ "nature": "mesure E4 faite sur le Mac mini M4 Pro (Ollama, GPU intégré, Metal) et non sur Kaggle : le noyau Kaggle est resté plus de 5 h en file d'attente GPU. Sous-ensemble : les 8 premiers enregistrements de test_p1.zip (split de test d'IndustReal), une image par seconde. Métriques par enregistrement calculées avec psr_utils.py des auteurs, puis moyennées. Le délai de psr_utils est en images (10 images/s) : converti en secondes ici ; quand aucune étape n'est trouvée, psr_utils impose 100 images (10 s).",
+ "correction": "le noyau rapportait le délai en images sous le nom delai_s ; corrigé dans ce fichier et dans noyau.py",
+ "date": "2026-12-06",
+ "e8_images_industreal": {
+  "image": "640 × 360, JPEG qualité 70, images IndustReal réencodées",
+  "n_images": 2316,
+  "octets_moyen": 17498,
+  "octets_p95": 21373,
+  "kbit_s_a_1_img_s": 140.0,
+  "kbit_s_a_0_5_img_s": 70.0,
+  "octets_transferes_depuis_4tu": 2383221337
+ },
+ "predictions": {
+  "03_assy_0_1": [
+   {
+    "frame": 30,
+    "id": 6,
+    "description": "Install front chassis pin",
+    "conf": 1
+   },
+   {
+    "frame": 200,
+    "id": 3,
+    "description": "Install front chassis",
+    "conf": 1
+   },
+   {
+    "frame": 220,
+    "id": 15,
+    "description": "Install front rear chassis pin",
+    "conf": 1
+   },
+   {
+    "frame": 380,
+    "id": 21,
+    "description": "Install front bracket",
+    "conf": 1
+   },
+   {
+    "frame": 410,
+    "id": 24,
+    "description": "Install front bracket screw",
+    "conf": 1
+   },
+   {
+    "frame": 1420,
+    "id": 27,
+    "description": "Install front wheel assy",
+    "conf": 1
+   },
+   {
+    "frame": 1450,
+    "id": 30,
+    "description": "Install rear wheel assy",
+    "conf": 1
+   },
+   {
+    "frame": 2290,
+    "id": 9,
+    "description": "Install rear chassis",
+    "conf": 1
+   },
+   {
+    "frame": 2290,
+    "id": 18,
+    "description": "Install rear rear chassis pin",
+    "conf": 1
+   }
+  ],
+  "03_assy_1_3": [
+   {
+    "frame": 20,
+    "id": 3,
+    "description": "Install front chassis",
+    "conf": 1
+   },
+   {
+    "frame": 20,
+    "id": 6,
+    "description": "Install front chassis pin",
+    "conf": 1
+   },
+   {
+    "frame": 430,
+    "id": 15,
+    "description": "Install front rear chassis pin",
+    "conf": 1
+   },
+   {
+    "frame": 460,
+    "id": 21,
+    "description": "Install front bracket",
+    "conf": 1
+   },
+   {
+    "frame": 490,
+    "id": 24,
+    "description": "Install front bracket screw",
+    "conf": 1
+   },
+   {
+    "frame": 1080,
+    "id": 27,
+    "description": "Install front wheel assy",
+    "conf": 1
+   },
+   {
+    "frame": 1270,
+    "id": 30,
+    "description": "Install rear wheel assy",
+    "conf": 1
+   },
+   {
+    "frame": 2130,
+    "id": 9,
+    "description": "Install rear chassis",
+    "conf": 1
+   }
+  ],
+  "03_main_0_1": [
+   {
+    "frame": 720,
+    "id": 15,
+    "description": "Install front rear chassis pin",
+    "conf": 1
+   }
+  ],
+  "08_assy_0_1": [
+   {
+    "frame": 40,
+    "id": 6,
+    "description": "Install front chassis pin",
+    "conf": 1
+   },
+   {
+    "frame": 50,
+    "id": 3,
+    "description": "Install front chassis",
+    "conf": 1
+   },
+   {
+    "frame": 1080,
+    "id": 15,
+    "description": "Install front rear chassis pin",
+    "conf": 1
+   },
+   {
+    "frame": 1110,
+    "id": 21,
+    "description": "Install front bracket",
+    "conf": 1
+   },
+   {
+    "frame": 1160,
+    "id": 24,
+    "description": "Install front bracket screw",
+    "conf": 1
+   },
+   {
+    "frame": 1960,
+    "id": 27,
+    "description": "Install front wheel assy",
+    "conf": 1
+   },
+   {
+    "frame": 2540,
+    "id": 9,
+    "description": "Install rear chassis",
+    "conf": 1
+   },
+   {
+    "frame": 2540,
+    "id": 30,
+    "description": "Install rear wheel assy",
+    "conf": 1
+   }
+  ],
+  "08_assy_2_4": [
+   {
+    "frame": 20,
+    "id": 3,
+    "description": "Install front chassis",
+    "conf": 1
+   },
+   {
+    "frame": 20,
+    "id": 6,
+    "description": "Install front chassis pin",
+    "conf": 1
+   },
+   {
+    "frame": 690,
+    "id": 15,
+    "description": "Install front rear chassis pin",
+    "conf": 1
+   },
+   {
+    "frame": 720,
+    "id": 21,
+    "description": "Install front bracket",
+    "conf": 1
+   },
+   {
+    "frame": 780,
+    "id": 24,
+    "description": "Install front bracket screw",
+    "conf": 1
+   },
+   {
+    "frame": 920,
+    "id": 27,
+    "description": "Install front wheel assy",
+    "conf": 1
+   },
+   {
+    "frame": 1030,
+    "id": 30,
+    "description": "Install rear wheel assy",
+    "conf": 1
+   },
+   {
+    "frame": 2110,
+    "id": 9,
+    "description": "Install rear chassis",
+    "conf": 1
+   }
+  ],
+  "08_main_0_1": [
+   {
+    "frame": 40,
+    "id": 15,
+    "description": "Install front rear chassis pin",
+    "conf": 1
+   },
+   {
+    "frame": 440,
+    "id": 11,
+    "description": "Remove rear chassis",
+    "conf": 1
+   }
+  ],
+  "09_assy_0_1": [
+   {
+    "frame": 20,
+    "id": 3,
+    "description": "Install front chassis",
+    "conf": 1
+   },
+   {
+    "frame": 20,
+    "id": 6,
+    "description": "Install front chassis pin",
+    "conf": 1
+   },
+   {
+    "frame": 60,
+    "id": 15,
+    "description": "Install front rear chassis pin",
+    "conf": 1
+   },
+   {
+    "frame": 100,
+    "id": 21,
+    "description": "Install front bracket",
+    "conf": 1
+   },
+   {
+    "frame": 130,
+    "id": 24,
+    "description": "Install front bracket screw",
+    "conf": 1
+   },
+   {
+    "frame": 360,
+    "id": 27,
+    "description": "Install front wheel assy",
+    "conf": 1
+   },
+   {
+    "frame": 1690,
+    "id": 30,
+    "description": "Install rear wheel assy",
+    "conf": 1
+   },
+   {
+    "frame": 2120,
+    "id": 9,
+    "description": "Install rear chassis",
+    "conf": 1
+   },
+   {
+    "frame": 3370,
+    "id": 18,
+    "description": "Install rear rear chassis pin",
+    "conf": 1
+   }
+  ],
+  "09_assy_3_1": [
+   {
+    "frame": 20,
+    "id": 6,
+    "description": "Install front chassis pin",
+    "conf": 1
+   },
+   {
+    "frame": 70,
+    "id": 3,
+    "description": "Install front chassis",
+    "conf": 1
+   },
+   {
+    "frame": 200,
+    "id": 15,
+    "description": "Install front rear chassis pin",
+    "conf": 1
+   },
+   {
+    "frame": 230,
+    "id": 21,
+    "description": "Install front bracket",
+    "conf": 1
+   },
+   {
+    "frame": 260,
+    "id": 24,
+    "description": "Install front bracket screw",
+    "conf": 1
+   },
+   {
+    "frame": 1400,
+    "id": 27,
+    "description": "Install front wheel assy",
+    "conf": 1
+   },
+   {
+    "frame": 1570,
+    "id": 30,
+    "description": "Install rear wheel assy",
+    "conf": 1
+   },
+   {
+    "frame": 1820,
+    "id": 18,
+    "description": "Install rear rear chassis pin",
+    "conf": 1
+   },
+   {
+    "frame": 2160,
+    "id": 9,
+    "description": "Install rear chassis",
+    "conf": 1
+   }
+  ]
+ }
+}

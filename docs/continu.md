@@ -32,8 +32,9 @@ Conséquence directe : sur ce Mac, le VLM ne suit pas une image par seconde ; un
 analysée, les autres sont ignorées (le serveur ne garde que la plus récente). Aucune mesure n'a été faite en 4G ;
 le débit ci-dessus est calculé à partir de la taille des images, pas mesuré sur un réseau cellulaire.
 
-Sur ces 60 images, le VLM a répondu « non » 60 fois : aucune proposition d'avancer. Cela ne dit pas encore si
-c'est de la prudence ou de l'aveuglement ; c'est ce que mesure E4.
+Sur ces 60 images, le VLM a répondu « non » 60 fois : aucune proposition d'avancer. Avec la question en anglais du
+noyau E4 (ci-dessous), le même modèle fait l'erreur inverse : il dit « oui » trop tôt. Le comportement dépend donc
+fortement de la formulation, et aucune des deux n'est satisfaisante.
 
 ## E4 : reconnaissance des étapes sur IndustReal
 
@@ -47,9 +48,29 @@ les auteurs d'IndustReal, pour comparer aux lignes de base de l'article :
 | B1 | 0,570 | 0,779 | 14,9 s |
 | B2 | 0,731 | 0,860 | 22,3 s |
 | B3 | 0,797 | 0,883 | 22,4 s |
-| Plastron (zéro exemple) | voir `resultats/continu/e4_industreal.json` | | |
+| Plastron, zéro exemple, 8 enregistrements | 0,111 | 0,264 | 113,3 s |
 
-Les lignes de base de l'article sont entraînées sur IndustReal et évaluées sur tout le split de test ; Plastron
-n'est pas entraîné et n'est évalué que sur un sous-ensemble. La comparaison est donc indicative.
+Fichier : `resultats/continu/e4_industreal_local.json`. **La mesure a été faite sur le Mac, pas sur Kaggle** : le
+noyau GPU est resté plus de 5 h en file d'attente. Le noyau a donc été lancé localement
+(`PLASTRON_E4_OLLAMA`, même code, VLM quantifié Q4 par Ollama au lieu de la version float16), sur les 8 premiers
+enregistrements de `test_p1.zip` seulement (environ 3 h de calcul, 2 316 images).
 
-<!-- E4 : section complétée à partir des fichiers téléchargés du noyau, voir plus bas. -->
+| Détail | Valeur |
+|---|---|
+| Étapes justes / fausses / manquées (tous enregistrements) | 12 / 42 / 22 |
+| Avec erreurs d'exécution (5 enregistrements) : POS, F1, délai | 0,130 ; 0,277 ; 105,0 s |
+| Sans erreur d'exécution (3 enregistrements) : POS, F1, délai | 0,079 ; 0,242 ; 127,3 s |
+| Durée d'une question au VLM | p50 0,35 s, p95 5,85 s |
+| Image IndustReal réencodée (640 × 360, JPEG 70) | 17 498 octets en moyenne, 140,0 kbit/s à 1 image/s |
+
+**Lecture honnête :** c'est un échec net par rapport aux lignes de base de l'article (POS 0,111 contre 0,570 pour
+B1). Le VLM de 2 milliards de paramètres, sans entraînement, répond « oui » beaucoup trop tôt : 42 étapes
+déclarées à tort contre 12 justes, et un délai moyen de près de deux minutes. Trois « oui » consécutifs ne
+suffisent pas à filtrer ces faux positifs. Pour ce jeu de données, il faudrait au minimum un détecteur entraîné
+(ce que font B1 à B3) ou un modèle plus gros. En mode continu, Plastron ne fait que *proposer* d'avancer et le
+technicien confirme : ces erreurs coûtent des propositions inutiles, pas une étape de sécurité sautée (les étapes
+`securite: true` ne sont jamais proposées par l'image).
+
+Le délai de `psr_utils.py` est compté en images (10 images/s) ; il est converti en secondes ici. Quand aucune
+étape n'est trouvée, `psr_utils.py` impose 100 images (10 s). Le noyau Kaggle, qui sert la même mesure sur 40
+enregistrements, est resté en attente : s'il aboutit, ses résultats seront ajoutés à côté, sans remplacer ceux-ci.

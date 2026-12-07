@@ -139,7 +139,17 @@ est dans le manuel ; les 6 questions hors manuel donnent bien « je ne trouve pa
 image 640 px de 17 260 octets en moyenne, soit 138,1 kbit/s à 1 image/s (calculé, pas mesuré en 4G) ;
 vérification d'une étape par le VLM p50 1,85 s ; à 1 image/s, 50,4 % des images sont analysées.
 
-**E4, reconnaissance des étapes sur IndustReal** : mesure en cours sur Kaggle, voir
+**E4, reconnaissance des étapes sur IndustReal** (`resultats/continu/e4_industreal_local.json`, 8 enregistrements
+du split de test, sur le Mac ; métriques calculées avec le code des auteurs) :
+
+| Méthode | POS | F1 | Délai |
+|---|---|---|---|
+| B1 de l'article IndustReal (entraîné, tout le split de test) | 0,570 | 0,779 | 14,9 s |
+| B3 de l'article IndustReal | 0,797 | 0,883 | 22,4 s |
+| Plastron, VLM 2B sans entraînement | 0,111 | 0,264 | 113,3 s |
+
+Le VLM déclare trop vite qu'une étape est finie (42 fausses détections pour 12 justes). Le mode continu ne fait
+que proposer d'avancer, mais ce résultat montre qu'il n'est pas utilisable en l'état ; voir
 [docs/continu.md](docs/continu.md).
 
 **Capteur SIMULÉ** (`resultats/capteurs/demo_ultrason_simule.json`) : 50 lectures, 50 annoncées comme
@@ -170,9 +180,11 @@ déclenche une quand l'étiquette est filmée de loin (PSI 1,87 ; les sessions �
 
 ## Limites
 
-- **E4 n'est pas encore mesuré** (le noyau Kaggle attendait un GPU au moment d'écrire ces lignes).
-- Sur le Mac, le VLM ne suit pas une image par seconde (une sur deux environ). Sur les 60 images locales, il a
-  répondu « non » 60 fois : on ne sait pas encore s'il est prudent ou aveugle sur ces images.
+- **Mode continu très en dessous des lignes de base** sur IndustReal : POS 0,111 contre 0,570 pour B1, sur un
+  sous-ensemble de 8 enregistrements mesuré sur le Mac (le noyau Kaggle est resté plus de 5 h en attente de GPU).
+- Le comportement du VLM dépend fortement de la question : avec la question du serveur (en français), il a
+  répondu « non » 60 fois sur 60 images ; avec celle du noyau E4 (en anglais), il dit « oui » trop tôt. Avec la
+  question du serveur, il ne suit pas une image par seconde sur le Mac (une sur deux environ).
 - **Identification visuelle non mesurée** : il manque les photos réelles d'équipements. E2 ne porte que sur des
   images synthétiques, et la lecture QR exige que l'étiquette occupe au moins environ 15 % du champ.
 - **Citations faibles** : 6 / 16 seulement pour les questions dont la réponse est dans le manuel.

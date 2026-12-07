@@ -22,7 +22,10 @@ import urllib.request
 import zipfile
 from pathlib import Path
 
-SORTIE = Path("/kaggle/working")
+# Repli local (sans Kaggle) : PLASTRON_E4_SORTIE=<dossier> et PLASTRON_E4_OLLAMA=<hôte:port>. Le VLM est alors
+# celui du serveur Plastron (Qwen3-VL 2B Instruct quantifié Q4 par Ollama) au lieu de la version float16.
+SORTIE = Path(os.environ.get("PLASTRON_E4_SORTIE", "/kaggle/working"))
+OLLAMA = os.environ.get("PLASTRON_E4_OLLAMA")
 JOURNAL = SORTIE / "e4_journal.txt"
 ARCHIVES_TEST = {
     "test_p1.zip": "https://data.4tu.nl/file/b008dd74-020d-4ea4-a8ba-7bb60769d224/ec7a4f94-7c1d-497d-b75a-4e694b7a9f7e",
@@ -34,7 +37,7 @@ N_CONSECUTIFS = int(os.environ.get("PLASTRON_N", "3"))
 FENETRE = 3  # étapes attendues interrogées à chaque image (IndustReal permet un ordre partiellement libre)
 PAS_IMAGES = 10          # 10 images/s dans IndustReal → 1 image/s
 MAX_ENREGISTREMENTS = int(os.environ.get("PLASTRON_MAX_ENR", "40"))
-DUREE_MAX_S = 3.0 * 3600  # garde-fou : on s'arrête proprement avant la limite de Kaggle
+DUREE_MAX_S = float(os.environ.get("PLASTRON_E4_DUREE_MAX_H", "3")) * 3600  # garde-fou : on s'arrête proprement avant la limite de Kaggle
 
 
 def journal(*m):
@@ -130,8 +133,10 @@ def dam_lev_pur(a, b, insert_costs, delete_costs, substitute_costs, transpose_co
 def installer():
     import types
 
-    subprocess.run([sys.executable, "-m", "pip", "install", "-q", "transformers>=4.57", "accelerate"], check=False)
-    r = subprocess.run([sys.executable, "-m", "pip", "install", "-q", "weighted-levenshtein"], check=False)
+    if not OLLAMA:
+        subprocess.run([sys.executable, "-m", "pip", "install", "-q", "transformers>=4.57", "accelerate"], check=False)
+    r = subprocess.run([sys.executable, "-m", "pip", "install", "-q", "weighted-levenshtein"], check=False,
+                       capture_output=bool(OLLAMA))
     try:
         import weighted_levenshtein  # noqa: F401
         journal("weighted-levenshtein installé")
@@ -145,12 +150,22 @@ def installer():
         bb.bounding_box = types.SimpleNamespace()
         sys.modules["bounding_box"] = bb
         sys.modules["bounding_box.bounding_box"] = bb.bounding_box
+    for module in ("cv2", "matplotlib", "matplotlib.pyplot"):  # vidéos et graphiques de psr_utils, inutiles ici
+        try:
+            __import__(module)
+        except Exception:
+            faux = types.ModuleType(module)
+            faux.VideoWriter_fourcc = lambda *a: 0
+            faux.FONT_HERSHEY_SIMPLEX = 0
+            sys.modules[module] = faux
     for f in ("psr_utils.py", "procedure_info.json"):
-        urllib.request.urlretrieve(DEPOT + f, f"/kaggle/working/{f}")
-    sys.path.insert(0, "/kaggle/working")
+        urllib.request.urlretrieve(DEPOT + f, str(SORTIE / f))
+    sys.path.insert(0, str(SORTIE))
 
 
 def charger_vlm():
+    if OLLAMA:
+        return None, None, "qwen3-vl:2b-instruct (Ollama, Q4, Mac local)"
     import torch
     from transformers import AutoModelForImageTextToText, AutoProcessor
 
@@ -165,6 +180,8 @@ QUESTION = ("This is a first-person view of a person assembling a toy car made o
 
 
 def demander(modele, proc, image, etape):
+    if OLLAMA:
+        return demander_ollama(image, etape)
     import torch
 
     messages = [{"role": "user", "content": [{"type": "image", "image": image},
@@ -181,6 +198,29 @@ def demander(modele, proc, image, etape):
     return "incertain"
 
 
+def lire_reponse(texte):
+    texte = texte.strip().lower()
+    if texte.startswith("yes"):
+        return "oui"
+    if texte.startswith("no"):
+        return "non"
+    return "incertain"
+
+
+def demander_ollama(image, etape):
+    import base64
+
+    t = io.BytesIO()
+    image.save(t, "JPEG", quality=70)
+    corps = json.dumps({"model": "qwen3-vl:2b-instruct", "stream": False,
+                        "options": {"temperature": 0, "num_predict": 4},
+                        "messages": [{"role": "user", "content": QUESTION.format(etape=etape),
+                                      "images": [base64.b64encode(t.getvalue()).decode()]}]}).encode()
+    req = urllib.request.Request(f"http://{OLLAMA}/api/chat", data=corps, headers={"Content-Type": "application/json"})
+    with urllib.request.urlopen(req, timeout=120) as r:
+        return lire_reponse(json.loads(r.read())["message"]["content"])
+
+
 def etapes_attendues(nom, proc_info):
     """Ordre attendu des étapes pour un enregistrement d'assemblage (« assy ») ou d'entretien (« main »)."""
     cle = "expected_in_main" if "_main_" in nom else "expected_in_assy"
@@ -193,7 +233,7 @@ def main():
     import psr_utils
     from PIL import Image
 
-    proc_info = json.load(open("/kaggle/working/procedure_info.json"))
+    proc_info = json.load(open(SORTIE / "procedure_info.json"))
     modele, proc, depot = charger_vlm()
     journal("VLM chargé :", depot)
     metriques = psr_utils.initiate_metrics()
@@ -255,7 +295,8 @@ def main():
                 erreurs = psr_utils.video_contains_errors(gt, proc_info, SORTIE / nom)
                 par_enr.append({"enregistrement": nom, "archive": nom_archive, "images_analysees": i + 1,
                                 "etapes_gt": len(gt), "etapes_predites": len(pred), "pos": m["pos"], "f1": m["f1"],
-                                "delai_moyen": m["avg_delay"], "contient_erreurs": bool(erreurs),
+                                "delai_moyen_s": m["avg_delay"] / psr_utils.FPS,  # psr_utils compte en images à 10 images/s
+                                "contient_erreurs": bool(erreurs),
                                 "duree_s": round(time.time() - t0, 1)})
                 predictions[nom] = pred
                 n_fait += 1
@@ -278,8 +319,8 @@ def ecrire(par_enr, predictions, latences, tailles_jpeg, metriques, depot, dista
                    f"{N_CONSECUTIFS} « oui » consécutifs pour valider, {FENETRE} étapes attendues interrogées par image",
         "split": "test (archives test_p*.zip lues à distance)",
         "n_enregistrements": len(par_enr),
-        "tous": {"pos": moy("pos"), "f1": moy("f1"), "delai_s": moy("delai_moyen")},
-        "avec_erreurs": {"pos": moy("pos", True), "f1": moy("f1", True), "delai_s": moy("delai_moyen", True)},
+        "tous": {"pos": moy("pos"), "f1": moy("f1"), "delai_s": moy("delai_moyen_s")},
+        "avec_erreurs": {"pos": moy("pos", True), "f1": moy("f1", True), "delai_s": moy("delai_moyen_s", True)},
         "systeme": {k: metriques[k] for k in ("system_TPs", "system_FPs", "system_FNs")},
         "latence_vlm_s": {"p50": round(float(np.median(latences)), 3) if latences else None,
                           "p95": round(float(np.percentile(latences, 95)), 3) if latences else None,
