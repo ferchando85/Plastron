@@ -1,0 +1,14 @@
+{
+  "mesure": "revue de l'historique git avant publication (PLAN 18.4)",
+  "date": "2026-12-06",
+  "commits": 16,
+  "auteurs_distincts": [
+    "Fernando Suárez Arce (adresse noreply de GitHub)"
+  ],
+  "mentions_outil_de_redaction_dans_les_messages": 0,
+  "fichiers_suivis_interdits": [],
+  "video_versionnee_volontairement": "docs/demo/plastron_demo.mp4",
+  "liste_privee_sur_tout_l_historique": "0 alerte (scripts/verifier_secrets.py --historique, liste hors dépôt)",
+  "conclusion": "rien à retirer ; pas besoin de recréer le dépôt",
+  "dernier_commit_revu": "41bb58c"
+}
