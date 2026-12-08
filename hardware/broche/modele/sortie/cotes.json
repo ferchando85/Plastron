@@ -1,0 +1,78 @@
+{
+  "nature": "modèle conceptuel, non fabriqué ; cotes des composants à vérifier sur pièces réelles",
+  "encombrement_porte_mm": [
+    44.0,
+    40.0,
+    27.0
+  ],
+  "pieces": {
+    "boitier": {
+      "x_mm": 44.0,
+      "y_mm": 40.0,
+      "z_mm": 23.0,
+      "volume_mm3": 7397.2
+    },
+    "couvercle": {
+      "x_mm": 44.0,
+      "y_mm": 40.0,
+      "z_mm": 4.0,
+      "volume_mm3": 5746.9
+    },
+    "plaque": {
+      "x_mm": 42.0,
+      "y_mm": 38.0,
+      "z_mm": 4.0,
+      "volume_mm3": 5145.4
+    },
+    "batterie": {
+      "x_mm": 38.0,
+      "y_mm": 30.0,
+      "z_mm": 5.0,
+      "volume_mm3": 5700.0
+    },
+    "cartes": {
+      "x_mm": 17.8,
+      "y_mm": 21.0,
+      "z_mm": 8.2,
+      "volume_mm3": 1357.9
+    },
+    "camera": {
+      "x_mm": 8.5,
+      "y_mm": 8.5,
+      "z_mm": 6.4,
+      "volume_mm3": 462.4
+    },
+    "objectif": {
+      "x_mm": 5.6,
+      "y_mm": 5.6,
+      "z_mm": 1.4,
+      "volume_mm3": 34.5
+    },
+    "pastille_tactile": {
+      "x_mm": 12.0,
+      "y_mm": 12.0,
+      "z_mm": 0.2,
+      "volume_mm3": 22.6
+    },
+    "aimants": {
+      "x_mm": 36.0,
+      "y_mm": 32.0,
+      "z_mm": 3.0,
+      "volume_mm3": 942.5
+    },
+    "aimants_plaque": {
+      "x_mm": 36.0,
+      "y_mm": 32.0,
+      "z_mm": 3.0,
+      "volume_mm3": 942.5
+    }
+  },
+  "controles": {
+    "batterie_tient": true,
+    "carte_tient": true,
+    "hauteur_interne_mm": 21.4,
+    "hauteur_empilement_mm": 20.5,
+    "empilement_tient": true
+  },
+  "volume_plastique_cm3": 18.29
+}

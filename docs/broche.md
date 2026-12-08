@@ -53,3 +53,26 @@ ESP32-S31 (Wi-Fi 6, Bluetooth classique et LE Audio, interface caméra, JPEG mat
 LTE Cat 1 bis, batterie de 1000 à 1500 mAh. Au Canada, un appareil radio portable qui combine plusieurs
 émetteurs doit être homologué comme produit complet (ISED, dont l'exposition RF), en plus de l'homologation de
 l'opérateur cellulaire : c'est une des raisons pour lesquelles le projet s'arrête au prototype.
+
+## Modèle 3D conceptuel du boîtier
+
+**Modèle conceptuel, non fabriqué.** Rien n'a été imprimé ni assemblé ; les cotes des composants viennent des
+fiches techniques publiques et sont à recontrôler sur les pièces réelles.
+
+![Broche, vue trois quarts](../hardware/broche/modele/rendus/broche_trois_quarts.jpg)
+![Broche, vue éclatée](../hardware/broche/modele/rendus/broche_eclatee.jpg)
+
+- `hardware/broche/modele/broche.py` (build123d, paramétrique) produit trois pièces imprimables en STEP et STL :
+  le boîtier avant (fenêtre de l'objectif, conduit de la DEL, trou du micro, zone tactile gravée, passage USB-C),
+  le couvercle arrière et la plaque portée sous le vêtement, tenue par quatre aimants 10 × 3 mm de chaque côté.
+- Il écrit `hardware/broche/modele/sortie/cotes.json` : encombrement porté 44 × 40 × 27 mm, 18,29 cm³ de
+  plastique, et des contrôles géométriques (la batterie et la carte tiennent dans le boîtier ; empilement interne
+  de 20,5 mm pour 21,4 mm disponibles). Ces contrôles portent sur le modèle, pas sur un objet réel.
+- `hardware/broche/modele/rendu.py` (Blender, en mode sans fenêtre) produit les vues fixes et l'animation
+  (rotation puis vue éclatée) à partir des STL.
+
+```bash
+python hardware/broche/modele/broche.py                    # demande build123d
+blender -b -P hardware/broche/modele/rendu.py -- --sortie rendus/
+blender -b -P hardware/broche/modele/rendu.py -- --sortie animation/ --animation
+```

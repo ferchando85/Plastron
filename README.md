@@ -177,6 +177,11 @@ déclenche une quand l'étiquette est filmée de loin (PSI 1,87 ; les sessions �
 - **Phase 1 (environ 60 à 110 $ CA, prix vus en décembre 2026)** : broche XIAO ESP32-S3 Sense, batterie LiPo,
   aimants, boîtier imprimé. Micrologiciel prêt dans `firmware/broche/`. **Rien n'a été acheté** :
   [hardware/BOM.md](hardware/BOM.md).
+- **Boîtier de la broche : modèle 3D conceptuel, non fabriqué.** Boîtier paramétrique (build123d) de
+  44 × 40 × 27 mm, fixé au vêtement par aimants, exporté en STEP et STL, avec rendus Blender :
+  [docs/broche.md](docs/broche.md#modèle-3d-conceptuel-du-boîtier).
+
+  ![Modèle 3D conceptuel de la broche, vue éclatée](hardware/broche/modele/rendus/broche_eclatee.jpg)
 
 ## Limites
 
