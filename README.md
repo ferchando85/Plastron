@@ -2,16 +2,19 @@
 
 [![ci](https://github.com/ferchando85/Plastron/actions/workflows/ci.yml/badge.svg)](https://github.com/ferchando85/Plastron/actions/workflows/ci.yml)
 
+![La broche : modèle 3D conceptuel, non fabriqué (rendu Blender)](hardware/broche/modele/rendus/broche_animation.gif)
+
 ![Démonstration : identification, fiche lue mot pour mot, refus du contournement, guidage avec sources](docs/demo/plastron_demo.gif)
 
-**Présentation (6 min 43 s)** : problème, démonstration, architecture, sécurité, résultats mesurés, échecs et
-modèle 3D de la broche.
+**Présentation (8 min 15 s)** : le modèle 3D de la broche, la démonstration, puis l'architecture, la sécurité,
+les résultats mesurés et les échecs. Les textes à l'écran sont lus par une voix de synthèse locale (Piper).
 
-[![Présentation de Plastron en vidéo (6 min 43 s)](docs/demo/presentation_miniature.jpg)](https://github.com/ferchando85/Plastron/releases/download/v1.0/Plastron_presentation_1080p.mp4)
+[![Présentation de Plastron en vidéo (8 min 15 s)](docs/demo/presentation_miniature.jpg)](https://github.com/ferchando85/Plastron/releases/download/v1.1/Plastron_presentation_v2_1080p.mp4)
 
 Enregistrement brut de la démonstration (14 min, voix du technicien et caméra simulées, serveur et modèles
-réels) : [docs/demo/plastron_demo.mp4](docs/demo/plastron_demo.mp4). Version courte verticale (1 min 44 s) :
-[Plastron_court_1080x1920.mp4](https://github.com/ferchando85/Plastron/releases/download/v1.0/Plastron_court_1080x1920.mp4).
+réels) : [docs/demo/plastron_demo.mp4](docs/demo/plastron_demo.mp4). Version courte verticale (1 min 40 s) :
+[Plastron_court_v2_1080x1920.mp4](https://github.com/ferchando85/Plastron/releases/download/v1.1/Plastron_court_v2_1080x1920.mp4).
+Première version des vidéos : [v1.0](https://github.com/ferchando85/Plastron/releases/tag/v1.0).
 
 **En une phrase :** Plastron est un assistant porté sur la poitrine qui voit l'équipement, remet la fiche de
 cadenassage complète et guide le technicien à voix haute, avec les sources.
