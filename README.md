@@ -4,8 +4,14 @@
 
 ![Démonstration : identification, fiche lue mot pour mot, refus du contournement, guidage avec sources](docs/demo/plastron_demo.gif)
 
-Vidéo complète (14 min, voix du technicien et caméra simulées, serveur et modèles réels) :
-[docs/demo/plastron_demo.mp4](docs/demo/plastron_demo.mp4)
+**Présentation (6 min 43 s)** : problème, démonstration, architecture, sécurité, résultats mesurés, échecs et
+modèle 3D de la broche.
+
+[![Présentation de Plastron en vidéo (6 min 43 s)](docs/demo/presentation_miniature.jpg)](https://github.com/ferchando85/Plastron/releases/download/v1.0/Plastron_presentation_1080p.mp4)
+
+Enregistrement brut de la démonstration (14 min, voix du technicien et caméra simulées, serveur et modèles
+réels) : [docs/demo/plastron_demo.mp4](docs/demo/plastron_demo.mp4). Version courte verticale (1 min 44 s) :
+[Plastron_court_1080x1920.mp4](https://github.com/ferchando85/Plastron/releases/download/v1.0/Plastron_court_1080x1920.mp4).
 
 **En une phrase :** Plastron est un assistant porté sur la poitrine qui voit l'équipement, remet la fiche de
 cadenassage complète et guide le technicien à voix haute, avec les sources.
@@ -181,7 +187,7 @@ déclenche une quand l'étiquette est filmée de loin (PSI 1,87 ; les sessions �
   44 × 40 × 27 mm, fixé au vêtement par aimants, exporté en STEP et STL, avec rendus Blender :
   [docs/broche.md](docs/broche.md#modèle-3d-conceptuel-du-boîtier).
 
-  ![Modèle 3D conceptuel de la broche, vue éclatée](hardware/broche/modele/rendus/broche_eclatee.jpg)
+  ![Modèle 3D conceptuel de la broche : rotation puis vue éclatée (rendu Blender, non fabriqué)](hardware/broche/modele/rendus/broche_animation.gif)
 
 ## Limites
 

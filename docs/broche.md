@@ -62,6 +62,8 @@ fiches techniques publiques et sont à recontrôler sur les pièces réelles.
 ![Broche, vue trois quarts](../hardware/broche/modele/rendus/broche_trois_quarts.jpg)
 ![Broche, vue éclatée](../hardware/broche/modele/rendus/broche_eclatee.jpg)
 
+Animation (14 s) : [broche_animation.mp4](../hardware/broche/modele/rendus/broche_animation.mp4).
+
 - `hardware/broche/modele/broche.py` (build123d, paramétrique) produit trois pièces imprimables en STEP et STL :
   le boîtier avant (fenêtre de l'objectif, conduit de la DEL, trou du micro, zone tactile gravée, passage USB-C),
   le couvercle arrière et la plaque portée sous le vêtement, tenue par quatre aimants 10 × 3 mm de chaque côté.
